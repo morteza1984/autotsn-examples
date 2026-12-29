@@ -1,0 +1,1553 @@
+{
+  "format": "autotsn-studio/1",
+  "name": "Zonal vehicle architecture",
+  "nodes": [
+    {
+      "id": "SW-C",
+      "type": "device",
+      "position": {
+        "x": 1015,
+        "y": 608
+      },
+      "data": {
+        "kind": "switch",
+        "ports": 12
+      }
+    },
+    {
+      "id": "ADAS",
+      "type": "device",
+      "position": {
+        "x": 783,
+        "y": 610
+      },
+      "data": {
+        "kind": "hpc",
+        "ports": 4
+      }
+    },
+    {
+      "id": "VC",
+      "type": "device",
+      "position": {
+        "x": 1250,
+        "y": 720
+      },
+      "data": {
+        "kind": "hpc",
+        "ports": 4
+      }
+    },
+    {
+      "id": "TCU",
+      "type": "device",
+      "position": {
+        "x": 783,
+        "y": 440
+      },
+      "data": {
+        "kind": "radio",
+        "ports": 2
+      }
+    },
+    {
+      "id": "IVI",
+      "type": "device",
+      "position": {
+        "x": 783,
+        "y": 780
+      },
+      "data": {
+        "kind": "infotainment",
+        "ports": 2
+      }
+    },
+    {
+      "id": "CKP",
+      "type": "device",
+      "position": {
+        "x": 1140,
+        "y": 800
+      },
+      "data": {
+        "kind": "cockpit",
+        "ports": 2
+      }
+    },
+    {
+      "id": "ZC-FL",
+      "type": "device",
+      "position": {
+        "x": 551,
+        "y": 243
+      },
+      "data": {
+        "kind": "switch",
+        "ports": 12
+      }
+    },
+    {
+      "id": "ZC-FR",
+      "type": "device",
+      "position": {
+        "x": 1479,
+        "y": 243
+      },
+      "data": {
+        "kind": "switch",
+        "ports": 12
+      }
+    },
+    {
+      "id": "ZC-RL",
+      "type": "device",
+      "position": {
+        "x": 551,
+        "y": 999
+      },
+      "data": {
+        "kind": "switch",
+        "ports": 12
+      }
+    },
+    {
+      "id": "ZC-RR",
+      "type": "device",
+      "position": {
+        "x": 1479,
+        "y": 999
+      },
+      "data": {
+        "kind": "switch",
+        "ports": 12
+      }
+    },
+    {
+      "id": "CAM-FW",
+      "type": "device",
+      "position": {
+        "x": 319,
+        "y": 54
+      },
+      "data": {
+        "kind": "camera",
+        "ports": 2
+      }
+    },
+    {
+      "id": "RAD-FL",
+      "type": "device",
+      "position": {
+        "x": 430,
+        "y": 140
+      },
+      "data": {
+        "kind": "sensor",
+        "ports": 2
+      }
+    },
+    {
+      "id": "LID-F",
+      "type": "device",
+      "position": {
+        "x": 783,
+        "y": 54
+      },
+      "data": {
+        "kind": "sensor",
+        "ports": 2
+      }
+    },
+    {
+      "id": "EPS",
+      "type": "device",
+      "position": {
+        "x": 232,
+        "y": 243
+      },
+      "data": {
+        "kind": "drive",
+        "ports": 2
+      }
+    },
+    {
+      "id": "HL-L",
+      "type": "device",
+      "position": {
+        "x": 305,
+        "y": 419
+      },
+      "data": {
+        "kind": "sensor",
+        "ports": 2
+      }
+    },
+    {
+      "id": "CAM-FT",
+      "type": "device",
+      "position": {
+        "x": 1711,
+        "y": 54
+      },
+      "data": {
+        "kind": "camera",
+        "ports": 2
+      }
+    },
+    {
+      "id": "RAD-FR",
+      "type": "device",
+      "position": {
+        "x": 1350,
+        "y": 140
+      },
+      "data": {
+        "kind": "sensor",
+        "ports": 2
+      }
+    },
+    {
+      "id": "RAD-F",
+      "type": "device",
+      "position": {
+        "x": 1247,
+        "y": 54
+      },
+      "data": {
+        "kind": "sensor",
+        "ports": 2
+      }
+    },
+    {
+      "id": "IBC",
+      "type": "device",
+      "position": {
+        "x": 1798,
+        "y": 330
+      },
+      "data": {
+        "kind": "drive",
+        "ports": 2
+      }
+    },
+    {
+      "id": "HL-R",
+      "type": "device",
+      "position": {
+        "x": 1700,
+        "y": 420
+      },
+      "data": {
+        "kind": "sensor",
+        "ports": 2
+      }
+    },
+    {
+      "id": "CAM-SL",
+      "type": "device",
+      "position": {
+        "x": 305,
+        "y": 1160
+      },
+      "data": {
+        "kind": "camera",
+        "ports": 2
+      }
+    },
+    {
+      "id": "RAD-RL",
+      "type": "device",
+      "position": {
+        "x": 551,
+        "y": 1202
+      },
+      "data": {
+        "kind": "sensor",
+        "ports": 2
+      }
+    },
+    {
+      "id": "OBC",
+      "type": "device",
+      "position": {
+        "x": 783,
+        "y": 1188
+      },
+      "data": {
+        "kind": "drive",
+        "ports": 2
+      }
+    },
+    {
+      "id": "BMS",
+      "type": "device",
+      "position": {
+        "x": 232,
+        "y": 999
+      },
+      "data": {
+        "kind": "drive",
+        "ports": 2
+      }
+    },
+    {
+      "id": "DOOR-L",
+      "type": "device",
+      "position": {
+        "x": 305,
+        "y": 830
+      },
+      "data": {
+        "kind": "sensor",
+        "ports": 2
+      }
+    },
+    {
+      "id": "CAM-RV",
+      "type": "device",
+      "position": {
+        "x": 1711,
+        "y": 1188
+      },
+      "data": {
+        "kind": "camera",
+        "ports": 2
+      }
+    },
+    {
+      "id": "RAD-RR",
+      "type": "device",
+      "position": {
+        "x": 1479,
+        "y": 1202
+      },
+      "data": {
+        "kind": "sensor",
+        "ports": 2
+      }
+    },
+    {
+      "id": "EDU",
+      "type": "device",
+      "position": {
+        "x": 1247,
+        "y": 1188
+      },
+      "data": {
+        "kind": "drive",
+        "ports": 2
+      }
+    },
+    {
+      "id": "TL",
+      "type": "device",
+      "position": {
+        "x": 1798,
+        "y": 1100
+      },
+      "data": {
+        "kind": "sensor",
+        "ports": 2
+      }
+    },
+    {
+      "id": "DOOR-R",
+      "type": "device",
+      "position": {
+        "x": 1726,
+        "y": 824
+      },
+      "data": {
+        "kind": "sensor",
+        "ports": 2
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "l1",
+      "type": "link",
+      "source": "ZC-FL",
+      "target": "SW-C",
+      "sourceHandle": "p9",
+      "targetHandle": "p0",
+      "data": {
+        "bandwidth": 10000,
+        "length": 2.5
+      }
+    },
+    {
+      "id": "l2",
+      "type": "link",
+      "source": "ZC-FR",
+      "target": "SW-C",
+      "sourceHandle": "p2",
+      "targetHandle": "p1",
+      "data": {
+        "bandwidth": 10000,
+        "length": 2.5
+      }
+    },
+    {
+      "id": "l3",
+      "type": "link",
+      "source": "ZC-RL",
+      "target": "SW-C",
+      "sourceHandle": "p1",
+      "targetHandle": "p6",
+      "data": {
+        "bandwidth": 2500,
+        "length": 2.5
+      }
+    },
+    {
+      "id": "l4",
+      "type": "link",
+      "source": "ZC-RR",
+      "target": "SW-C",
+      "sourceHandle": "p7",
+      "targetHandle": "p10",
+      "data": {
+        "bandwidth": 2500,
+        "length": 2.5
+      }
+    },
+    {
+      "id": "l5",
+      "type": "link",
+      "source": "ZC-FL",
+      "target": "ZC-FR",
+      "sourceHandle": "p5",
+      "targetHandle": "p11",
+      "data": {
+        "bandwidth": 2500,
+        "length": 1.5
+      }
+    },
+    {
+      "id": "l6",
+      "type": "link",
+      "source": "ZC-FR",
+      "target": "ZC-RR",
+      "sourceHandle": "p6",
+      "targetHandle": "p4",
+      "data": {
+        "bandwidth": 2500,
+        "length": 3.5
+      }
+    },
+    {
+      "id": "l7",
+      "type": "link",
+      "source": "ZC-RR",
+      "target": "ZC-RL",
+      "sourceHandle": "p11",
+      "targetHandle": "p9",
+      "data": {
+        "bandwidth": 2500,
+        "length": 1.5
+      }
+    },
+    {
+      "id": "l8",
+      "type": "link",
+      "source": "ZC-RL",
+      "target": "ZC-FL",
+      "sourceHandle": "p8",
+      "targetHandle": "p10",
+      "data": {
+        "bandwidth": 2500,
+        "length": 3.5
+      }
+    },
+    {
+      "id": "l9",
+      "type": "link",
+      "source": "ADAS",
+      "target": "SW-C",
+      "sourceHandle": "p1",
+      "targetHandle": "p7",
+      "data": {
+        "bandwidth": 10000,
+        "length": 0.5
+      }
+    },
+    {
+      "id": "l10",
+      "type": "link",
+      "source": "VC",
+      "target": "SW-C",
+      "sourceHandle": "p0",
+      "targetHandle": "p5",
+      "data": {
+        "bandwidth": 10000,
+        "length": 0.5
+      }
+    },
+    {
+      "id": "l11",
+      "type": "link",
+      "source": "TCU",
+      "target": "SW-C",
+      "sourceHandle": "p0",
+      "targetHandle": "p3",
+      "data": {
+        "bandwidth": 1000,
+        "length": 1
+      }
+    },
+    {
+      "id": "l12",
+      "type": "link",
+      "source": "IVI",
+      "target": "SW-C",
+      "sourceHandle": "p0",
+      "targetHandle": "p2",
+      "data": {
+        "bandwidth": 1000,
+        "length": 1
+      }
+    },
+    {
+      "id": "l13",
+      "type": "link",
+      "source": "CKP",
+      "target": "SW-C",
+      "sourceHandle": "p0",
+      "targetHandle": "p9",
+      "data": {
+        "bandwidth": 1000,
+        "length": 1
+      }
+    },
+    {
+      "id": "l14",
+      "type": "link",
+      "source": "CAM-FW",
+      "target": "ZC-FL",
+      "sourceHandle": "p1",
+      "targetHandle": "p7",
+      "data": {
+        "bandwidth": 1000,
+        "length": 2
+      }
+    },
+    {
+      "id": "l15",
+      "type": "link",
+      "source": "RAD-FL",
+      "target": "ZC-FL",
+      "sourceHandle": "p1",
+      "targetHandle": "p3",
+      "data": {
+        "bandwidth": 1000,
+        "length": 2
+      }
+    },
+    {
+      "id": "l16",
+      "type": "link",
+      "source": "LID-F",
+      "target": "ZC-FL",
+      "sourceHandle": "p1",
+      "targetHandle": "p1",
+      "data": {
+        "bandwidth": 1000,
+        "length": 2
+      }
+    },
+    {
+      "id": "l17",
+      "type": "link",
+      "source": "EPS",
+      "target": "ZC-FL",
+      "sourceHandle": "p1",
+      "targetHandle": "p2",
+      "data": {
+        "bandwidth": 100,
+        "length": 1.5
+      }
+    },
+    {
+      "id": "l18",
+      "type": "link",
+      "source": "HL-L",
+      "target": "ZC-FL",
+      "sourceHandle": "p0",
+      "targetHandle": "p6",
+      "data": {
+        "bandwidth": 100,
+        "length": 1.5
+      }
+    },
+    {
+      "id": "l19",
+      "type": "link",
+      "source": "CAM-FT",
+      "target": "ZC-FR",
+      "sourceHandle": "p1",
+      "targetHandle": "p1",
+      "data": {
+        "bandwidth": 1000,
+        "length": 2
+      }
+    },
+    {
+      "id": "l20",
+      "type": "link",
+      "source": "RAD-FR",
+      "target": "ZC-FR",
+      "sourceHandle": "p1",
+      "targetHandle": "p3",
+      "data": {
+        "bandwidth": 1000,
+        "length": 2
+      }
+    },
+    {
+      "id": "l21",
+      "type": "link",
+      "source": "RAD-F",
+      "target": "ZC-FR",
+      "sourceHandle": "p1",
+      "targetHandle": "p7",
+      "data": {
+        "bandwidth": 1000,
+        "length": 2
+      }
+    },
+    {
+      "id": "l22",
+      "type": "link",
+      "source": "IBC",
+      "target": "ZC-FR",
+      "sourceHandle": "p0",
+      "targetHandle": "p5",
+      "data": {
+        "bandwidth": 100,
+        "length": 1.5
+      }
+    },
+    {
+      "id": "l23",
+      "type": "link",
+      "source": "HL-R",
+      "target": "ZC-FR",
+      "sourceHandle": "p0",
+      "targetHandle": "p9",
+      "data": {
+        "bandwidth": 100,
+        "length": 1.5
+      }
+    },
+    {
+      "id": "l24",
+      "type": "link",
+      "source": "CAM-SL",
+      "target": "ZC-RL",
+      "sourceHandle": "p0",
+      "targetHandle": "p11",
+      "data": {
+        "bandwidth": 1000,
+        "length": 2
+      }
+    },
+    {
+      "id": "l25",
+      "type": "link",
+      "source": "RAD-RL",
+      "target": "ZC-RL",
+      "sourceHandle": "p0",
+      "targetHandle": "p6",
+      "data": {
+        "bandwidth": 1000,
+        "length": 2
+      }
+    },
+    {
+      "id": "l26",
+      "type": "link",
+      "source": "OBC",
+      "target": "ZC-RL",
+      "sourceHandle": "p0",
+      "targetHandle": "p10",
+      "data": {
+        "bandwidth": 100,
+        "length": 1.5
+      }
+    },
+    {
+      "id": "l27",
+      "type": "link",
+      "source": "BMS",
+      "target": "ZC-RL",
+      "sourceHandle": "p0",
+      "targetHandle": "p0",
+      "data": {
+        "bandwidth": 100,
+        "length": 1.5
+      }
+    },
+    {
+      "id": "l28",
+      "type": "link",
+      "source": "DOOR-L",
+      "target": "ZC-RL",
+      "sourceHandle": "p0",
+      "targetHandle": "p4",
+      "data": {
+        "bandwidth": 100,
+        "length": 1.5
+      }
+    },
+    {
+      "id": "l29",
+      "type": "link",
+      "source": "CAM-RV",
+      "target": "ZC-RR",
+      "sourceHandle": "p0",
+      "targetHandle": "p9",
+      "data": {
+        "bandwidth": 1000,
+        "length": 2
+      }
+    },
+    {
+      "id": "l30",
+      "type": "link",
+      "source": "RAD-RR",
+      "target": "ZC-RR",
+      "sourceHandle": "p0",
+      "targetHandle": "p6",
+      "data": {
+        "bandwidth": 1000,
+        "length": 2
+      }
+    },
+    {
+      "id": "l31",
+      "type": "link",
+      "source": "EDU",
+      "target": "ZC-RR",
+      "sourceHandle": "p0",
+      "targetHandle": "p2",
+      "data": {
+        "bandwidth": 100,
+        "length": 1.5
+      }
+    },
+    {
+      "id": "l32",
+      "type": "link",
+      "source": "TL",
+      "target": "ZC-RR",
+      "sourceHandle": "p0",
+      "targetHandle": "p5",
+      "data": {
+        "bandwidth": 100,
+        "length": 1.5
+      }
+    },
+    {
+      "id": "l33",
+      "type": "link",
+      "source": "DOOR-R",
+      "target": "ZC-RR",
+      "sourceHandle": "p1",
+      "targetHandle": "p1",
+      "data": {
+        "bandwidth": 100,
+        "length": 1.5
+      }
+    }
+  ],
+  "streams": [
+    {
+      "id": "S1",
+      "talker": "CAM-FW",
+      "listener": "ADAS",
+      "size": 1500,
+      "period": 125,
+      "latency": 100,
+      "jitter": 5,
+      "route": [
+        "CAM-FW",
+        "ZC-FL",
+        "SW-C",
+        "ADAS"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S2",
+      "talker": "CAM-FT",
+      "listener": "ADAS",
+      "size": 1500,
+      "period": 125,
+      "latency": 100,
+      "jitter": 5,
+      "route": [
+        "CAM-FT",
+        "ZC-FR",
+        "SW-C",
+        "ADAS"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S3",
+      "talker": "LID-F",
+      "listener": "ADAS",
+      "size": 1500,
+      "period": 125,
+      "latency": 100,
+      "jitter": 5,
+      "route": [
+        "LID-F",
+        "ZC-FL",
+        "SW-C",
+        "ADAS"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S4",
+      "talker": "CAM-RV",
+      "listener": "ADAS",
+      "size": 1500,
+      "period": 250,
+      "latency": 200,
+      "jitter": 10,
+      "route": [
+        "CAM-RV",
+        "ZC-RR",
+        "SW-C",
+        "ADAS"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S5",
+      "talker": "CAM-SL",
+      "listener": "ADAS",
+      "size": 1500,
+      "period": 250,
+      "latency": 200,
+      "jitter": 10,
+      "route": [
+        "CAM-SL",
+        "ZC-RL",
+        "SW-C",
+        "ADAS"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S6",
+      "talker": "RAD-F",
+      "listener": "ADAS",
+      "size": 1000,
+      "period": 500,
+      "latency": 200,
+      "jitter": 10,
+      "route": [
+        "RAD-F",
+        "ZC-FR",
+        "SW-C",
+        "ADAS"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S7",
+      "talker": "RAD-FL",
+      "listener": "ADAS",
+      "size": 800,
+      "period": 1000,
+      "latency": 300,
+      "jitter": 20,
+      "route": [
+        "RAD-FL",
+        "ZC-FL",
+        "SW-C",
+        "ADAS"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S8",
+      "talker": "RAD-FR",
+      "listener": "ADAS",
+      "size": 800,
+      "period": 1000,
+      "latency": 300,
+      "jitter": 20,
+      "route": [
+        "RAD-FR",
+        "ZC-FR",
+        "SW-C",
+        "ADAS"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S9",
+      "talker": "RAD-RL",
+      "listener": "ADAS",
+      "size": 800,
+      "period": 1000,
+      "latency": 300,
+      "jitter": 20,
+      "route": [
+        "RAD-RL",
+        "ZC-RL",
+        "SW-C",
+        "ADAS"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S10",
+      "talker": "RAD-RR",
+      "listener": "ADAS",
+      "size": 800,
+      "period": 1000,
+      "latency": 300,
+      "jitter": 20,
+      "route": [
+        "RAD-RR",
+        "ZC-RR",
+        "SW-C",
+        "ADAS"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S11",
+      "talker": "CAM-FW",
+      "listener": "VC",
+      "size": 1500,
+      "period": 1000,
+      "latency": 500,
+      "jitter": 50,
+      "route": [
+        "CAM-FW",
+        "ZC-FL",
+        "SW-C",
+        "VC"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S12",
+      "talker": "RAD-F",
+      "listener": "VC",
+      "size": 1000,
+      "period": 1000,
+      "latency": 300,
+      "jitter": 20,
+      "route": [
+        "RAD-F",
+        "ZC-FR",
+        "SW-C",
+        "VC"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S13",
+      "talker": "ADAS",
+      "listener": "VC",
+      "size": 1000,
+      "period": 1000,
+      "latency": 150,
+      "jitter": 10,
+      "route": [
+        "ADAS",
+        "SW-C",
+        "VC"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S14",
+      "talker": "VC",
+      "listener": "ADAS",
+      "size": 256,
+      "period": 1000,
+      "latency": 150,
+      "jitter": 10,
+      "route": [
+        "VC",
+        "SW-C",
+        "ADAS"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S15",
+      "talker": "ADAS",
+      "listener": "VC",
+      "size": 512,
+      "period": 500,
+      "latency": 100,
+      "jitter": 5,
+      "route": [
+        "ADAS",
+        "SW-C",
+        "VC"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S16",
+      "talker": "VC",
+      "listener": "ADAS",
+      "size": 512,
+      "period": 500,
+      "latency": 100,
+      "jitter": 5,
+      "route": [
+        "VC",
+        "SW-C",
+        "ADAS"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S17",
+      "talker": "VC",
+      "listener": "EPS",
+      "size": 128,
+      "period": 1000,
+      "latency": 100,
+      "jitter": 2,
+      "route": [
+        "VC",
+        "SW-C",
+        "ZC-FL",
+        "EPS"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S18",
+      "talker": "EPS",
+      "listener": "VC",
+      "size": 128,
+      "period": 1000,
+      "latency": 100,
+      "jitter": 2,
+      "route": [
+        "EPS",
+        "ZC-FL",
+        "SW-C",
+        "VC"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S19",
+      "talker": "VC",
+      "listener": "IBC",
+      "size": 128,
+      "period": 1000,
+      "latency": 100,
+      "jitter": 2,
+      "route": [
+        "VC",
+        "SW-C",
+        "ZC-FR",
+        "IBC"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S20",
+      "talker": "IBC",
+      "listener": "VC",
+      "size": 128,
+      "period": 1000,
+      "latency": 100,
+      "jitter": 2,
+      "route": [
+        "IBC",
+        "ZC-FR",
+        "SW-C",
+        "VC"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S21",
+      "talker": "VC",
+      "listener": "EDU",
+      "size": 128,
+      "period": 500,
+      "latency": 100,
+      "jitter": 2,
+      "route": [
+        "VC",
+        "SW-C",
+        "ZC-RR",
+        "EDU"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S22",
+      "talker": "EDU",
+      "listener": "VC",
+      "size": 128,
+      "period": 500,
+      "latency": 100,
+      "jitter": 2,
+      "route": [
+        "EDU",
+        "ZC-RR",
+        "SW-C",
+        "VC"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S23",
+      "talker": "EPS",
+      "listener": "ADAS",
+      "size": 128,
+      "period": 1000,
+      "latency": 200,
+      "jitter": 10,
+      "route": [
+        "EPS",
+        "ZC-FL",
+        "SW-C",
+        "ADAS"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S24",
+      "talker": "IBC",
+      "listener": "ADAS",
+      "size": 128,
+      "period": 1000,
+      "latency": 200,
+      "jitter": 10,
+      "route": [
+        "IBC",
+        "ZC-FR",
+        "SW-C",
+        "ADAS"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S25",
+      "talker": "IBC",
+      "listener": "EDU",
+      "size": 64,
+      "period": 1000,
+      "latency": 150,
+      "jitter": 5,
+      "route": [
+        "IBC",
+        "ZC-FR",
+        "ZC-RR",
+        "EDU"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S26",
+      "talker": "EPS",
+      "listener": "IBC",
+      "size": 64,
+      "period": 1000,
+      "latency": 150,
+      "jitter": 5,
+      "route": [
+        "EPS",
+        "ZC-FL",
+        "ZC-FR",
+        "IBC"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S27",
+      "talker": "BMS",
+      "listener": "VC",
+      "size": 256,
+      "period": 1000,
+      "latency": 500,
+      "jitter": 20,
+      "route": [
+        "BMS",
+        "ZC-RL",
+        "SW-C",
+        "VC"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S28",
+      "talker": "VC",
+      "listener": "BMS",
+      "size": 128,
+      "period": 1000,
+      "latency": 500,
+      "jitter": 20,
+      "route": [
+        "VC",
+        "SW-C",
+        "ZC-RL",
+        "BMS"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S29",
+      "talker": "BMS",
+      "listener": "OBC",
+      "size": 64,
+      "period": 2000,
+      "latency": 500,
+      "jitter": 50,
+      "route": [
+        "BMS",
+        "ZC-RL",
+        "OBC"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S30",
+      "talker": "BMS",
+      "listener": "EDU",
+      "size": 64,
+      "period": 2000,
+      "latency": 500,
+      "jitter": 50,
+      "route": [
+        "BMS",
+        "ZC-RL",
+        "ZC-RR",
+        "EDU"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S31",
+      "talker": "OBC",
+      "listener": "VC",
+      "size": 128,
+      "period": 2000,
+      "latency": 1000,
+      "jitter": 100,
+      "route": [
+        "OBC",
+        "ZC-RL",
+        "SW-C",
+        "VC"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S32",
+      "talker": "VC",
+      "listener": "OBC",
+      "size": 128,
+      "period": 2000,
+      "latency": 1000,
+      "jitter": 100,
+      "route": [
+        "VC",
+        "SW-C",
+        "ZC-RL",
+        "OBC"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S33",
+      "talker": "ADAS",
+      "listener": "HL-L",
+      "size": 256,
+      "period": 2000,
+      "latency": 1000,
+      "jitter": 50,
+      "route": [
+        "ADAS",
+        "SW-C",
+        "ZC-FL",
+        "HL-L"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S34",
+      "talker": "ADAS",
+      "listener": "HL-R",
+      "size": 256,
+      "period": 2000,
+      "latency": 1000,
+      "jitter": 50,
+      "route": [
+        "ADAS",
+        "SW-C",
+        "ZC-FR",
+        "HL-R"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S35",
+      "talker": "VC",
+      "listener": "TL",
+      "size": 64,
+      "period": 2000,
+      "latency": 2000,
+      "jitter": 100,
+      "route": [
+        "VC",
+        "SW-C",
+        "ZC-RR",
+        "TL"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S36",
+      "talker": "DOOR-L",
+      "listener": "VC",
+      "size": 64,
+      "period": 2000,
+      "latency": 2000,
+      "jitter": 100,
+      "route": [
+        "DOOR-L",
+        "ZC-RL",
+        "SW-C",
+        "VC"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S37",
+      "talker": "DOOR-R",
+      "listener": "VC",
+      "size": 64,
+      "period": 2000,
+      "latency": 2000,
+      "jitter": 100,
+      "route": [
+        "DOOR-R",
+        "ZC-RR",
+        "SW-C",
+        "VC"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S38",
+      "talker": "VC",
+      "listener": "DOOR-L",
+      "size": 64,
+      "period": 2000,
+      "latency": 2000,
+      "jitter": 100,
+      "route": [
+        "VC",
+        "SW-C",
+        "ZC-RL",
+        "DOOR-L"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S39",
+      "talker": "VC",
+      "listener": "DOOR-R",
+      "size": 64,
+      "period": 2000,
+      "latency": 2000,
+      "jitter": 100,
+      "route": [
+        "VC",
+        "SW-C",
+        "ZC-RR",
+        "DOOR-R"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S40",
+      "talker": "CAM-RV",
+      "listener": "IVI",
+      "size": 1500,
+      "period": 250,
+      "latency": 250,
+      "jitter": 20,
+      "route": [
+        "CAM-RV",
+        "ZC-RR",
+        "SW-C",
+        "IVI"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S41",
+      "talker": "CAM-SL",
+      "listener": "IVI",
+      "size": 1500,
+      "period": 1000,
+      "latency": 1000,
+      "jitter": 50,
+      "route": [
+        "CAM-SL",
+        "ZC-RL",
+        "SW-C",
+        "IVI"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S42",
+      "talker": "ADAS",
+      "listener": "CKP",
+      "size": 1000,
+      "period": 2000,
+      "latency": 1000,
+      "jitter": 100,
+      "route": [
+        "ADAS",
+        "SW-C",
+        "CKP"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S43",
+      "talker": "VC",
+      "listener": "CKP",
+      "size": 512,
+      "period": 2000,
+      "latency": 1000,
+      "jitter": 100,
+      "route": [
+        "VC",
+        "SW-C",
+        "CKP"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S44",
+      "talker": "IVI",
+      "listener": "CKP",
+      "size": 1000,
+      "period": 2000,
+      "latency": 2000,
+      "jitter": 200,
+      "route": [
+        "IVI",
+        "SW-C",
+        "CKP"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S45",
+      "talker": "CKP",
+      "listener": "VC",
+      "size": 128,
+      "period": 1000,
+      "latency": 500,
+      "jitter": 50,
+      "route": [
+        "CKP",
+        "SW-C",
+        "VC"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S46",
+      "talker": "CKP",
+      "listener": "ADAS",
+      "size": 256,
+      "period": 2000,
+      "latency": 500,
+      "jitter": 50,
+      "route": [
+        "CKP",
+        "SW-C",
+        "ADAS"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S47",
+      "talker": "TCU",
+      "listener": "ADAS",
+      "size": 1000,
+      "period": 1000,
+      "latency": 500,
+      "jitter": 50,
+      "route": [
+        "TCU",
+        "SW-C",
+        "ADAS"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S48",
+      "talker": "TCU",
+      "listener": "VC",
+      "size": 512,
+      "period": 2000,
+      "latency": 2000,
+      "jitter": 100,
+      "route": [
+        "TCU",
+        "SW-C",
+        "VC"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S49",
+      "talker": "VC",
+      "listener": "TCU",
+      "size": 512,
+      "period": 2000,
+      "latency": 2000,
+      "jitter": 100,
+      "route": [
+        "VC",
+        "SW-C",
+        "TCU"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S50",
+      "talker": "TCU",
+      "listener": "IVI",
+      "size": 1500,
+      "period": 1000,
+      "latency": 1000,
+      "jitter": 100,
+      "route": [
+        "TCU",
+        "SW-C",
+        "IVI"
+      ],
+      "withinPeriod": true
+    }
+  ],
+  "gcl": null
+}

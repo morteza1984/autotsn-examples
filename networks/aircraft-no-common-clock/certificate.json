@@ -1,0 +1,3801 @@
+{
+  "format": "autotsn-certificate/1",
+  "specification": "AutoTSN schedule specification, draft of 2026-12-15",
+  "tool": {
+    "name": "AutoTSN Studio",
+    "version": "2.0.0",
+    "build": "dev"
+  },
+  "createdAt": "2026-12-29T00:35:54.821Z",
+  "network": "Aircraft, no common clock",
+  "windowsFrom": "no windows: every stream travels in a class with credit-based shaping, and the devices need no common clock",
+  "statement": "If assumptions B1–B9 hold and every obligation below holds, every frame of every stream arrives within its latency limit after its talker began to send it, the time it takes varies by no more than the stream's jitter limit, it arrives before the talker's next one is due where the stream is marked within-period, and the exports set exactly the bandwidths these worst cases were calculated with. No window and no clock synchronisation is needed. The worst cases themselves are calculated, not machine-proven: scripts/verify_shaping.py calculates them again. A frame that is lost or not sent is outside this statement. Where a stream sends messages of several frames (framesPerMessage), all this counts for the whole message: from the moment it is ready until its last frame has arrived.",
+  "assumptions": [
+    {
+      "id": "B1",
+      "text": "Every device runs on its own clock, at most 100 ppm fast or slow; every link sends at its line rate by the clock of the device that sends."
+    },
+    {
+      "id": "B2",
+      "text": "The frame overhead covers every byte on the wire beyond the frame size."
+    },
+    {
+      "id": "B3",
+      "text": "The signal needs at most 5 ns per metre of cable."
+    },
+    {
+      "id": "B4",
+      "text": "A device sends a frame on only after it has received it completely, and at most its bridge delay later."
+    },
+    {
+      "id": "B5",
+      "text": "Every port, also that of the talkers, shapes its classes as IEEE 802.1Qav says with the idle slopes of this certificate, the higher class first."
+    },
+    {
+      "id": "B6",
+      "text": "Every talker sends at most one message per period of its own clock and stream, at any moment it likes: one frame, or as many as inputs.streams says (framesPerMessage), none larger than planned."
+    },
+    {
+      "id": "B7",
+      "text": "All other traffic uses lower priorities than the shaped classes, with frames no longer than creditShaping.basis says; exceptions are the other traffic stated there."
+    },
+    {
+      "id": "B8",
+      "text": "Frames of one class leave a port in the order they arrived there, and are not lost."
+    },
+    {
+      "id": "B9",
+      "text": "The frames of a message are ready at once. Where creditShaping.talkerQueues names a queue for the stream, its talker hands them over to the queue of their class one by one, as soon as a credit with the idle slope given there allows; elsewhere all at once."
+    }
+  ],
+  "result": {
+    "holds": true,
+    "obligations": 430,
+    "failed": 0,
+    "rules": [
+      {
+        "rule": "W1",
+        "meaning": "every port on every route shapes the class of its streams",
+        "instances": 146,
+        "failed": 0,
+        "smallestMargin": 0
+      },
+      {
+        "rule": "W2",
+        "meaning": "worst-case latency of every stream within its limit",
+        "instances": 56,
+        "failed": 0,
+        "smallestMargin": 1753290.5319063812
+      },
+      {
+        "rule": "W3",
+        "meaning": "worst-case jitter of every stream within its limit",
+        "instances": 56,
+        "failed": 0,
+        "smallestMargin": 767838.5319063812
+      },
+      {
+        "rule": "W4",
+        "meaning": "streams marked within-period: the worst-case latency is at most one period, so a frame arrives before the talker's next one is due",
+        "instances": 56,
+        "failed": 0,
+        "smallestMargin": 9753290.531906381
+      },
+      {
+        "rule": "W8",
+        "meaning": "every queue of a stream in its talker hands over a whole message within one period, so messages never wait for each other there",
+        "instances": 9,
+        "failed": 0,
+        "smallestMargin": 5680
+      },
+      {
+        "rule": "W5",
+        "meaning": "every class reserves at least what its streams send, with the fastest talker and the slowest port the assumptions allow",
+        "instances": 52,
+        "failed": 0,
+        "smallestMargin": 74783156
+      },
+      {
+        "rule": "W6",
+        "meaning": "the classes of a port reserve no more than its line rate together",
+        "instances": 52,
+        "failed": 0,
+        "smallestMargin": 25000
+      },
+      {
+        "rule": "W7",
+        "meaning": "every export, read back, gives exactly these bandwidths and filters and no gate list, and its forwarding entries (if exported) lead every stream along its route",
+        "instances": 3,
+        "failed": 0,
+        "smallestMargin": 0
+      }
+    ],
+    "failedObligations": [],
+    "tightestTimingMargins": [
+      [
+        "W3",
+        "S28: worst-case jitter",
+        232161.46809361872,
+        "<=",
+        1000000,
+        767838.5319063812
+      ],
+      [
+        "W3",
+        "S30: worst-case jitter",
+        232161.46809361872,
+        "<=",
+        1000000,
+        767838.5319063812
+      ],
+      [
+        "W3",
+        "S32: worst-case jitter",
+        232161.46809361872,
+        "<=",
+        1000000,
+        767838.5319063812
+      ],
+      [
+        "W3",
+        "S34: worst-case jitter",
+        232161.46809361872,
+        "<=",
+        1000000,
+        767838.5319063812
+      ],
+      [
+        "W3",
+        "S27: worst-case jitter",
+        194152.46809361872,
+        "<=",
+        1000000,
+        805847.5319063812
+      ],
+      [
+        "W3",
+        "S29: worst-case jitter",
+        194152.46809361872,
+        "<=",
+        1000000,
+        805847.5319063812
+      ],
+      [
+        "W3",
+        "S31: worst-case jitter",
+        194152.46809361872,
+        "<=",
+        1000000,
+        805847.5319063812
+      ],
+      [
+        "W3",
+        "S33: worst-case jitter",
+        194152.46809361872,
+        "<=",
+        1000000,
+        805847.5319063812
+      ],
+      [
+        "W3",
+        "S3: worst-case jitter",
+        191208.46809361872,
+        "<=",
+        1000000,
+        808791.5319063812
+      ],
+      [
+        "W3",
+        "S5: worst-case jitter",
+        191208.46809361872,
+        "<=",
+        1000000,
+        808791.5319063812
+      ],
+      [
+        "W3",
+        "S7: worst-case jitter",
+        191208.46809361872,
+        "<=",
+        1000000,
+        808791.5319063812
+      ],
+      [
+        "W3",
+        "S9: worst-case jitter",
+        191208.46809361872,
+        "<=",
+        1000000,
+        808791.5319063812
+      ],
+      [
+        "W3",
+        "S4: worst-case jitter",
+        190284.46809361872,
+        "<=",
+        1000000,
+        809715.5319063812
+      ],
+      [
+        "W3",
+        "S6: worst-case jitter",
+        190284.46809361872,
+        "<=",
+        1000000,
+        809715.5319063812
+      ],
+      [
+        "W3",
+        "S8: worst-case jitter",
+        190284.46809361872,
+        "<=",
+        1000000,
+        809715.5319063812
+      ],
+      [
+        "W3",
+        "S10: worst-case jitter",
+        190284.46809361872,
+        "<=",
+        1000000,
+        809715.5319063812
+      ],
+      [
+        "W3",
+        "S1: worst-case jitter",
+        189094.21604320864,
+        "<=",
+        1000000,
+        810905.7839567914
+      ],
+      [
+        "W3",
+        "S25: worst-case jitter",
+        189094.21604320864,
+        "<=",
+        1000000,
+        810905.7839567914
+      ],
+      [
+        "W3",
+        "S11: worst-case jitter",
+        60288.21604320864,
+        "<=",
+        1000000,
+        939711.7839567914
+      ],
+      [
+        "W3",
+        "S35: worst-case jitter",
+        60288.21604320864,
+        "<=",
+        1000000,
+        939711.7839567914
+      ]
+    ]
+  },
+  "sha256": {
+    "inputs": "7912adc82ece11dad4ac85a831159624530f3666589b0d72dacad72dc5aa88b6",
+    "export_taprio": "8f27ada1b4400568969bfc13cb99c95b06c70e2bca61482bff8731261ede4551",
+    "export_yang": "8134071a5030ed0f82f42c604a0ad5616f9749cb7506e07e3c748cc4bc96ca5b",
+    "export_json": "f621b779576543330d7f3f1076e1e27dbb17c71e0b94194b9e8b3138748b3f5c"
+  },
+  "inputs": {
+    "devices": [
+      {
+        "id": "SW-A1",
+        "clockMarginNs": 0,
+        "bridgeDelayNs": 1000
+      },
+      {
+        "id": "SW-A2",
+        "clockMarginNs": 0,
+        "bridgeDelayNs": 1000
+      },
+      {
+        "id": "SW-B1",
+        "clockMarginNs": 0,
+        "bridgeDelayNs": 1000
+      },
+      {
+        "id": "SW-B2",
+        "clockMarginNs": 0,
+        "bridgeDelayNs": 1000
+      },
+      {
+        "id": "FCC-1",
+        "clockMarginNs": 0,
+        "bridgeDelayNs": 1000
+      },
+      {
+        "id": "FCC-2",
+        "clockMarginNs": 0,
+        "bridgeDelayNs": 1000
+      },
+      {
+        "id": "ADC-1",
+        "clockMarginNs": 0,
+        "bridgeDelayNs": 1000
+      },
+      {
+        "id": "ADC-2",
+        "clockMarginNs": 0,
+        "bridgeDelayNs": 1000
+      },
+      {
+        "id": "DU-1",
+        "clockMarginNs": 0,
+        "bridgeDelayNs": 1000
+      },
+      {
+        "id": "DU-2",
+        "clockMarginNs": 0,
+        "bridgeDelayNs": 1000
+      },
+      {
+        "id": "EEC-1",
+        "clockMarginNs": 0,
+        "bridgeDelayNs": 1000
+      },
+      {
+        "id": "EEC-2",
+        "clockMarginNs": 0,
+        "bridgeDelayNs": 1000
+      },
+      {
+        "id": "ACT-AL",
+        "clockMarginNs": 0,
+        "bridgeDelayNs": 1000
+      },
+      {
+        "id": "ACT-AR",
+        "clockMarginNs": 0,
+        "bridgeDelayNs": 1000
+      },
+      {
+        "id": "ACT-EL",
+        "clockMarginNs": 0,
+        "bridgeDelayNs": 1000
+      },
+      {
+        "id": "ACT-RU",
+        "clockMarginNs": 0,
+        "bridgeDelayNs": 1000
+      },
+      {
+        "id": "COM-1",
+        "clockMarginNs": 0,
+        "bridgeDelayNs": 1000
+      },
+      {
+        "id": "RDC-1",
+        "clockMarginNs": 0,
+        "bridgeDelayNs": 1000
+      },
+      {
+        "id": "RDC-3",
+        "clockMarginNs": 0,
+        "bridgeDelayNs": 1000
+      },
+      {
+        "id": "COM-2",
+        "clockMarginNs": 0,
+        "bridgeDelayNs": 1000
+      },
+      {
+        "id": "RDC-2",
+        "clockMarginNs": 0,
+        "bridgeDelayNs": 1000
+      },
+      {
+        "id": "SRV-1",
+        "clockMarginNs": 0,
+        "bridgeDelayNs": 1000
+      },
+      {
+        "id": "PL-1",
+        "clockMarginNs": 0,
+        "bridgeDelayNs": 1000
+      },
+      {
+        "id": "RDC-4",
+        "clockMarginNs": 0,
+        "bridgeDelayNs": 1000
+      }
+    ],
+    "links": [
+      {
+        "between": [
+          "SW-A1",
+          "SW-A2"
+        ],
+        "rateMbps": 1000,
+        "cableNs": 175
+      },
+      {
+        "between": [
+          "SW-B1",
+          "SW-B2"
+        ],
+        "rateMbps": 1000,
+        "cableNs": 175
+      },
+      {
+        "between": [
+          "FCC-1",
+          "SW-A1"
+        ],
+        "rateMbps": 1000,
+        "cableNs": 40
+      },
+      {
+        "between": [
+          "FCC-1",
+          "SW-B1"
+        ],
+        "rateMbps": 1000,
+        "cableNs": 40
+      },
+      {
+        "between": [
+          "FCC-2",
+          "SW-A1"
+        ],
+        "rateMbps": 1000,
+        "cableNs": 40
+      },
+      {
+        "between": [
+          "FCC-2",
+          "SW-B1"
+        ],
+        "rateMbps": 1000,
+        "cableNs": 40
+      },
+      {
+        "between": [
+          "ADC-1",
+          "SW-A1"
+        ],
+        "rateMbps": 100,
+        "cableNs": 40
+      },
+      {
+        "between": [
+          "ADC-1",
+          "SW-B1"
+        ],
+        "rateMbps": 100,
+        "cableNs": 40
+      },
+      {
+        "between": [
+          "ADC-2",
+          "SW-A1"
+        ],
+        "rateMbps": 100,
+        "cableNs": 40
+      },
+      {
+        "between": [
+          "ADC-2",
+          "SW-B1"
+        ],
+        "rateMbps": 100,
+        "cableNs": 40
+      },
+      {
+        "between": [
+          "DU-1",
+          "SW-A1"
+        ],
+        "rateMbps": 1000,
+        "cableNs": 40
+      },
+      {
+        "between": [
+          "DU-1",
+          "SW-B1"
+        ],
+        "rateMbps": 1000,
+        "cableNs": 40
+      },
+      {
+        "between": [
+          "DU-2",
+          "SW-A1"
+        ],
+        "rateMbps": 1000,
+        "cableNs": 40
+      },
+      {
+        "between": [
+          "DU-2",
+          "SW-B1"
+        ],
+        "rateMbps": 1000,
+        "cableNs": 40
+      },
+      {
+        "between": [
+          "EEC-1",
+          "SW-A2"
+        ],
+        "rateMbps": 100,
+        "cableNs": 125
+      },
+      {
+        "between": [
+          "EEC-1",
+          "SW-B2"
+        ],
+        "rateMbps": 100,
+        "cableNs": 125
+      },
+      {
+        "between": [
+          "EEC-2",
+          "SW-A2"
+        ],
+        "rateMbps": 100,
+        "cableNs": 125
+      },
+      {
+        "between": [
+          "EEC-2",
+          "SW-B2"
+        ],
+        "rateMbps": 100,
+        "cableNs": 125
+      },
+      {
+        "between": [
+          "ACT-AL",
+          "SW-A2"
+        ],
+        "rateMbps": 100,
+        "cableNs": 125
+      },
+      {
+        "between": [
+          "ACT-AL",
+          "SW-B2"
+        ],
+        "rateMbps": 100,
+        "cableNs": 125
+      },
+      {
+        "between": [
+          "ACT-AR",
+          "SW-A2"
+        ],
+        "rateMbps": 100,
+        "cableNs": 125
+      },
+      {
+        "between": [
+          "ACT-AR",
+          "SW-B2"
+        ],
+        "rateMbps": 100,
+        "cableNs": 125
+      },
+      {
+        "between": [
+          "ACT-EL",
+          "SW-A2"
+        ],
+        "rateMbps": 100,
+        "cableNs": 125
+      },
+      {
+        "between": [
+          "ACT-EL",
+          "SW-B2"
+        ],
+        "rateMbps": 100,
+        "cableNs": 125
+      },
+      {
+        "between": [
+          "ACT-RU",
+          "SW-A2"
+        ],
+        "rateMbps": 100,
+        "cableNs": 125
+      },
+      {
+        "between": [
+          "ACT-RU",
+          "SW-B2"
+        ],
+        "rateMbps": 100,
+        "cableNs": 125
+      },
+      {
+        "between": [
+          "COM-1",
+          "SW-A1"
+        ],
+        "rateMbps": 1000,
+        "cableNs": 50
+      },
+      {
+        "between": [
+          "RDC-1",
+          "SW-A1"
+        ],
+        "rateMbps": 100,
+        "cableNs": 50
+      },
+      {
+        "between": [
+          "RDC-3",
+          "SW-A2"
+        ],
+        "rateMbps": 100,
+        "cableNs": 50
+      },
+      {
+        "between": [
+          "COM-2",
+          "SW-B1"
+        ],
+        "rateMbps": 1000,
+        "cableNs": 50
+      },
+      {
+        "between": [
+          "RDC-2",
+          "SW-B1"
+        ],
+        "rateMbps": 100,
+        "cableNs": 50
+      },
+      {
+        "between": [
+          "SRV-1",
+          "SW-B1"
+        ],
+        "rateMbps": 1000,
+        "cableNs": 50
+      },
+      {
+        "between": [
+          "PL-1",
+          "SW-B2"
+        ],
+        "rateMbps": 1000,
+        "cableNs": 50
+      },
+      {
+        "between": [
+          "RDC-4",
+          "SW-B2"
+        ],
+        "rateMbps": 100,
+        "cableNs": 50
+      }
+    ],
+    "frameOverheadBytes": 20,
+    "commonClock": false,
+    "tasPcps": [],
+    "streams": [
+      {
+        "id": "S1",
+        "talker": "ADC-1",
+        "listener": "FCC-1",
+        "route": [
+          "ADC-1",
+          "SW-A1",
+          "FCC-1"
+        ],
+        "sizeBytes": 128,
+        "periodUs": 10000,
+        "latencyUs": 2000,
+        "jitterUs": 1000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S2",
+        "talker": "ADC-1",
+        "listener": "DU-1",
+        "route": [
+          "ADC-1",
+          "SW-A1",
+          "DU-1"
+        ],
+        "sizeBytes": 256,
+        "periodUs": 40000,
+        "latencyUs": 10000,
+        "jitterUs": 5000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S3",
+        "talker": "FCC-1",
+        "listener": "ACT-AL",
+        "route": [
+          "FCC-1",
+          "SW-A1",
+          "SW-A2",
+          "ACT-AL"
+        ],
+        "sizeBytes": 128,
+        "periodUs": 10000,
+        "latencyUs": 2000,
+        "jitterUs": 1000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S4",
+        "talker": "ACT-AL",
+        "listener": "FCC-1",
+        "route": [
+          "ACT-AL",
+          "SW-A2",
+          "SW-A1",
+          "FCC-1"
+        ],
+        "sizeBytes": 128,
+        "periodUs": 10000,
+        "latencyUs": 2000,
+        "jitterUs": 1000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S5",
+        "talker": "FCC-1",
+        "listener": "ACT-AR",
+        "route": [
+          "FCC-1",
+          "SW-A1",
+          "SW-A2",
+          "ACT-AR"
+        ],
+        "sizeBytes": 128,
+        "periodUs": 10000,
+        "latencyUs": 2000,
+        "jitterUs": 1000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S6",
+        "talker": "ACT-AR",
+        "listener": "FCC-1",
+        "route": [
+          "ACT-AR",
+          "SW-A2",
+          "SW-A1",
+          "FCC-1"
+        ],
+        "sizeBytes": 128,
+        "periodUs": 10000,
+        "latencyUs": 2000,
+        "jitterUs": 1000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S7",
+        "talker": "FCC-1",
+        "listener": "ACT-EL",
+        "route": [
+          "FCC-1",
+          "SW-A1",
+          "SW-A2",
+          "ACT-EL"
+        ],
+        "sizeBytes": 128,
+        "periodUs": 10000,
+        "latencyUs": 2000,
+        "jitterUs": 1000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S8",
+        "talker": "ACT-EL",
+        "listener": "FCC-1",
+        "route": [
+          "ACT-EL",
+          "SW-A2",
+          "SW-A1",
+          "FCC-1"
+        ],
+        "sizeBytes": 128,
+        "periodUs": 10000,
+        "latencyUs": 2000,
+        "jitterUs": 1000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S9",
+        "talker": "FCC-1",
+        "listener": "ACT-RU",
+        "route": [
+          "FCC-1",
+          "SW-A1",
+          "SW-A2",
+          "ACT-RU"
+        ],
+        "sizeBytes": 128,
+        "periodUs": 10000,
+        "latencyUs": 2000,
+        "jitterUs": 1000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S10",
+        "talker": "ACT-RU",
+        "listener": "FCC-1",
+        "route": [
+          "ACT-RU",
+          "SW-A2",
+          "SW-A1",
+          "FCC-1"
+        ],
+        "sizeBytes": 128,
+        "periodUs": 10000,
+        "latencyUs": 2000,
+        "jitterUs": 1000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S11",
+        "talker": "FCC-1",
+        "listener": "FCC-2",
+        "route": [
+          "FCC-1",
+          "SW-A1",
+          "FCC-2"
+        ],
+        "sizeBytes": 256,
+        "periodUs": 10000,
+        "latencyUs": 2000,
+        "jitterUs": 1000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S12",
+        "talker": "FCC-1",
+        "listener": "EEC-1",
+        "route": [
+          "FCC-1",
+          "SW-A1",
+          "SW-A2",
+          "EEC-1"
+        ],
+        "sizeBytes": 128,
+        "periodUs": 20000,
+        "latencyUs": 5000,
+        "jitterUs": 2500,
+        "withinPeriod": true
+      },
+      {
+        "id": "S13",
+        "talker": "EEC-1",
+        "listener": "FCC-1",
+        "route": [
+          "EEC-1",
+          "SW-A2",
+          "SW-A1",
+          "FCC-1"
+        ],
+        "sizeBytes": 256,
+        "periodUs": 20000,
+        "latencyUs": 5000,
+        "jitterUs": 2500,
+        "withinPeriod": true
+      },
+      {
+        "id": "S14",
+        "talker": "EEC-1",
+        "listener": "DU-1",
+        "route": [
+          "EEC-1",
+          "SW-A2",
+          "SW-A1",
+          "DU-1"
+        ],
+        "sizeBytes": 512,
+        "periodUs": 40000,
+        "latencyUs": 10000,
+        "jitterUs": 5000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S15",
+        "talker": "FCC-1",
+        "listener": "DU-1",
+        "route": [
+          "FCC-1",
+          "SW-A1",
+          "DU-1"
+        ],
+        "sizeBytes": 1400,
+        "framesPerMessage": 4,
+        "periodUs": 40000,
+        "latencyUs": 20000,
+        "jitterUs": 10000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S16",
+        "talker": "DU-1",
+        "listener": "FCC-1",
+        "route": [
+          "DU-1",
+          "SW-A1",
+          "FCC-1"
+        ],
+        "sizeBytes": 128,
+        "periodUs": 40000,
+        "latencyUs": 10000,
+        "jitterUs": 5000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S17",
+        "talker": "RDC-1",
+        "listener": "FCC-1",
+        "route": [
+          "RDC-1",
+          "SW-A1",
+          "FCC-1"
+        ],
+        "sizeBytes": 512,
+        "periodUs": 40000,
+        "latencyUs": 10000,
+        "jitterUs": 5000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S18",
+        "talker": "FCC-1",
+        "listener": "RDC-1",
+        "route": [
+          "FCC-1",
+          "SW-A1",
+          "RDC-1"
+        ],
+        "sizeBytes": 256,
+        "periodUs": 40000,
+        "latencyUs": 10000,
+        "jitterUs": 5000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S19",
+        "talker": "RDC-1",
+        "listener": "DU-1",
+        "route": [
+          "RDC-1",
+          "SW-A1",
+          "DU-1"
+        ],
+        "sizeBytes": 512,
+        "periodUs": 80000,
+        "latencyUs": 20000,
+        "jitterUs": 10000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S20",
+        "talker": "RDC-3",
+        "listener": "FCC-1",
+        "route": [
+          "RDC-3",
+          "SW-A2",
+          "SW-A1",
+          "FCC-1"
+        ],
+        "sizeBytes": 512,
+        "periodUs": 40000,
+        "latencyUs": 10000,
+        "jitterUs": 5000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S21",
+        "talker": "FCC-1",
+        "listener": "RDC-3",
+        "route": [
+          "FCC-1",
+          "SW-A1",
+          "SW-A2",
+          "RDC-3"
+        ],
+        "sizeBytes": 256,
+        "periodUs": 40000,
+        "latencyUs": 10000,
+        "jitterUs": 5000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S22",
+        "talker": "RDC-3",
+        "listener": "DU-1",
+        "route": [
+          "RDC-3",
+          "SW-A2",
+          "SW-A1",
+          "DU-1"
+        ],
+        "sizeBytes": 512,
+        "periodUs": 80000,
+        "latencyUs": 20000,
+        "jitterUs": 10000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S23",
+        "talker": "FCC-1",
+        "listener": "COM-1",
+        "route": [
+          "FCC-1",
+          "SW-A1",
+          "COM-1"
+        ],
+        "sizeBytes": 512,
+        "periodUs": 80000,
+        "latencyUs": 20000,
+        "jitterUs": 10000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S24",
+        "talker": "COM-1",
+        "listener": "FCC-1",
+        "route": [
+          "COM-1",
+          "SW-A1",
+          "FCC-1"
+        ],
+        "sizeBytes": 512,
+        "periodUs": 80000,
+        "latencyUs": 20000,
+        "jitterUs": 10000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S25",
+        "talker": "ADC-2",
+        "listener": "FCC-2",
+        "route": [
+          "ADC-2",
+          "SW-B1",
+          "FCC-2"
+        ],
+        "sizeBytes": 128,
+        "periodUs": 10000,
+        "latencyUs": 2000,
+        "jitterUs": 1000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S26",
+        "talker": "ADC-2",
+        "listener": "DU-2",
+        "route": [
+          "ADC-2",
+          "SW-B1",
+          "DU-2"
+        ],
+        "sizeBytes": 256,
+        "periodUs": 40000,
+        "latencyUs": 10000,
+        "jitterUs": 5000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S27",
+        "talker": "FCC-2",
+        "listener": "ACT-AL",
+        "route": [
+          "FCC-2",
+          "SW-B1",
+          "SW-B2",
+          "ACT-AL"
+        ],
+        "sizeBytes": 128,
+        "periodUs": 10000,
+        "latencyUs": 2000,
+        "jitterUs": 1000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S28",
+        "talker": "ACT-AL",
+        "listener": "FCC-2",
+        "route": [
+          "ACT-AL",
+          "SW-B2",
+          "SW-B1",
+          "FCC-2"
+        ],
+        "sizeBytes": 128,
+        "periodUs": 10000,
+        "latencyUs": 2000,
+        "jitterUs": 1000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S29",
+        "talker": "FCC-2",
+        "listener": "ACT-AR",
+        "route": [
+          "FCC-2",
+          "SW-B1",
+          "SW-B2",
+          "ACT-AR"
+        ],
+        "sizeBytes": 128,
+        "periodUs": 10000,
+        "latencyUs": 2000,
+        "jitterUs": 1000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S30",
+        "talker": "ACT-AR",
+        "listener": "FCC-2",
+        "route": [
+          "ACT-AR",
+          "SW-B2",
+          "SW-B1",
+          "FCC-2"
+        ],
+        "sizeBytes": 128,
+        "periodUs": 10000,
+        "latencyUs": 2000,
+        "jitterUs": 1000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S31",
+        "talker": "FCC-2",
+        "listener": "ACT-EL",
+        "route": [
+          "FCC-2",
+          "SW-B1",
+          "SW-B2",
+          "ACT-EL"
+        ],
+        "sizeBytes": 128,
+        "periodUs": 10000,
+        "latencyUs": 2000,
+        "jitterUs": 1000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S32",
+        "talker": "ACT-EL",
+        "listener": "FCC-2",
+        "route": [
+          "ACT-EL",
+          "SW-B2",
+          "SW-B1",
+          "FCC-2"
+        ],
+        "sizeBytes": 128,
+        "periodUs": 10000,
+        "latencyUs": 2000,
+        "jitterUs": 1000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S33",
+        "talker": "FCC-2",
+        "listener": "ACT-RU",
+        "route": [
+          "FCC-2",
+          "SW-B1",
+          "SW-B2",
+          "ACT-RU"
+        ],
+        "sizeBytes": 128,
+        "periodUs": 10000,
+        "latencyUs": 2000,
+        "jitterUs": 1000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S34",
+        "talker": "ACT-RU",
+        "listener": "FCC-2",
+        "route": [
+          "ACT-RU",
+          "SW-B2",
+          "SW-B1",
+          "FCC-2"
+        ],
+        "sizeBytes": 128,
+        "periodUs": 10000,
+        "latencyUs": 2000,
+        "jitterUs": 1000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S35",
+        "talker": "FCC-2",
+        "listener": "FCC-1",
+        "route": [
+          "FCC-2",
+          "SW-B1",
+          "FCC-1"
+        ],
+        "sizeBytes": 256,
+        "periodUs": 10000,
+        "latencyUs": 2000,
+        "jitterUs": 1000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S36",
+        "talker": "FCC-2",
+        "listener": "EEC-2",
+        "route": [
+          "FCC-2",
+          "SW-B1",
+          "SW-B2",
+          "EEC-2"
+        ],
+        "sizeBytes": 128,
+        "periodUs": 20000,
+        "latencyUs": 5000,
+        "jitterUs": 2500,
+        "withinPeriod": true
+      },
+      {
+        "id": "S37",
+        "talker": "EEC-2",
+        "listener": "FCC-2",
+        "route": [
+          "EEC-2",
+          "SW-B2",
+          "SW-B1",
+          "FCC-2"
+        ],
+        "sizeBytes": 256,
+        "periodUs": 20000,
+        "latencyUs": 5000,
+        "jitterUs": 2500,
+        "withinPeriod": true
+      },
+      {
+        "id": "S38",
+        "talker": "EEC-2",
+        "listener": "DU-2",
+        "route": [
+          "EEC-2",
+          "SW-B2",
+          "SW-B1",
+          "DU-2"
+        ],
+        "sizeBytes": 512,
+        "periodUs": 40000,
+        "latencyUs": 10000,
+        "jitterUs": 5000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S39",
+        "talker": "FCC-2",
+        "listener": "DU-2",
+        "route": [
+          "FCC-2",
+          "SW-B1",
+          "DU-2"
+        ],
+        "sizeBytes": 1400,
+        "framesPerMessage": 4,
+        "periodUs": 40000,
+        "latencyUs": 20000,
+        "jitterUs": 10000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S40",
+        "talker": "DU-2",
+        "listener": "FCC-2",
+        "route": [
+          "DU-2",
+          "SW-B1",
+          "FCC-2"
+        ],
+        "sizeBytes": 128,
+        "periodUs": 40000,
+        "latencyUs": 10000,
+        "jitterUs": 5000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S41",
+        "talker": "RDC-2",
+        "listener": "FCC-2",
+        "route": [
+          "RDC-2",
+          "SW-B1",
+          "FCC-2"
+        ],
+        "sizeBytes": 512,
+        "periodUs": 40000,
+        "latencyUs": 10000,
+        "jitterUs": 5000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S42",
+        "talker": "FCC-2",
+        "listener": "RDC-2",
+        "route": [
+          "FCC-2",
+          "SW-B1",
+          "RDC-2"
+        ],
+        "sizeBytes": 256,
+        "periodUs": 40000,
+        "latencyUs": 10000,
+        "jitterUs": 5000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S43",
+        "talker": "RDC-2",
+        "listener": "DU-2",
+        "route": [
+          "RDC-2",
+          "SW-B1",
+          "DU-2"
+        ],
+        "sizeBytes": 512,
+        "periodUs": 80000,
+        "latencyUs": 20000,
+        "jitterUs": 10000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S44",
+        "talker": "RDC-4",
+        "listener": "FCC-2",
+        "route": [
+          "RDC-4",
+          "SW-B2",
+          "SW-B1",
+          "FCC-2"
+        ],
+        "sizeBytes": 512,
+        "periodUs": 40000,
+        "latencyUs": 10000,
+        "jitterUs": 5000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S45",
+        "talker": "FCC-2",
+        "listener": "RDC-4",
+        "route": [
+          "FCC-2",
+          "SW-B1",
+          "SW-B2",
+          "RDC-4"
+        ],
+        "sizeBytes": 256,
+        "periodUs": 40000,
+        "latencyUs": 10000,
+        "jitterUs": 5000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S46",
+        "talker": "RDC-4",
+        "listener": "DU-2",
+        "route": [
+          "RDC-4",
+          "SW-B2",
+          "SW-B1",
+          "DU-2"
+        ],
+        "sizeBytes": 512,
+        "periodUs": 80000,
+        "latencyUs": 20000,
+        "jitterUs": 10000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S47",
+        "talker": "FCC-2",
+        "listener": "COM-2",
+        "route": [
+          "FCC-2",
+          "SW-B1",
+          "COM-2"
+        ],
+        "sizeBytes": 512,
+        "periodUs": 80000,
+        "latencyUs": 20000,
+        "jitterUs": 10000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S48",
+        "talker": "COM-2",
+        "listener": "FCC-2",
+        "route": [
+          "COM-2",
+          "SW-B1",
+          "FCC-2"
+        ],
+        "sizeBytes": 512,
+        "periodUs": 80000,
+        "latencyUs": 20000,
+        "jitterUs": 10000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S49",
+        "talker": "PL-1",
+        "listener": "SRV-1",
+        "route": [
+          "PL-1",
+          "SW-B2",
+          "SW-B1",
+          "SRV-1"
+        ],
+        "sizeBytes": 1500,
+        "framesPerMessage": 16,
+        "periodUs": 40000,
+        "latencyUs": 40000,
+        "jitterUs": 20000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S50",
+        "talker": "PL-1",
+        "listener": "SRV-1",
+        "route": [
+          "PL-1",
+          "SW-B2",
+          "SW-B1",
+          "SRV-1"
+        ],
+        "sizeBytes": 1500,
+        "framesPerMessage": 16,
+        "periodUs": 40000,
+        "latencyUs": 40000,
+        "jitterUs": 20000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S51",
+        "talker": "PL-1",
+        "listener": "SRV-1",
+        "route": [
+          "PL-1",
+          "SW-B2",
+          "SW-B1",
+          "SRV-1"
+        ],
+        "sizeBytes": 1500,
+        "framesPerMessage": 16,
+        "periodUs": 40000,
+        "latencyUs": 40000,
+        "jitterUs": 20000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S52",
+        "talker": "PL-1",
+        "listener": "SRV-1",
+        "route": [
+          "PL-1",
+          "SW-B2",
+          "SW-B1",
+          "SRV-1"
+        ],
+        "sizeBytes": 1500,
+        "framesPerMessage": 16,
+        "periodUs": 40000,
+        "latencyUs": 40000,
+        "jitterUs": 20000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S53",
+        "talker": "PL-1",
+        "listener": "COM-2",
+        "route": [
+          "PL-1",
+          "SW-B2",
+          "SW-B1",
+          "COM-2"
+        ],
+        "sizeBytes": 1500,
+        "framesPerMessage": 12,
+        "periodUs": 80000,
+        "latencyUs": 40000,
+        "jitterUs": 20000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S54",
+        "talker": "SRV-1",
+        "listener": "COM-2",
+        "route": [
+          "SRV-1",
+          "SW-B1",
+          "COM-2"
+        ],
+        "sizeBytes": 1500,
+        "framesPerMessage": 12,
+        "periodUs": 80000,
+        "latencyUs": 40000,
+        "jitterUs": 20000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S55",
+        "talker": "SRV-1",
+        "listener": "PL-1",
+        "route": [
+          "SRV-1",
+          "SW-B1",
+          "SW-B2",
+          "PL-1"
+        ],
+        "sizeBytes": 256,
+        "periodUs": 80000,
+        "latencyUs": 20000,
+        "jitterUs": 10000,
+        "withinPeriod": true
+      },
+      {
+        "id": "S56",
+        "talker": "SRV-1",
+        "listener": "DU-2",
+        "route": [
+          "SRV-1",
+          "SW-B1",
+          "DU-2"
+        ],
+        "sizeBytes": 1400,
+        "framesPerMessage": 4,
+        "periodUs": 40000,
+        "latencyUs": 20000,
+        "jitterUs": 10000,
+        "withinPeriod": true
+      }
+    ],
+    "windows": []
+  },
+  "derived": [],
+  "forwarding": {
+    "meaning": "Static forwarding entries exported with the gate lists. Each stream is recognised by its destination address and VLAN; every switch on its route must send it to the port of the next link, and both ports it uses there must be members of the VLAN. The entries themselves follow from the routes in inputs; ports gives each switch port's interface name and number per link. Compared with the files in G7 and by scripts/verify-certificate.mjs. noEntries: devices on a route that are neither switches nor marked as having a built-in switch; no entries are exported for them. builtInSwitches (if present): end stations on a route whose built-in switch gets entries like any switch. innerPorts (if present): the port of such a switch towards its own device, for the streams the device sends or receives itself; bridge: true means the Linux bridge interface itself.",
+    "streams": [
+      {
+        "id": "S1",
+        "mac": "91:E0:F0:00:00:01",
+        "vlan": 1
+      },
+      {
+        "id": "S2",
+        "mac": "91:E0:F0:00:00:02",
+        "vlan": 1
+      },
+      {
+        "id": "S3",
+        "mac": "91:E0:F0:00:00:03",
+        "vlan": 1
+      },
+      {
+        "id": "S4",
+        "mac": "91:E0:F0:00:00:04",
+        "vlan": 1
+      },
+      {
+        "id": "S5",
+        "mac": "91:E0:F0:00:00:05",
+        "vlan": 1
+      },
+      {
+        "id": "S6",
+        "mac": "91:E0:F0:00:00:06",
+        "vlan": 1
+      },
+      {
+        "id": "S7",
+        "mac": "91:E0:F0:00:00:07",
+        "vlan": 1
+      },
+      {
+        "id": "S8",
+        "mac": "91:E0:F0:00:00:08",
+        "vlan": 1
+      },
+      {
+        "id": "S9",
+        "mac": "91:E0:F0:00:00:09",
+        "vlan": 1
+      },
+      {
+        "id": "S10",
+        "mac": "91:E0:F0:00:00:0A",
+        "vlan": 1
+      },
+      {
+        "id": "S11",
+        "mac": "91:E0:F0:00:00:0B",
+        "vlan": 1
+      },
+      {
+        "id": "S12",
+        "mac": "91:E0:F0:00:00:0C",
+        "vlan": 1
+      },
+      {
+        "id": "S13",
+        "mac": "91:E0:F0:00:00:0D",
+        "vlan": 1
+      },
+      {
+        "id": "S14",
+        "mac": "91:E0:F0:00:00:0E",
+        "vlan": 1
+      },
+      {
+        "id": "S15",
+        "mac": "91:E0:F0:00:00:0F",
+        "vlan": 1
+      },
+      {
+        "id": "S16",
+        "mac": "91:E0:F0:00:00:10",
+        "vlan": 1
+      },
+      {
+        "id": "S17",
+        "mac": "91:E0:F0:00:00:11",
+        "vlan": 1
+      },
+      {
+        "id": "S18",
+        "mac": "91:E0:F0:00:00:12",
+        "vlan": 1
+      },
+      {
+        "id": "S19",
+        "mac": "91:E0:F0:00:00:13",
+        "vlan": 1
+      },
+      {
+        "id": "S20",
+        "mac": "91:E0:F0:00:00:14",
+        "vlan": 1
+      },
+      {
+        "id": "S21",
+        "mac": "91:E0:F0:00:00:15",
+        "vlan": 1
+      },
+      {
+        "id": "S22",
+        "mac": "91:E0:F0:00:00:16",
+        "vlan": 1
+      },
+      {
+        "id": "S23",
+        "mac": "91:E0:F0:00:00:17",
+        "vlan": 1
+      },
+      {
+        "id": "S24",
+        "mac": "91:E0:F0:00:00:18",
+        "vlan": 1
+      },
+      {
+        "id": "S25",
+        "mac": "91:E0:F0:00:00:19",
+        "vlan": 1
+      },
+      {
+        "id": "S26",
+        "mac": "91:E0:F0:00:00:1A",
+        "vlan": 1
+      },
+      {
+        "id": "S27",
+        "mac": "91:E0:F0:00:00:1B",
+        "vlan": 1
+      },
+      {
+        "id": "S28",
+        "mac": "91:E0:F0:00:00:1C",
+        "vlan": 1
+      },
+      {
+        "id": "S29",
+        "mac": "91:E0:F0:00:00:1D",
+        "vlan": 1
+      },
+      {
+        "id": "S30",
+        "mac": "91:E0:F0:00:00:1E",
+        "vlan": 1
+      },
+      {
+        "id": "S31",
+        "mac": "91:E0:F0:00:00:1F",
+        "vlan": 1
+      },
+      {
+        "id": "S32",
+        "mac": "91:E0:F0:00:00:20",
+        "vlan": 1
+      },
+      {
+        "id": "S33",
+        "mac": "91:E0:F0:00:00:21",
+        "vlan": 1
+      },
+      {
+        "id": "S34",
+        "mac": "91:E0:F0:00:00:22",
+        "vlan": 1
+      },
+      {
+        "id": "S35",
+        "mac": "91:E0:F0:00:00:23",
+        "vlan": 1
+      },
+      {
+        "id": "S36",
+        "mac": "91:E0:F0:00:00:24",
+        "vlan": 1
+      },
+      {
+        "id": "S37",
+        "mac": "91:E0:F0:00:00:25",
+        "vlan": 1
+      },
+      {
+        "id": "S38",
+        "mac": "91:E0:F0:00:00:26",
+        "vlan": 1
+      },
+      {
+        "id": "S39",
+        "mac": "91:E0:F0:00:00:27",
+        "vlan": 1
+      },
+      {
+        "id": "S40",
+        "mac": "91:E0:F0:00:00:28",
+        "vlan": 1
+      },
+      {
+        "id": "S41",
+        "mac": "91:E0:F0:00:00:29",
+        "vlan": 1
+      },
+      {
+        "id": "S42",
+        "mac": "91:E0:F0:00:00:2A",
+        "vlan": 1
+      },
+      {
+        "id": "S43",
+        "mac": "91:E0:F0:00:00:2B",
+        "vlan": 1
+      },
+      {
+        "id": "S44",
+        "mac": "91:E0:F0:00:00:2C",
+        "vlan": 1
+      },
+      {
+        "id": "S45",
+        "mac": "91:E0:F0:00:00:2D",
+        "vlan": 1
+      },
+      {
+        "id": "S46",
+        "mac": "91:E0:F0:00:00:2E",
+        "vlan": 1
+      },
+      {
+        "id": "S47",
+        "mac": "91:E0:F0:00:00:2F",
+        "vlan": 1
+      },
+      {
+        "id": "S48",
+        "mac": "91:E0:F0:00:00:30",
+        "vlan": 1
+      },
+      {
+        "id": "S49",
+        "mac": "91:E0:F0:00:00:31",
+        "vlan": 1
+      },
+      {
+        "id": "S50",
+        "mac": "91:E0:F0:00:00:32",
+        "vlan": 1
+      },
+      {
+        "id": "S51",
+        "mac": "91:E0:F0:00:00:33",
+        "vlan": 1
+      },
+      {
+        "id": "S52",
+        "mac": "91:E0:F0:00:00:34",
+        "vlan": 1
+      },
+      {
+        "id": "S53",
+        "mac": "91:E0:F0:00:00:35",
+        "vlan": 1
+      },
+      {
+        "id": "S54",
+        "mac": "91:E0:F0:00:00:36",
+        "vlan": 1
+      },
+      {
+        "id": "S55",
+        "mac": "91:E0:F0:00:00:37",
+        "vlan": 1
+      },
+      {
+        "id": "S56",
+        "mac": "91:E0:F0:00:00:38",
+        "vlan": 1
+      }
+    ],
+    "ports": [
+      {
+        "link": "(SW-A1,ADC-1)",
+        "port": "SW-A1-p2",
+        "number": 3
+      },
+      {
+        "link": "(SW-A1,FCC-1)",
+        "port": "SW-A1-p3",
+        "number": 4
+      },
+      {
+        "link": "(SW-A1,DU-1)",
+        "port": "SW-A1-p9",
+        "number": 10
+      },
+      {
+        "link": "(SW-A1,SW-A2)",
+        "port": "SW-A1-p1",
+        "number": 2
+      },
+      {
+        "link": "(SW-A2,SW-A1)",
+        "port": "SW-A2-p3",
+        "number": 4
+      },
+      {
+        "link": "(SW-A2,ACT-AL)",
+        "port": "SW-A2-p2",
+        "number": 3
+      },
+      {
+        "link": "(SW-A2,ACT-AR)",
+        "port": "SW-A2-p6",
+        "number": 7
+      },
+      {
+        "link": "(SW-A2,ACT-EL)",
+        "port": "SW-A2-p5",
+        "number": 6
+      },
+      {
+        "link": "(SW-A2,ACT-RU)",
+        "port": "SW-A2-p1",
+        "number": 2
+      },
+      {
+        "link": "(SW-A1,FCC-2)",
+        "port": "SW-A1-p7",
+        "number": 8
+      },
+      {
+        "link": "(SW-A2,EEC-1)",
+        "port": "SW-A2-p7",
+        "number": 8
+      },
+      {
+        "link": "(SW-A1,RDC-1)",
+        "port": "SW-A1-p4",
+        "number": 5
+      },
+      {
+        "link": "(SW-A2,RDC-3)",
+        "port": "SW-A2-p4",
+        "number": 5
+      },
+      {
+        "link": "(SW-A1,COM-1)",
+        "port": "SW-A1-p0",
+        "number": 1
+      },
+      {
+        "link": "(SW-B1,ADC-2)",
+        "port": "SW-B1-p4",
+        "number": 5
+      },
+      {
+        "link": "(SW-B1,FCC-2)",
+        "port": "SW-B1-p3",
+        "number": 4
+      },
+      {
+        "link": "(SW-B1,DU-2)",
+        "port": "SW-B1-p5",
+        "number": 6
+      },
+      {
+        "link": "(SW-B1,SW-B2)",
+        "port": "SW-B1-p9",
+        "number": 10
+      },
+      {
+        "link": "(SW-B2,SW-B1)",
+        "port": "SW-B2-p11",
+        "number": 12
+      },
+      {
+        "link": "(SW-B2,ACT-AL)",
+        "port": "SW-B2-p0",
+        "number": 1
+      },
+      {
+        "link": "(SW-B2,ACT-AR)",
+        "port": "SW-B2-p4",
+        "number": 5
+      },
+      {
+        "link": "(SW-B2,ACT-EL)",
+        "port": "SW-B2-p1",
+        "number": 2
+      },
+      {
+        "link": "(SW-B2,ACT-RU)",
+        "port": "SW-B2-p5",
+        "number": 6
+      },
+      {
+        "link": "(SW-B1,FCC-1)",
+        "port": "SW-B1-p7",
+        "number": 8
+      },
+      {
+        "link": "(SW-B2,EEC-2)",
+        "port": "SW-B2-p3",
+        "number": 4
+      },
+      {
+        "link": "(SW-B1,RDC-2)",
+        "port": "SW-B1-p6",
+        "number": 7
+      },
+      {
+        "link": "(SW-B2,RDC-4)",
+        "port": "SW-B2-p6",
+        "number": 7
+      },
+      {
+        "link": "(SW-B1,COM-2)",
+        "port": "SW-B1-p2",
+        "number": 3
+      },
+      {
+        "link": "(SW-B2,PL-1)",
+        "port": "SW-B2-p2",
+        "number": 3
+      },
+      {
+        "link": "(SW-B1,SRV-1)",
+        "port": "SW-B1-p10",
+        "number": 11
+      }
+    ],
+    "noEntries": []
+  },
+  "creditShaping": {
+    "meaning": "All streams, in classes with credit-based shaping (IEEE 802.1Qav). latencyNs and jitterNs are the worst cases that W2 to W4 compare with the limits; null means that none exists. They need devices that apply these slopes, and have not been confirmed on hardware. The slopes are compared with the files in W7 and by scripts/verify-certificate.mjs; scripts/verify_shaping.py calculates the worst cases again.",
+    "passed": true,
+    "issues": [],
+    "basis": {
+      "meaning": "What the worst cases assume besides the inputs above: the longest frame of the lower classes on the wire, and other traffic in the upper shaped class of every port (bytes at once, kbit/s), with the cables that have values of their own.",
+      "clockRateTolerancePpm": 100,
+      "bestEffortWireBytes": 1542,
+      "otherTraffic": {
+        "burstBytes": 0,
+        "rateKbps": 0,
+        "links": []
+      }
+    },
+    "note": "The idle slope is the share of the whole link. No port has a gate list and the devices need no common clock; the worst-case values allow for clocks that run up to 100 ppm too fast or too slow. They have not been confirmed on hardware yet.",
+    "classes": [
+      {
+        "name": "A",
+        "pcp": 7
+      }
+    ],
+    "ports": [
+      {
+        "name": "ACT-AL-p0",
+        "node": "ACT-AL",
+        "peer": "SW-A2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "ACT-AL-p1",
+        "node": "ACT-AL",
+        "peer": "SW-B2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "ACT-AR-p0",
+        "node": "ACT-AR",
+        "peer": "SW-A2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "ACT-AR-p1",
+        "node": "ACT-AR",
+        "peer": "SW-B2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "ACT-EL-p0",
+        "node": "ACT-EL",
+        "peer": "SW-A2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "ACT-EL-p1",
+        "node": "ACT-EL",
+        "peer": "SW-B2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "ACT-RU-p0",
+        "node": "ACT-RU",
+        "peer": "SW-A2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "ACT-RU-p1",
+        "node": "ACT-RU",
+        "peer": "SW-B2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "ADC-1-p0",
+        "node": "ADC-1",
+        "peer": "SW-A1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -70
+          }
+        ]
+      },
+      {
+        "name": "ADC-2-p1",
+        "node": "ADC-2",
+        "peer": "SW-B1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -70
+          }
+        ]
+      },
+      {
+        "name": "COM-1-p1",
+        "node": "COM-1",
+        "peer": "SW-A1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -134
+          }
+        ]
+      },
+      {
+        "name": "COM-2-p0",
+        "node": "COM-2",
+        "peer": "SW-B1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -134
+          }
+        ]
+      },
+      {
+        "name": "DU-1-p0",
+        "node": "DU-1",
+        "peer": "SW-A1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "DU-2-p1",
+        "node": "DU-2",
+        "peer": "SW-B1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "EEC-1-p0",
+        "node": "EEC-1",
+        "peer": "SW-A2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -134
+          }
+        ]
+      },
+      {
+        "name": "EEC-2-p1",
+        "node": "EEC-2",
+        "peer": "SW-B2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -134
+          }
+        ]
+      },
+      {
+        "name": "FCC-1-p0",
+        "node": "FCC-1",
+        "peer": "SW-A1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -356
+          }
+        ]
+      },
+      {
+        "name": "FCC-2-p2",
+        "node": "FCC-2",
+        "peer": "SW-B1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -356
+          }
+        ]
+      },
+      {
+        "name": "PL-1-p0",
+        "node": "PL-1",
+        "peer": "SW-B2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -381
+          }
+        ]
+      },
+      {
+        "name": "RDC-1-p2",
+        "node": "RDC-1",
+        "peer": "SW-A1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -134
+          }
+        ]
+      },
+      {
+        "name": "RDC-2-p0",
+        "node": "RDC-2",
+        "peer": "SW-B1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -134
+          }
+        ]
+      },
+      {
+        "name": "RDC-3-p2",
+        "node": "RDC-3",
+        "peer": "SW-A2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -134
+          }
+        ]
+      },
+      {
+        "name": "RDC-4-p0",
+        "node": "RDC-4",
+        "peer": "SW-B2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -134
+          }
+        ]
+      },
+      {
+        "name": "SRV-1-p0",
+        "node": "SRV-1",
+        "peer": "SW-B1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -381
+          }
+        ]
+      },
+      {
+        "name": "SW-A1-p0",
+        "node": "SW-A1",
+        "peer": "COM-1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -134
+          }
+        ]
+      },
+      {
+        "name": "SW-A1-p9",
+        "node": "SW-A1",
+        "peer": "DU-1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -356
+          }
+        ]
+      },
+      {
+        "name": "SW-A1-p3",
+        "node": "SW-A1",
+        "peer": "FCC-1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -134
+          }
+        ]
+      },
+      {
+        "name": "SW-A1-p7",
+        "node": "SW-A1",
+        "peer": "FCC-2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -70
+          }
+        ]
+      },
+      {
+        "name": "SW-A1-p4",
+        "node": "SW-A1",
+        "peer": "RDC-1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -70
+          }
+        ]
+      },
+      {
+        "name": "SW-A1-p1",
+        "node": "SW-A1",
+        "peer": "SW-A2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -70
+          }
+        ]
+      },
+      {
+        "name": "SW-A2-p2",
+        "node": "SW-A2",
+        "peer": "ACT-AL",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "SW-A2-p6",
+        "node": "SW-A2",
+        "peer": "ACT-AR",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "SW-A2-p5",
+        "node": "SW-A2",
+        "peer": "ACT-EL",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "SW-A2-p1",
+        "node": "SW-A2",
+        "peer": "ACT-RU",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "SW-A2-p7",
+        "node": "SW-A2",
+        "peer": "EEC-1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "SW-A2-p4",
+        "node": "SW-A2",
+        "peer": "RDC-3",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -70
+          }
+        ]
+      },
+      {
+        "name": "SW-A2-p3",
+        "node": "SW-A2",
+        "peer": "SW-A1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -134
+          }
+        ]
+      },
+      {
+        "name": "SW-B1-p2",
+        "node": "SW-B1",
+        "peer": "COM-2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -381
+          }
+        ]
+      },
+      {
+        "name": "SW-B1-p5",
+        "node": "SW-B1",
+        "peer": "DU-2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -356
+          }
+        ]
+      },
+      {
+        "name": "SW-B1-p7",
+        "node": "SW-B1",
+        "peer": "FCC-1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -70
+          }
+        ]
+      },
+      {
+        "name": "SW-B1-p3",
+        "node": "SW-B1",
+        "peer": "FCC-2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -134
+          }
+        ]
+      },
+      {
+        "name": "SW-B1-p6",
+        "node": "SW-B1",
+        "peer": "RDC-2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -70
+          }
+        ]
+      },
+      {
+        "name": "SW-B1-p10",
+        "node": "SW-B1",
+        "peer": "SRV-1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -381
+          }
+        ]
+      },
+      {
+        "name": "SW-B1-p9",
+        "node": "SW-B1",
+        "peer": "SW-B2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -70
+          }
+        ]
+      },
+      {
+        "name": "SW-B2-p0",
+        "node": "SW-B2",
+        "peer": "ACT-AL",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "SW-B2-p4",
+        "node": "SW-B2",
+        "peer": "ACT-AR",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "SW-B2-p1",
+        "node": "SW-B2",
+        "peer": "ACT-EL",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "SW-B2-p5",
+        "node": "SW-B2",
+        "peer": "ACT-RU",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "SW-B2-p3",
+        "node": "SW-B2",
+        "peer": "EEC-2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "SW-B2-p2",
+        "node": "SW-B2",
+        "peer": "PL-1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -70
+          }
+        ]
+      },
+      {
+        "name": "SW-B2-p6",
+        "node": "SW-B2",
+        "peer": "RDC-4",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -70
+          }
+        ]
+      },
+      {
+        "name": "SW-B2-p11",
+        "node": "SW-B2",
+        "peer": "SW-B1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -381
+          }
+        ]
+      }
+    ],
+    "talkerQueues": {
+      "note": "Each of these streams sends messages of several frames. It needs a queue of its own in its talker that hands the frames over to the queue of its priority one by one, by the idle slope given here. Nothing else in this file sets that up: configure it in the device, or let the application send the frames this far apart. The worst-case values depend on it.",
+      "streams": [
+        {
+          "stream": "S15",
+          "port": "FCC-1-p0",
+          "framesPerMessage": 4,
+          "idleSlopeKbps": 6816,
+          "spacingNs": 1666666
+        },
+        {
+          "stream": "S39",
+          "port": "FCC-2-p2",
+          "framesPerMessage": 4,
+          "idleSlopeKbps": 6816,
+          "spacingNs": 1666666
+        },
+        {
+          "stream": "S49",
+          "port": "PL-1-p0",
+          "framesPerMessage": 16,
+          "idleSlopeKbps": 18240,
+          "spacingNs": 666666
+        },
+        {
+          "stream": "S50",
+          "port": "PL-1-p0",
+          "framesPerMessage": 16,
+          "idleSlopeKbps": 18240,
+          "spacingNs": 666666
+        },
+        {
+          "stream": "S51",
+          "port": "PL-1-p0",
+          "framesPerMessage": 16,
+          "idleSlopeKbps": 18240,
+          "spacingNs": 666666
+        },
+        {
+          "stream": "S52",
+          "port": "PL-1-p0",
+          "framesPerMessage": 16,
+          "idleSlopeKbps": 18240,
+          "spacingNs": 666666
+        },
+        {
+          "stream": "S53",
+          "port": "PL-1-p0",
+          "framesPerMessage": 12,
+          "idleSlopeKbps": 13376,
+          "spacingNs": 909090
+        },
+        {
+          "stream": "S54",
+          "port": "SRV-1-p0",
+          "framesPerMessage": 12,
+          "idleSlopeKbps": 13376,
+          "spacingNs": 909090
+        },
+        {
+          "stream": "S56",
+          "port": "SRV-1-p0",
+          "framesPerMessage": 4,
+          "idleSlopeKbps": 6816,
+          "spacingNs": 1666666
+        }
+      ]
+    },
+    "streams": [
+      {
+        "id": "S1",
+        "pcp": 7,
+        "latencyNs": 202198.21604320864,
+        "jitterNs": 189094.21604320864,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S2",
+        "pcp": 7,
+        "latencyNs": 206352.21604320864,
+        "jitterNs": 181984.21604320864,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S3",
+        "pcp": 7,
+        "latencyNs": 205756.46809361872,
+        "jitterNs": 191208.46809361872,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S4",
+        "pcp": 7,
+        "latencyNs": 204832.46809361872,
+        "jitterNs": 190284.46809361872,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S5",
+        "pcp": 7,
+        "latencyNs": 205756.46809361872,
+        "jitterNs": 191208.46809361872,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S6",
+        "pcp": 7,
+        "latencyNs": 204832.46809361872,
+        "jitterNs": 190284.46809361872,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S7",
+        "pcp": 7,
+        "latencyNs": 205756.46809361872,
+        "jitterNs": 191208.46809361872,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S8",
+        "pcp": 7,
+        "latencyNs": 204832.46809361872,
+        "jitterNs": 190284.46809361872,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S9",
+        "pcp": 7,
+        "latencyNs": 205756.46809361872,
+        "jitterNs": 191208.46809361872,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S10",
+        "pcp": 7,
+        "latencyNs": 204832.46809361872,
+        "jitterNs": 190284.46809361872,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S11",
+        "pcp": 7,
+        "latencyNs": 64784.21604320864,
+        "jitterNs": 60288.21604320864,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S12",
+        "pcp": 7,
+        "latencyNs": 205756.46809361872,
+        "jitterNs": 191208.46809361872,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S13",
+        "pcp": 7,
+        "latencyNs": 271148.4680936187,
+        "jitterNs": 244312.4680936187,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S14",
+        "pcp": 7,
+        "latencyNs": 270864.4680936187,
+        "jitterNs": 219452.4680936187,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S15",
+        "pcp": 7,
+        "latencyNs": 5089151.216043209,
+        "jitterNs": 66353.21604320873,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S16",
+        "pcp": 7,
+        "latencyNs": 51048.21604320864,
+        "jitterNs": 48600.21604320864,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S17",
+        "pcp": 7,
+        "latencyNs": 259223.2180436087,
+        "jitterNs": 212317.2180436087,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S18",
+        "pcp": 7,
+        "latencyNs": 195717.2180436087,
+        "jitterNs": 171339.2180436087,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S19",
+        "pcp": 7,
+        "latencyNs": 267132.2180436087,
+        "jitterNs": 220226.2180436087,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S20",
+        "pcp": 7,
+        "latencyNs": 290192.45309061813,
+        "jitterNs": 238855.45309061813,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S21",
+        "pcp": 7,
+        "latencyNs": 215240.45309061813,
+        "jitterNs": 188479.45309061813,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S22",
+        "pcp": 7,
+        "latencyNs": 298101.45309061813,
+        "jitterNs": 246764.45309061813,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S23",
+        "pcp": 7,
+        "latencyNs": 66160.21804360872,
+        "jitterNs": 57558.21804360872,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S24",
+        "pcp": 7,
+        "latencyNs": 53107.21804360872,
+        "jitterNs": 44505.21804360872,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S25",
+        "pcp": 7,
+        "latencyNs": 202198.21604320864,
+        "jitterNs": 189094.21604320864,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S26",
+        "pcp": 7,
+        "latencyNs": 221502.21604320864,
+        "jitterNs": 197134.21604320864,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S27",
+        "pcp": 7,
+        "latencyNs": 208700.46809361872,
+        "jitterNs": 194152.46809361872,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S28",
+        "pcp": 7,
+        "latencyNs": 246709.46809361872,
+        "jitterNs": 232161.46809361872,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S29",
+        "pcp": 7,
+        "latencyNs": 208700.46809361872,
+        "jitterNs": 194152.46809361872,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S30",
+        "pcp": 7,
+        "latencyNs": 246709.46809361872,
+        "jitterNs": 232161.46809361872,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S31",
+        "pcp": 7,
+        "latencyNs": 208700.46809361872,
+        "jitterNs": 194152.46809361872,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S32",
+        "pcp": 7,
+        "latencyNs": 246709.46809361872,
+        "jitterNs": 232161.46809361872,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S33",
+        "pcp": 7,
+        "latencyNs": 208700.46809361872,
+        "jitterNs": 194152.46809361872,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S34",
+        "pcp": 7,
+        "latencyNs": 246709.46809361872,
+        "jitterNs": 232161.46809361872,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S35",
+        "pcp": 7,
+        "latencyNs": 64784.21604320864,
+        "jitterNs": 60288.21604320864,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S36",
+        "pcp": 7,
+        "latencyNs": 208700.46809361872,
+        "jitterNs": 194152.46809361872,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S37",
+        "pcp": 7,
+        "latencyNs": 313026.4680936187,
+        "jitterNs": 286190.4680936187,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S38",
+        "pcp": 7,
+        "latencyNs": 327892.4680936187,
+        "jitterNs": 276480.4680936187,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S39",
+        "pcp": 7,
+        "latencyNs": 5104300.216043209,
+        "jitterNs": 81502.21604320873,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S40",
+        "pcp": 7,
+        "latencyNs": 51048.21604320864,
+        "jitterNs": 48600.21604320864,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S41",
+        "pcp": 7,
+        "latencyNs": 259223.2180436087,
+        "jitterNs": 212317.2180436087,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S42",
+        "pcp": 7,
+        "latencyNs": 195717.2180436087,
+        "jitterNs": 171339.2180436087,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S43",
+        "pcp": 7,
+        "latencyNs": 282282.2180436087,
+        "jitterNs": 235376.2180436087,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S44",
+        "pcp": 7,
+        "latencyNs": 332070.45309061813,
+        "jitterNs": 280733.45309061813,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S45",
+        "pcp": 7,
+        "latencyNs": 218185.45309061813,
+        "jitterNs": 191424.45309061813,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S46",
+        "pcp": 7,
+        "latencyNs": 355129.45309061813,
+        "jitterNs": 303792.45309061813,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S47",
+        "pcp": 7,
+        "latencyNs": 98593.21804360872,
+        "jitterNs": 89991.21804360872,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S48",
+        "pcp": 7,
+        "latencyNs": 53107.21804360872,
+        "jitterNs": 44505.21804360872,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S49",
+        "pcp": 7,
+        "latencyNs": 10206283.455091018,
+        "jitterNs": 169538.45509101823,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S50",
+        "pcp": 7,
+        "latencyNs": 10206283.455091018,
+        "jitterNs": 169538.45509101823,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S51",
+        "pcp": 7,
+        "latencyNs": 10206283.455091018,
+        "jitterNs": 169538.45509101823,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S52",
+        "pcp": 7,
+        "latencyNs": 10206283.455091018,
+        "jitterNs": 169538.45509101823,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S53",
+        "pcp": 7,
+        "latencyNs": 10209077.455091018,
+        "jitterNs": 172332.45509101823,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S54",
+        "pcp": 7,
+        "latencyNs": 10092093.22004401,
+        "jitterNs": 67683.22004400939,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S55",
+        "pcp": 7,
+        "latencyNs": 84029.4550910182,
+        "jitterNs": 77130.4550910182,
+        "latencyOk": true,
+        "jitterOk": true
+      },
+      {
+        "id": "S56",
+        "pcp": 7,
+        "latencyNs": 5101066.218043609,
+        "jitterNs": 78258.21804360859,
+        "latencyOk": true,
+        "jitterOk": true
+      }
+    ]
+  },
+  "earlyRelease": {
+    "meaning": "Forwarded frames that could leave before their window if a frame before them on the same port is lost or not sent, the most they could be early, and the queues that two streams could then share.",
+    "forwarded": 0,
+    "exposed": 0,
+    "maxEarlyNs": 0,
+    "streams": [],
+    "atRisk": []
+  },
+  "timingTolerances": {
+    "meaning": "How far one device's clock precision, one bridge's delay or one cable's length may exceed its configured value alone before the first timing rule fails, and which rule and stream limit it.",
+    "clocks": [],
+    "bridges": [],
+    "cables": [],
+    "summary": {
+      "minClockNs": null,
+      "minBridgeNs": null,
+      "minCableM": null,
+      "zeroClocks": 0,
+      "zeroBridges": 0,
+      "zeroCables": 0
+    }
+  },
+  "faultEffects": {
+    "meaning": "Not simulated for this schedule (Schedule step, tab Robustness).",
+    "simulated": false
+  },
+  "customFaults": {
+    "meaning": "Faults chosen by the user in the studio, of any kind and size the fault simulation knows, one at a time, simulated frame by frame like faultEffects. They are outside the fault hypothesis of faultEffects and outside the statement above, which assumes that every part works as configured. For each: the fault in words and as entered, what happens to the streams it reaches (severity and sentence), the streams over their latency or jitter limit with their latency and jitter under it, what it does to the faulty stream itself, and whether the effect ends.",
+    "faults": []
+  },
+  "columns": [
+    "rule",
+    "subject",
+    "left",
+    "relation",
+    "right",
+    "margin"
+  ],
+  "obligations": [
+    ["W1","S1 on ADC-1→SW-A1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S1 on SW-A1→FCC-1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S1: worst-case latency",202198.21604320864,"<=",2000000,1797801.7839567913],
+    ["W3","S1: worst-case jitter",189094.21604320864,"<=",1000000,810905.7839567914],
+    ["W4","S1: worst-case latency against its period",202198.21604320864,"<=",10000000,9797801.783956792],
+    ["W1","S2 on ADC-1→SW-A1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S2 on SW-A1→DU-1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S2: worst-case latency",206352.21604320864,"<=",10000000,9793647.783956792],
+    ["W3","S2: worst-case jitter",181984.21604320864,"<=",5000000,4818015.783956791],
+    ["W4","S2: worst-case latency against its period",206352.21604320864,"<=",40000000,39793647.78395679],
+    ["W1","S3 on FCC-1→SW-A1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S3 on SW-A1→SW-A2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S3 on SW-A2→ACT-AL: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S3: worst-case latency",205756.46809361872,"<=",2000000,1794243.5319063812],
+    ["W3","S3: worst-case jitter",191208.46809361872,"<=",1000000,808791.5319063812],
+    ["W4","S3: worst-case latency against its period",205756.46809361872,"<=",10000000,9794243.531906381],
+    ["W1","S4 on ACT-AL→SW-A2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S4 on SW-A2→SW-A1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S4 on SW-A1→FCC-1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S4: worst-case latency",204832.46809361872,"<=",2000000,1795167.5319063812],
+    ["W3","S4: worst-case jitter",190284.46809361872,"<=",1000000,809715.5319063812],
+    ["W4","S4: worst-case latency against its period",204832.46809361872,"<=",10000000,9795167.531906381],
+    ["W1","S5 on FCC-1→SW-A1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S5 on SW-A1→SW-A2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S5 on SW-A2→ACT-AR: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S5: worst-case latency",205756.46809361872,"<=",2000000,1794243.5319063812],
+    ["W3","S5: worst-case jitter",191208.46809361872,"<=",1000000,808791.5319063812],
+    ["W4","S5: worst-case latency against its period",205756.46809361872,"<=",10000000,9794243.531906381],
+    ["W1","S6 on ACT-AR→SW-A2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S6 on SW-A2→SW-A1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S6 on SW-A1→FCC-1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S6: worst-case latency",204832.46809361872,"<=",2000000,1795167.5319063812],
+    ["W3","S6: worst-case jitter",190284.46809361872,"<=",1000000,809715.5319063812],
+    ["W4","S6: worst-case latency against its period",204832.46809361872,"<=",10000000,9795167.531906381],
+    ["W1","S7 on FCC-1→SW-A1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S7 on SW-A1→SW-A2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S7 on SW-A2→ACT-EL: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S7: worst-case latency",205756.46809361872,"<=",2000000,1794243.5319063812],
+    ["W3","S7: worst-case jitter",191208.46809361872,"<=",1000000,808791.5319063812],
+    ["W4","S7: worst-case latency against its period",205756.46809361872,"<=",10000000,9794243.531906381],
+    ["W1","S8 on ACT-EL→SW-A2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S8 on SW-A2→SW-A1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S8 on SW-A1→FCC-1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S8: worst-case latency",204832.46809361872,"<=",2000000,1795167.5319063812],
+    ["W3","S8: worst-case jitter",190284.46809361872,"<=",1000000,809715.5319063812],
+    ["W4","S8: worst-case latency against its period",204832.46809361872,"<=",10000000,9795167.531906381],
+    ["W1","S9 on FCC-1→SW-A1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S9 on SW-A1→SW-A2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S9 on SW-A2→ACT-RU: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S9: worst-case latency",205756.46809361872,"<=",2000000,1794243.5319063812],
+    ["W3","S9: worst-case jitter",191208.46809361872,"<=",1000000,808791.5319063812],
+    ["W4","S9: worst-case latency against its period",205756.46809361872,"<=",10000000,9794243.531906381],
+    ["W1","S10 on ACT-RU→SW-A2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S10 on SW-A2→SW-A1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S10 on SW-A1→FCC-1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S10: worst-case latency",204832.46809361872,"<=",2000000,1795167.5319063812],
+    ["W3","S10: worst-case jitter",190284.46809361872,"<=",1000000,809715.5319063812],
+    ["W4","S10: worst-case latency against its period",204832.46809361872,"<=",10000000,9795167.531906381],
+    ["W1","S11 on FCC-1→SW-A1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S11 on SW-A1→FCC-2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S11: worst-case latency",64784.21604320864,"<=",2000000,1935215.7839567913],
+    ["W3","S11: worst-case jitter",60288.21604320864,"<=",1000000,939711.7839567914],
+    ["W4","S11: worst-case latency against its period",64784.21604320864,"<=",10000000,9935215.783956792],
+    ["W1","S12 on FCC-1→SW-A1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S12 on SW-A1→SW-A2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S12 on SW-A2→EEC-1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S12: worst-case latency",205756.46809361872,"<=",5000000,4794243.531906381],
+    ["W3","S12: worst-case jitter",191208.46809361872,"<=",2500000,2308791.5319063812],
+    ["W4","S12: worst-case latency against its period",205756.46809361872,"<=",20000000,19794243.53190638],
+    ["W1","S13 on EEC-1→SW-A2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S13 on SW-A2→SW-A1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S13 on SW-A1→FCC-1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S13: worst-case latency",271148.4680936187,"<=",5000000,4728851.531906381],
+    ["W3","S13: worst-case jitter",244312.4680936187,"<=",2500000,2255687.5319063812],
+    ["W4","S13: worst-case latency against its period",271148.4680936187,"<=",20000000,19728851.53190638],
+    ["W1","S14 on EEC-1→SW-A2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S14 on SW-A2→SW-A1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S14 on SW-A1→DU-1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S14: worst-case latency",270864.4680936187,"<=",10000000,9729135.531906381],
+    ["W3","S14: worst-case jitter",219452.4680936187,"<=",5000000,4780547.531906381],
+    ["W4","S14: worst-case latency against its period",270864.4680936187,"<=",40000000,39729135.53190638],
+    ["W1","S15 on FCC-1→SW-A1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S15 on SW-A1→DU-1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S15: worst-case latency",5089151.216043209,"<=",20000000,14910848.783956792],
+    ["W3","S15: worst-case jitter",66353.21604320873,"<=",10000000,9933646.783956792],
+    ["W4","S15: worst-case latency against its period",5089151.216043209,"<=",40000000,34910848.78395679],
+    ["W8","S15: kbit/s its messages need, and kbit/s of its queue in the talker",1136,"<=",6816,5680],
+    ["W1","S16 on DU-1→SW-A1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S16 on SW-A1→FCC-1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S16: worst-case latency",51048.21604320864,"<=",10000000,9948951.783956792],
+    ["W3","S16: worst-case jitter",48600.21604320864,"<=",5000000,4951399.783956791],
+    ["W4","S16: worst-case latency against its period",51048.21604320864,"<=",40000000,39948951.78395679],
+    ["W1","S17 on RDC-1→SW-A1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S17 on SW-A1→FCC-1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S17: worst-case latency",259223.2180436087,"<=",10000000,9740776.781956391],
+    ["W3","S17: worst-case jitter",212317.2180436087,"<=",5000000,4787682.781956391],
+    ["W4","S17: worst-case latency against its period",259223.2180436087,"<=",40000000,39740776.78195639],
+    ["W1","S18 on FCC-1→SW-A1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S18 on SW-A1→RDC-1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S18: worst-case latency",195717.2180436087,"<=",10000000,9804282.781956391],
+    ["W3","S18: worst-case jitter",171339.2180436087,"<=",5000000,4828660.781956391],
+    ["W4","S18: worst-case latency against its period",195717.2180436087,"<=",40000000,39804282.78195639],
+    ["W1","S19 on RDC-1→SW-A1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S19 on SW-A1→DU-1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S19: worst-case latency",267132.2180436087,"<=",20000000,19732867.78195639],
+    ["W3","S19: worst-case jitter",220226.2180436087,"<=",10000000,9779773.781956391],
+    ["W4","S19: worst-case latency against its period",267132.2180436087,"<=",80000000,79732867.78195639],
+    ["W1","S20 on RDC-3→SW-A2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S20 on SW-A2→SW-A1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S20 on SW-A1→FCC-1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S20: worst-case latency",290192.45309061813,"<=",10000000,9709807.546909383],
+    ["W3","S20: worst-case jitter",238855.45309061813,"<=",5000000,4761144.546909382],
+    ["W4","S20: worst-case latency against its period",290192.45309061813,"<=",40000000,39709807.546909384],
+    ["W1","S21 on FCC-1→SW-A1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S21 on SW-A1→SW-A2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S21 on SW-A2→RDC-3: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S21: worst-case latency",215240.45309061813,"<=",10000000,9784759.546909383],
+    ["W3","S21: worst-case jitter",188479.45309061813,"<=",5000000,4811520.546909382],
+    ["W4","S21: worst-case latency against its period",215240.45309061813,"<=",40000000,39784759.546909384],
+    ["W1","S22 on RDC-3→SW-A2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S22 on SW-A2→SW-A1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S22 on SW-A1→DU-1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S22: worst-case latency",298101.45309061813,"<=",20000000,19701898.54690938],
+    ["W3","S22: worst-case jitter",246764.45309061813,"<=",10000000,9753235.546909383],
+    ["W4","S22: worst-case latency against its period",298101.45309061813,"<=",80000000,79701898.54690938],
+    ["W1","S23 on FCC-1→SW-A1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S23 on SW-A1→COM-1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S23: worst-case latency",66160.21804360872,"<=",20000000,19933839.78195639],
+    ["W3","S23: worst-case jitter",57558.21804360872,"<=",10000000,9942441.781956391],
+    ["W4","S23: worst-case latency against its period",66160.21804360872,"<=",80000000,79933839.78195639],
+    ["W1","S24 on COM-1→SW-A1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S24 on SW-A1→FCC-1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S24: worst-case latency",53107.21804360872,"<=",20000000,19946892.78195639],
+    ["W3","S24: worst-case jitter",44505.21804360872,"<=",10000000,9955494.781956391],
+    ["W4","S24: worst-case latency against its period",53107.21804360872,"<=",80000000,79946892.78195639],
+    ["W1","S25 on ADC-2→SW-B1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S25 on SW-B1→FCC-2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S25: worst-case latency",202198.21604320864,"<=",2000000,1797801.7839567913],
+    ["W3","S25: worst-case jitter",189094.21604320864,"<=",1000000,810905.7839567914],
+    ["W4","S25: worst-case latency against its period",202198.21604320864,"<=",10000000,9797801.783956792],
+    ["W1","S26 on ADC-2→SW-B1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S26 on SW-B1→DU-2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S26: worst-case latency",221502.21604320864,"<=",10000000,9778497.783956792],
+    ["W3","S26: worst-case jitter",197134.21604320864,"<=",5000000,4802865.783956791],
+    ["W4","S26: worst-case latency against its period",221502.21604320864,"<=",40000000,39778497.78395679],
+    ["W1","S27 on FCC-2→SW-B1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S27 on SW-B1→SW-B2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S27 on SW-B2→ACT-AL: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S27: worst-case latency",208700.46809361872,"<=",2000000,1791299.5319063812],
+    ["W3","S27: worst-case jitter",194152.46809361872,"<=",1000000,805847.5319063812],
+    ["W4","S27: worst-case latency against its period",208700.46809361872,"<=",10000000,9791299.531906381],
+    ["W1","S28 on ACT-AL→SW-B2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S28 on SW-B2→SW-B1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S28 on SW-B1→FCC-2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S28: worst-case latency",246709.46809361872,"<=",2000000,1753290.5319063812],
+    ["W3","S28: worst-case jitter",232161.46809361872,"<=",1000000,767838.5319063812],
+    ["W4","S28: worst-case latency against its period",246709.46809361872,"<=",10000000,9753290.531906381],
+    ["W1","S29 on FCC-2→SW-B1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S29 on SW-B1→SW-B2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S29 on SW-B2→ACT-AR: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S29: worst-case latency",208700.46809361872,"<=",2000000,1791299.5319063812],
+    ["W3","S29: worst-case jitter",194152.46809361872,"<=",1000000,805847.5319063812],
+    ["W4","S29: worst-case latency against its period",208700.46809361872,"<=",10000000,9791299.531906381],
+    ["W1","S30 on ACT-AR→SW-B2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S30 on SW-B2→SW-B1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S30 on SW-B1→FCC-2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S30: worst-case latency",246709.46809361872,"<=",2000000,1753290.5319063812],
+    ["W3","S30: worst-case jitter",232161.46809361872,"<=",1000000,767838.5319063812],
+    ["W4","S30: worst-case latency against its period",246709.46809361872,"<=",10000000,9753290.531906381],
+    ["W1","S31 on FCC-2→SW-B1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S31 on SW-B1→SW-B2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S31 on SW-B2→ACT-EL: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S31: worst-case latency",208700.46809361872,"<=",2000000,1791299.5319063812],
+    ["W3","S31: worst-case jitter",194152.46809361872,"<=",1000000,805847.5319063812],
+    ["W4","S31: worst-case latency against its period",208700.46809361872,"<=",10000000,9791299.531906381],
+    ["W1","S32 on ACT-EL→SW-B2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S32 on SW-B2→SW-B1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S32 on SW-B1→FCC-2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S32: worst-case latency",246709.46809361872,"<=",2000000,1753290.5319063812],
+    ["W3","S32: worst-case jitter",232161.46809361872,"<=",1000000,767838.5319063812],
+    ["W4","S32: worst-case latency against its period",246709.46809361872,"<=",10000000,9753290.531906381],
+    ["W1","S33 on FCC-2→SW-B1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S33 on SW-B1→SW-B2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S33 on SW-B2→ACT-RU: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S33: worst-case latency",208700.46809361872,"<=",2000000,1791299.5319063812],
+    ["W3","S33: worst-case jitter",194152.46809361872,"<=",1000000,805847.5319063812],
+    ["W4","S33: worst-case latency against its period",208700.46809361872,"<=",10000000,9791299.531906381],
+    ["W1","S34 on ACT-RU→SW-B2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S34 on SW-B2→SW-B1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S34 on SW-B1→FCC-2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S34: worst-case latency",246709.46809361872,"<=",2000000,1753290.5319063812],
+    ["W3","S34: worst-case jitter",232161.46809361872,"<=",1000000,767838.5319063812],
+    ["W4","S34: worst-case latency against its period",246709.46809361872,"<=",10000000,9753290.531906381],
+    ["W1","S35 on FCC-2→SW-B1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S35 on SW-B1→FCC-1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S35: worst-case latency",64784.21604320864,"<=",2000000,1935215.7839567913],
+    ["W3","S35: worst-case jitter",60288.21604320864,"<=",1000000,939711.7839567914],
+    ["W4","S35: worst-case latency against its period",64784.21604320864,"<=",10000000,9935215.783956792],
+    ["W1","S36 on FCC-2→SW-B1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S36 on SW-B1→SW-B2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S36 on SW-B2→EEC-2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S36: worst-case latency",208700.46809361872,"<=",5000000,4791299.531906381],
+    ["W3","S36: worst-case jitter",194152.46809361872,"<=",2500000,2305847.5319063812],
+    ["W4","S36: worst-case latency against its period",208700.46809361872,"<=",20000000,19791299.53190638],
+    ["W1","S37 on EEC-2→SW-B2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S37 on SW-B2→SW-B1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S37 on SW-B1→FCC-2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S37: worst-case latency",313026.4680936187,"<=",5000000,4686973.531906381],
+    ["W3","S37: worst-case jitter",286190.4680936187,"<=",2500000,2213809.5319063812],
+    ["W4","S37: worst-case latency against its period",313026.4680936187,"<=",20000000,19686973.53190638],
+    ["W1","S38 on EEC-2→SW-B2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S38 on SW-B2→SW-B1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S38 on SW-B1→DU-2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S38: worst-case latency",327892.4680936187,"<=",10000000,9672107.531906381],
+    ["W3","S38: worst-case jitter",276480.4680936187,"<=",5000000,4723519.531906381],
+    ["W4","S38: worst-case latency against its period",327892.4680936187,"<=",40000000,39672107.53190638],
+    ["W1","S39 on FCC-2→SW-B1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S39 on SW-B1→DU-2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S39: worst-case latency",5104300.216043209,"<=",20000000,14895699.783956792],
+    ["W3","S39: worst-case jitter",81502.21604320873,"<=",10000000,9918497.783956792],
+    ["W4","S39: worst-case latency against its period",5104300.216043209,"<=",40000000,34895699.78395679],
+    ["W8","S39: kbit/s its messages need, and kbit/s of its queue in the talker",1136,"<=",6816,5680],
+    ["W1","S40 on DU-2→SW-B1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S40 on SW-B1→FCC-2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S40: worst-case latency",51048.21604320864,"<=",10000000,9948951.783956792],
+    ["W3","S40: worst-case jitter",48600.21604320864,"<=",5000000,4951399.783956791],
+    ["W4","S40: worst-case latency against its period",51048.21604320864,"<=",40000000,39948951.78395679],
+    ["W1","S41 on RDC-2→SW-B1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S41 on SW-B1→FCC-2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S41: worst-case latency",259223.2180436087,"<=",10000000,9740776.781956391],
+    ["W3","S41: worst-case jitter",212317.2180436087,"<=",5000000,4787682.781956391],
+    ["W4","S41: worst-case latency against its period",259223.2180436087,"<=",40000000,39740776.78195639],
+    ["W1","S42 on FCC-2→SW-B1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S42 on SW-B1→RDC-2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S42: worst-case latency",195717.2180436087,"<=",10000000,9804282.781956391],
+    ["W3","S42: worst-case jitter",171339.2180436087,"<=",5000000,4828660.781956391],
+    ["W4","S42: worst-case latency against its period",195717.2180436087,"<=",40000000,39804282.78195639],
+    ["W1","S43 on RDC-2→SW-B1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S43 on SW-B1→DU-2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S43: worst-case latency",282282.2180436087,"<=",20000000,19717717.78195639],
+    ["W3","S43: worst-case jitter",235376.2180436087,"<=",10000000,9764623.781956391],
+    ["W4","S43: worst-case latency against its period",282282.2180436087,"<=",80000000,79717717.78195639],
+    ["W1","S44 on RDC-4→SW-B2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S44 on SW-B2→SW-B1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S44 on SW-B1→FCC-2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S44: worst-case latency",332070.45309061813,"<=",10000000,9667929.546909383],
+    ["W3","S44: worst-case jitter",280733.45309061813,"<=",5000000,4719266.546909382],
+    ["W4","S44: worst-case latency against its period",332070.45309061813,"<=",40000000,39667929.546909384],
+    ["W1","S45 on FCC-2→SW-B1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S45 on SW-B1→SW-B2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S45 on SW-B2→RDC-4: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S45: worst-case latency",218185.45309061813,"<=",10000000,9781814.546909383],
+    ["W3","S45: worst-case jitter",191424.45309061813,"<=",5000000,4808575.546909382],
+    ["W4","S45: worst-case latency against its period",218185.45309061813,"<=",40000000,39781814.546909384],
+    ["W1","S46 on RDC-4→SW-B2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S46 on SW-B2→SW-B1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S46 on SW-B1→DU-2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S46: worst-case latency",355129.45309061813,"<=",20000000,19644870.54690938],
+    ["W3","S46: worst-case jitter",303792.45309061813,"<=",10000000,9696207.546909383],
+    ["W4","S46: worst-case latency against its period",355129.45309061813,"<=",80000000,79644870.54690938],
+    ["W1","S47 on FCC-2→SW-B1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S47 on SW-B1→COM-2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S47: worst-case latency",98593.21804360872,"<=",20000000,19901406.78195639],
+    ["W3","S47: worst-case jitter",89991.21804360872,"<=",10000000,9910008.781956391],
+    ["W4","S47: worst-case latency against its period",98593.21804360872,"<=",80000000,79901406.78195639],
+    ["W1","S48 on COM-2→SW-B1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S48 on SW-B1→FCC-2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S48: worst-case latency",53107.21804360872,"<=",20000000,19946892.78195639],
+    ["W3","S48: worst-case jitter",44505.21804360872,"<=",10000000,9955494.781956391],
+    ["W4","S48: worst-case latency against its period",53107.21804360872,"<=",80000000,79946892.78195639],
+    ["W1","S49 on PL-1→SW-B2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S49 on SW-B2→SW-B1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S49 on SW-B1→SRV-1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S49: worst-case latency",10206283.455091018,"<=",40000000,29793716.54490898],
+    ["W3","S49: worst-case jitter",169538.45509101823,"<=",20000000,19830461.54490898],
+    ["W4","S49: worst-case latency against its period",10206283.455091018,"<=",40000000,29793716.54490898],
+    ["W8","S49: kbit/s its messages need, and kbit/s of its queue in the talker",4864,"<=",18240,13376],
+    ["W1","S50 on PL-1→SW-B2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S50 on SW-B2→SW-B1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S50 on SW-B1→SRV-1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S50: worst-case latency",10206283.455091018,"<=",40000000,29793716.54490898],
+    ["W3","S50: worst-case jitter",169538.45509101823,"<=",20000000,19830461.54490898],
+    ["W4","S50: worst-case latency against its period",10206283.455091018,"<=",40000000,29793716.54490898],
+    ["W8","S50: kbit/s its messages need, and kbit/s of its queue in the talker",4864,"<=",18240,13376],
+    ["W1","S51 on PL-1→SW-B2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S51 on SW-B2→SW-B1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S51 on SW-B1→SRV-1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S51: worst-case latency",10206283.455091018,"<=",40000000,29793716.54490898],
+    ["W3","S51: worst-case jitter",169538.45509101823,"<=",20000000,19830461.54490898],
+    ["W4","S51: worst-case latency against its period",10206283.455091018,"<=",40000000,29793716.54490898],
+    ["W8","S51: kbit/s its messages need, and kbit/s of its queue in the talker",4864,"<=",18240,13376],
+    ["W1","S52 on PL-1→SW-B2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S52 on SW-B2→SW-B1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S52 on SW-B1→SRV-1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S52: worst-case latency",10206283.455091018,"<=",40000000,29793716.54490898],
+    ["W3","S52: worst-case jitter",169538.45509101823,"<=",20000000,19830461.54490898],
+    ["W4","S52: worst-case latency against its period",10206283.455091018,"<=",40000000,29793716.54490898],
+    ["W8","S52: kbit/s its messages need, and kbit/s of its queue in the talker",4864,"<=",18240,13376],
+    ["W1","S53 on PL-1→SW-B2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S53 on SW-B2→SW-B1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S53 on SW-B1→COM-2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S53: worst-case latency",10209077.455091018,"<=",40000000,29790922.54490898],
+    ["W3","S53: worst-case jitter",172332.45509101823,"<=",20000000,19827667.54490898],
+    ["W4","S53: worst-case latency against its period",10209077.455091018,"<=",80000000,69790922.54490899],
+    ["W8","S53: kbit/s its messages need, and kbit/s of its queue in the talker",1824,"<=",13376,11552],
+    ["W1","S54 on SRV-1→SW-B1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S54 on SW-B1→COM-2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S54: worst-case latency",10092093.22004401,"<=",40000000,29907906.77995599],
+    ["W3","S54: worst-case jitter",67683.22004400939,"<=",20000000,19932316.77995599],
+    ["W4","S54: worst-case latency against its period",10092093.22004401,"<=",80000000,69907906.77995598],
+    ["W8","S54: kbit/s its messages need, and kbit/s of its queue in the talker",1824,"<=",13376,11552],
+    ["W1","S55 on SRV-1→SW-B1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S55 on SW-B1→SW-B2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S55 on SW-B2→PL-1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S55: worst-case latency",84029.4550910182,"<=",20000000,19915970.54490898],
+    ["W3","S55: worst-case jitter",77130.4550910182,"<=",10000000,9922869.544908982],
+    ["W4","S55: worst-case latency against its period",84029.4550910182,"<=",80000000,79915970.54490899],
+    ["W1","S56 on SRV-1→SW-B1: bandwidth is reserved for its class",1,"==",1,0],
+    ["W1","S56 on SW-B1→DU-2: bandwidth is reserved for its class",1,"==",1,0],
+    ["W2","S56: worst-case latency",5101066.218043609,"<=",20000000,14898933.781956391],
+    ["W3","S56: worst-case jitter",78258.21804360859,"<=",10000000,9921741.781956391],
+    ["W4","S56: worst-case latency against its period",5101066.218043609,"<=",40000000,34898933.78195639],
+    ["W8","S56: kbit/s its messages need, and kbit/s of its queue in the talker",1136,"<=",6816,5680],
+    ["W5","ACT-AL→SW-A2, class 1: bit/s its streams send at most, and bit/s reserved",118424,"<=",75000000,74881576],
+    ["W6","ACT-AL→SW-A2: kbit/s reserved, and line rate",75000,"<=",100000,25000],
+    ["W5","ACT-AL→SW-B2, class 1: bit/s its streams send at most, and bit/s reserved",118424,"<=",75000000,74881576],
+    ["W6","ACT-AL→SW-B2: kbit/s reserved, and line rate",75000,"<=",100000,25000],
+    ["W5","ACT-AR→SW-A2, class 1: bit/s its streams send at most, and bit/s reserved",118424,"<=",75000000,74881576],
+    ["W6","ACT-AR→SW-A2: kbit/s reserved, and line rate",75000,"<=",100000,25000],
+    ["W5","ACT-AR→SW-B2, class 1: bit/s its streams send at most, and bit/s reserved",118424,"<=",75000000,74881576],
+    ["W6","ACT-AR→SW-B2: kbit/s reserved, and line rate",75000,"<=",100000,25000],
+    ["W5","ACT-EL→SW-A2, class 1: bit/s its streams send at most, and bit/s reserved",118424,"<=",75000000,74881576],
+    ["W6","ACT-EL→SW-A2: kbit/s reserved, and line rate",75000,"<=",100000,25000],
+    ["W5","ACT-EL→SW-B2, class 1: bit/s its streams send at most, and bit/s reserved",118424,"<=",75000000,74881576],
+    ["W6","ACT-EL→SW-B2: kbit/s reserved, and line rate",75000,"<=",100000,25000],
+    ["W5","ACT-RU→SW-A2, class 1: bit/s its streams send at most, and bit/s reserved",118424,"<=",75000000,74881576],
+    ["W6","ACT-RU→SW-A2: kbit/s reserved, and line rate",75000,"<=",100000,25000],
+    ["W5","ACT-RU→SW-B2, class 1: bit/s its streams send at most, and bit/s reserved",118424,"<=",75000000,74881576],
+    ["W6","ACT-RU→SW-B2: kbit/s reserved, and line rate",75000,"<=",100000,25000],
+    ["W5","ADC-1→SW-A1, class 1: bit/s its streams send at most, and bit/s reserved",173635,"<=",75000000,74826365],
+    ["W6","ADC-1→SW-A1: kbit/s reserved, and line rate",75000,"<=",100000,25000],
+    ["W5","ADC-2→SW-B1, class 1: bit/s its streams send at most, and bit/s reserved",173635,"<=",75000000,74826365],
+    ["W6","ADC-2→SW-B1: kbit/s reserved, and line rate",75000,"<=",100000,25000],
+    ["W5","COM-1→SW-A1, class 1: bit/s its streams send at most, and bit/s reserved",53211,"<=",750000000,749946789],
+    ["W6","COM-1→SW-A1: kbit/s reserved, and line rate",750000,"<=",1000000,250000],
+    ["W5","COM-2→SW-B1, class 1: bit/s its streams send at most, and bit/s reserved",53211,"<=",750000000,749946789],
+    ["W6","COM-2→SW-B1: kbit/s reserved, and line rate",750000,"<=",1000000,250000],
+    ["W5","DU-1→SW-A1, class 1: bit/s its streams send at most, and bit/s reserved",29606,"<=",750000000,749970394],
+    ["W6","DU-1→SW-A1: kbit/s reserved, and line rate",750000,"<=",1000000,250000],
+    ["W5","DU-2→SW-B1, class 1: bit/s its streams send at most, and bit/s reserved",29606,"<=",750000000,749970394],
+    ["W6","DU-2→SW-B1: kbit/s reserved, and line rate",750000,"<=",1000000,250000],
+    ["W5","EEC-1→SW-A2, class 1: bit/s its streams send at most, and bit/s reserved",216844,"<=",75000000,74783156],
+    ["W6","EEC-1→SW-A2: kbit/s reserved, and line rate",75000,"<=",100000,25000],
+    ["W5","EEC-2→SW-B2, class 1: bit/s its streams send at most, and bit/s reserved",216844,"<=",75000000,74783156],
+    ["W6","EEC-2→SW-B2: kbit/s reserved, and line rate",75000,"<=",100000,25000],
+    ["W5","FCC-1→SW-A1, class 1: bit/s its streams send at most, and bit/s reserved",2053611,"<=",750000000,747946389],
+    ["W6","FCC-1→SW-A1: kbit/s reserved, and line rate",750000,"<=",1000000,250000],
+    ["W5","FCC-2→SW-B1, class 1: bit/s its streams send at most, and bit/s reserved",2053611,"<=",750000000,747946389],
+    ["W6","FCC-2→SW-B1: kbit/s reserved, and line rate",750000,"<=",1000000,250000],
+    ["W5","PL-1→SW-B2, class 1: bit/s its streams send at most, and bit/s reserved",21284257,"<=",750000000,728715743],
+    ["W6","PL-1→SW-B2: kbit/s reserved, and line rate",750000,"<=",1000000,250000],
+    ["W5","RDC-1→SW-A1, class 1: bit/s its streams send at most, and bit/s reserved",159632,"<=",75000000,74840368],
+    ["W6","RDC-1→SW-A1: kbit/s reserved, and line rate",75000,"<=",100000,25000],
+    ["W5","RDC-2→SW-B1, class 1: bit/s its streams send at most, and bit/s reserved",159632,"<=",75000000,74840368],
+    ["W6","RDC-2→SW-B1: kbit/s reserved, and line rate",75000,"<=",100000,25000],
+    ["W5","RDC-3→SW-A2, class 1: bit/s its streams send at most, and bit/s reserved",159632,"<=",75000000,74840368],
+    ["W6","RDC-3→SW-A2: kbit/s reserved, and line rate",75000,"<=",100000,25000],
+    ["W5","RDC-4→SW-B2, class 1: bit/s its streams send at most, and bit/s reserved",159632,"<=",75000000,74840368],
+    ["W6","RDC-4→SW-B2: kbit/s reserved, and line rate",75000,"<=",100000,25000],
+    ["W5","SRV-1→SW-B1, class 1: bit/s its streams send at most, and bit/s reserved",2988198,"<=",750000000,747011802],
+    ["W6","SRV-1→SW-B1: kbit/s reserved, and line rate",750000,"<=",1000000,250000],
+    ["W5","SW-A1→COM-1, class 1: bit/s its streams send at most, and bit/s reserved",53211,"<=",750000000,749946789],
+    ["W6","SW-A1→COM-1: kbit/s reserved, and line rate",750000,"<=",1000000,250000],
+    ["W5","SW-A1→DU-1, class 1: bit/s its streams send at most, and bit/s reserved",1404281,"<=",750000000,748595719],
+    ["W6","SW-A1→DU-1: kbit/s reserved, and line rate",750000,"<=",1000000,250000],
+    ["W5","SW-A1→FCC-1, class 1: bit/s its streams send at most, and bit/s reserved",998200,"<=",750000000,749001800],
+    ["W6","SW-A1→FCC-1: kbit/s reserved, and line rate",750000,"<=",1000000,250000],
+    ["W5","SW-A1→FCC-2, class 1: bit/s its streams send at most, and bit/s reserved",220845,"<=",750000000,749779155],
+    ["W6","SW-A1→FCC-2: kbit/s reserved, and line rate",750000,"<=",1000000,250000],
+    ["W5","SW-A1→RDC-1, class 1: bit/s its streams send at most, and bit/s reserved",55212,"<=",75000000,74944788],
+    ["W6","SW-A1→RDC-1: kbit/s reserved, and line rate",75000,"<=",100000,25000],
+    ["W5","SW-A1→SW-A2, class 1: bit/s its streams send at most, and bit/s reserved",588118,"<=",750000000,749411882],
+    ["W6","SW-A1→SW-A2: kbit/s reserved, and line rate",750000,"<=",1000000,250000],
+    ["W5","SW-A2→ACT-AL, class 1: bit/s its streams send at most, and bit/s reserved",118424,"<=",75000000,74881576],
+    ["W6","SW-A2→ACT-AL: kbit/s reserved, and line rate",75000,"<=",100000,25000],
+    ["W5","SW-A2→ACT-AR, class 1: bit/s its streams send at most, and bit/s reserved",118424,"<=",75000000,74881576],
+    ["W6","SW-A2→ACT-AR: kbit/s reserved, and line rate",75000,"<=",100000,25000],
+    ["W5","SW-A2→ACT-EL, class 1: bit/s its streams send at most, and bit/s reserved",118424,"<=",75000000,74881576],
+    ["W6","SW-A2→ACT-EL: kbit/s reserved, and line rate",75000,"<=",100000,25000],
+    ["W5","SW-A2→ACT-RU, class 1: bit/s its streams send at most, and bit/s reserved",118424,"<=",75000000,74881576],
+    ["W6","SW-A2→ACT-RU: kbit/s reserved, and line rate",75000,"<=",100000,25000],
+    ["W5","SW-A2→EEC-1, class 1: bit/s its streams send at most, and bit/s reserved",59212,"<=",75000000,74940788],
+    ["W6","SW-A2→EEC-1: kbit/s reserved, and line rate",75000,"<=",100000,25000],
+    ["W5","SW-A2→RDC-3, class 1: bit/s its streams send at most, and bit/s reserved",55212,"<=",75000000,74944788],
+    ["W6","SW-A2→RDC-3: kbit/s reserved, and line rate",75000,"<=",100000,25000],
+    ["W5","SW-A2→SW-A1, class 1: bit/s its streams send at most, and bit/s reserved",850171,"<=",750000000,749149829],
+    ["W6","SW-A2→SW-A1: kbit/s reserved, and line rate",750000,"<=",1000000,250000],
+    ["W5","SW-B1→COM-2, class 1: bit/s its streams send at most, and bit/s reserved",3701941,"<=",750000000,746298059],
+    ["W6","SW-B1→COM-2: kbit/s reserved, and line rate",750000,"<=",1000000,250000],
+    ["W5","SW-B1→DU-2, class 1: bit/s its streams send at most, and bit/s reserved",2540509,"<=",750000000,747459491],
+    ["W6","SW-B1→DU-2: kbit/s reserved, and line rate",750000,"<=",1000000,250000],
+    ["W5","SW-B1→FCC-1, class 1: bit/s its streams send at most, and bit/s reserved",220845,"<=",750000000,749779155],
+    ["W6","SW-B1→FCC-1: kbit/s reserved, and line rate",750000,"<=",1000000,250000],
+    ["W5","SW-B1→FCC-2, class 1: bit/s its streams send at most, and bit/s reserved",998200,"<=",750000000,749001800],
+    ["W6","SW-B1→FCC-2: kbit/s reserved, and line rate",750000,"<=",1000000,250000],
+    ["W5","SW-B1→RDC-2, class 1: bit/s its streams send at most, and bit/s reserved",55212,"<=",75000000,74944788],
+    ["W6","SW-B1→RDC-2: kbit/s reserved, and line rate",75000,"<=",100000,25000],
+    ["W5","SW-B1→SRV-1, class 1: bit/s its streams send at most, and bit/s reserved",19459892,"<=",750000000,730540108],
+    ["W6","SW-B1→SRV-1: kbit/s reserved, and line rate",750000,"<=",1000000,250000],
+    ["W5","SW-B1→SW-B2, class 1: bit/s its streams send at most, and bit/s reserved",615724,"<=",750000000,749384276],
+    ["W6","SW-B1→SW-B2: kbit/s reserved, and line rate",750000,"<=",1000000,250000],
+    ["W5","SW-B2→ACT-AL, class 1: bit/s its streams send at most, and bit/s reserved",118424,"<=",75000000,74881576],
+    ["W6","SW-B2→ACT-AL: kbit/s reserved, and line rate",75000,"<=",100000,25000],
+    ["W5","SW-B2→ACT-AR, class 1: bit/s its streams send at most, and bit/s reserved",118424,"<=",75000000,74881576],
+    ["W6","SW-B2→ACT-AR: kbit/s reserved, and line rate",75000,"<=",100000,25000],
+    ["W5","SW-B2→ACT-EL, class 1: bit/s its streams send at most, and bit/s reserved",118424,"<=",75000000,74881576],
+    ["W6","SW-B2→ACT-EL: kbit/s reserved, and line rate",75000,"<=",100000,25000],
+    ["W5","SW-B2→ACT-RU, class 1: bit/s its streams send at most, and bit/s reserved",118424,"<=",75000000,74881576],
+    ["W6","SW-B2→ACT-RU: kbit/s reserved, and line rate",75000,"<=",100000,25000],
+    ["W5","SW-B2→EEC-2, class 1: bit/s its streams send at most, and bit/s reserved",59212,"<=",75000000,74940788],
+    ["W6","SW-B2→EEC-2: kbit/s reserved, and line rate",75000,"<=",100000,25000],
+    ["W5","SW-B2→PL-1, class 1: bit/s its streams send at most, and bit/s reserved",27606,"<=",750000000,749972394],
+    ["W6","SW-B2→PL-1: kbit/s reserved, and line rate",750000,"<=",1000000,250000],
+    ["W5","SW-B2→RDC-4, class 1: bit/s its streams send at most, and bit/s reserved",55212,"<=",75000000,74944788],
+    ["W6","SW-B2→RDC-4: kbit/s reserved, and line rate",75000,"<=",100000,25000],
+    ["W5","SW-B2→SW-B1, class 1: bit/s its streams send at most, and bit/s reserved",22134427,"<=",750000000,727865573],
+    ["W6","SW-B2→SW-B1: kbit/s reserved, and line rate",750000,"<=",1000000,250000],
+    ["W7","taprio export read back: differences from the design",0,"==",0,0],
+    ["W7","yang export read back: differences from the design",0,"==",0,0],
+    ["W7","json export read back: differences from the design",0,"==",0,0]
+  ]
+}

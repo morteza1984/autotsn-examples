@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-200 110 2510 1080" font-family="ui-monospace, monospace" font-size="20">
+<rect x="-200" y="110" width="2510" height="1080" rx="24" fill="#090e1a"/>
+<g stroke="#6f8dff" stroke-opacity="0.55" stroke-width="4">
+<line x1="130" y1="640" x2="550" y2="380"/>
+<line x1="550" y1="380" x2="1050" y2="380"/>
+<line x1="1050" y1="380" x2="1550" y2="380"/>
+<line x1="1550" y1="380" x2="2050" y2="380"/>
+<line x1="2050" y1="380" x2="2050" y2="900"/>
+<line x1="2050" y1="900" x2="1550" y2="900"/>
+<line x1="1550" y1="900" x2="1050" y2="900"/>
+<line x1="1050" y1="900" x2="550" y2="900"/>
+<line x1="550" y1="900" x2="130" y2="640"/>
+<line x1="-110" y1="560" x2="130" y2="640"/>
+<line x1="-110" y1="730" x2="130" y2="640"/>
+<line x1="130" y1="470" x2="130" y2="640"/>
+<line x1="130" y1="820" x2="130" y2="640"/>
+<line x1="380" y1="320" x2="550" y2="380"/>
+<line x1="550" y1="180" x2="550" y2="380"/>
+<line x1="720" y1="320" x2="550" y2="380"/>
+<line x1="880" y1="320" x2="1050" y2="380"/>
+<line x1="995" y1="180" x2="1050" y2="380"/>
+<line x1="1105" y1="180" x2="1050" y2="380"/>
+<line x1="1220" y1="320" x2="1050" y2="380"/>
+<line x1="1380" y1="320" x2="1550" y2="380"/>
+<line x1="1495" y1="180" x2="1550" y2="380"/>
+<line x1="1605" y1="180" x2="1550" y2="380"/>
+<line x1="1720" y1="320" x2="1550" y2="380"/>
+<line x1="1880" y1="320" x2="2050" y2="380"/>
+<line x1="1995" y1="180" x2="2050" y2="380"/>
+<line x1="2105" y1="180" x2="2050" y2="380"/>
+<line x1="2220" y1="320" x2="2050" y2="380"/>
+<line x1="1880" y1="960" x2="2050" y2="900"/>
+<line x1="1995" y1="1100" x2="2050" y2="900"/>
+<line x1="2105" y1="1100" x2="2050" y2="900"/>
+<line x1="2220" y1="960" x2="2050" y2="900"/>
+<line x1="1380" y1="960" x2="1550" y2="900"/>
+<line x1="1550" y1="1100" x2="1550" y2="900"/>
+<line x1="1720" y1="960" x2="1550" y2="900"/>
+<line x1="880" y1="960" x2="1050" y2="900"/>
+<line x1="995" y1="1100" x2="1050" y2="900"/>
+<line x1="1105" y1="1100" x2="1050" y2="900"/>
+<line x1="1220" y1="960" x2="1050" y2="900"/>
+<line x1="380" y1="960" x2="550" y2="900"/>
+<line x1="550" y1="1100" x2="550" y2="900"/>
+<line x1="720" y1="960" x2="550" y2="900"/>
+</g>
+<g fill="#101a2e" stroke-width="4">
+<rect x="108" y="618" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="-110" cy="560" r="18" stroke="#e8edf6"/>
+<circle cx="-110" cy="730" r="18" stroke="#e8edf6"/>
+<circle cx="130" cy="470" r="18" stroke="#e8edf6"/>
+<circle cx="130" cy="820" r="18" stroke="#e8edf6"/>
+<rect x="528" y="358" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="380" cy="320" r="18" stroke="#e8edf6"/>
+<circle cx="550" cy="180" r="18" stroke="#e8edf6"/>
+<circle cx="720" cy="320" r="18" stroke="#e8edf6"/>
+<rect x="1028" y="358" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="880" cy="320" r="18" stroke="#e8edf6"/>
+<circle cx="995" cy="180" r="18" stroke="#e8edf6"/>
+<circle cx="1105" cy="180" r="18" stroke="#e8edf6"/>
+<circle cx="1220" cy="320" r="18" stroke="#e8edf6"/>
+<rect x="1528" y="358" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="1380" cy="320" r="18" stroke="#e8edf6"/>
+<circle cx="1495" cy="180" r="18" stroke="#e8edf6"/>
+<circle cx="1605" cy="180" r="18" stroke="#e8edf6"/>
+<circle cx="1720" cy="320" r="18" stroke="#e8edf6"/>
+<rect x="2028" y="358" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="1880" cy="320" r="18" stroke="#e8edf6"/>
+<circle cx="1995" cy="180" r="18" stroke="#e8edf6"/>
+<circle cx="2105" cy="180" r="18" stroke="#e8edf6"/>
+<circle cx="2220" cy="320" r="18" stroke="#e8edf6"/>
+<rect x="2028" y="878" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="1880" cy="960" r="18" stroke="#e8edf6"/>
+<circle cx="1995" cy="1100" r="18" stroke="#e8edf6"/>
+<circle cx="2105" cy="1100" r="18" stroke="#e8edf6"/>
+<circle cx="2220" cy="960" r="18" stroke="#e8edf6"/>
+<rect x="1528" y="878" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="1380" cy="960" r="18" stroke="#e8edf6"/>
+<circle cx="1550" cy="1100" r="18" stroke="#e8edf6"/>
+<circle cx="1720" cy="960" r="18" stroke="#e8edf6"/>
+<rect x="1028" y="878" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="880" cy="960" r="18" stroke="#e8edf6"/>
+<circle cx="995" cy="1100" r="18" stroke="#e8edf6"/>
+<circle cx="1105" cy="1100" r="18" stroke="#e8edf6"/>
+<circle cx="1220" cy="960" r="18" stroke="#e8edf6"/>
+<rect x="528" y="878" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="380" cy="960" r="18" stroke="#e8edf6"/>
+<circle cx="550" cy="1100" r="18" stroke="#e8edf6"/>
+<circle cx="720" cy="960" r="18" stroke="#e8edf6"/>
+</g>
+<g fill="#e8edf6" text-anchor="middle">
+<text x="130" y="688">SW-0</text>
+<text x="-110" y="608">PLC-1</text>
+<text x="-110" y="778">SPLC</text>
+<text x="130" y="518">HMI</text>
+<text x="130" y="868">EDGE</text>
+<text x="550" y="428">SW-1</text>
+<text x="380" y="368">DRV-1A</text>
+<text x="550" y="228">IO-1</text>
+<text x="720" y="368">DRV-1B</text>
+<text x="1050" y="428">SW-2</text>
+<text x="880" y="368">CAM-2</text>
+<text x="995" y="228">RC-2</text>
+<text x="1105" y="228">IO-2</text>
+<text x="1220" y="368">LC-2</text>
+<text x="1550" y="428">SW-3</text>
+<text x="1380" y="368">RC-3</text>
+<text x="1495" y="228">WC-3</text>
+<text x="1605" y="228">IO-3</text>
+<text x="1720" y="368">SIO-3</text>
+<text x="2050" y="428">SW-4</text>
+<text x="1880" y="368">PLC-4</text>
+<text x="1995" y="228">DRV-4</text>
+<text x="2105" y="228">IO-4</text>
+<text x="2220" y="368">SIO-4</text>
+<text x="2050" y="948">SW-5</text>
+<text x="1880" y="1008">DRV-5A</text>
+<text x="1995" y="1148">CAM-5</text>
+<text x="2105" y="1148">IO-5</text>
+<text x="2220" y="1008">DRV-5B</text>
+<text x="1550" y="948">SW-6</text>
+<text x="1380" y="1008">CAM-6</text>
+<text x="1550" y="1148">TST-6</text>
+<text x="1720" y="1008">IO-6</text>
+<text x="1050" y="948">SW-7</text>
+<text x="880" y="1008">RC-7</text>
+<text x="995" y="1148">CAM-7</text>
+<text x="1105" y="1148">IO-7</text>
+<text x="1220" y="1008">LC-7</text>
+<text x="550" y="948">SW-8</text>
+<text x="380" y="1008">DRV-8A</text>
+<text x="550" y="1148">IO-8</text>
+<text x="720" y="1008">DRV-8B</text>
+</g>
+</svg>

@@ -1,0 +1,1543 @@
+{
+  "format": "autotsn-studio/1",
+  "name": "Three-car train",
+  "nodes": [
+    {
+      "id": "SW-1A",
+      "type": "device",
+      "position": {
+        "x": 420,
+        "y": 320
+      },
+      "data": {
+        "kind": "switch",
+        "ports": 12
+      }
+    },
+    {
+      "id": "SW-1B",
+      "type": "device",
+      "position": {
+        "x": 420,
+        "y": 640
+      },
+      "data": {
+        "kind": "switch",
+        "ports": 12
+      }
+    },
+    {
+      "id": "TCMS-1",
+      "type": "device",
+      "position": {
+        "x": 218,
+        "y": 230
+      },
+      "data": {
+        "kind": "traincontrol",
+        "ports": 4
+      }
+    },
+    {
+      "id": "ETCS-1",
+      "type": "device",
+      "position": {
+        "x": 358,
+        "y": 90
+      },
+      "data": {
+        "kind": "trainprotection",
+        "ports": 2
+      }
+    },
+    {
+      "id": "DMI-1",
+      "type": "device",
+      "position": {
+        "x": 494,
+        "y": 90
+      },
+      "data": {
+        "kind": "driverdisplay",
+        "ports": 2
+      }
+    },
+    {
+      "id": "DCU-1L",
+      "type": "device",
+      "position": {
+        "x": 628,
+        "y": 230
+      },
+      "data": {
+        "kind": "door",
+        "ports": 2
+      }
+    },
+    {
+      "id": "CAM-1",
+      "type": "device",
+      "position": {
+        "x": 170,
+        "y": 770
+      },
+      "data": {
+        "kind": "camera",
+        "ports": 2
+      }
+    },
+    {
+      "id": "TRU-1",
+      "type": "device",
+      "position": {
+        "x": 298,
+        "y": 870
+      },
+      "data": {
+        "kind": "traction",
+        "ports": 2
+      }
+    },
+    {
+      "id": "BCU-1",
+      "type": "device",
+      "position": {
+        "x": 426,
+        "y": 870
+      },
+      "data": {
+        "kind": "brake",
+        "ports": 2
+      }
+    },
+    {
+      "id": "HVAC-1",
+      "type": "device",
+      "position": {
+        "x": 554,
+        "y": 870
+      },
+      "data": {
+        "kind": "hvac",
+        "ports": 2
+      }
+    },
+    {
+      "id": "DCU-1R",
+      "type": "device",
+      "position": {
+        "x": 682,
+        "y": 770
+      },
+      "data": {
+        "kind": "door",
+        "ports": 2
+      }
+    },
+    {
+      "id": "SW-2A",
+      "type": "device",
+      "position": {
+        "x": 1080,
+        "y": 320
+      },
+      "data": {
+        "kind": "switch",
+        "ports": 12
+      }
+    },
+    {
+      "id": "SW-2B",
+      "type": "device",
+      "position": {
+        "x": 1080,
+        "y": 640
+      },
+      "data": {
+        "kind": "switch",
+        "ports": 12
+      }
+    },
+    {
+      "id": "SRV-2",
+      "type": "device",
+      "position": {
+        "x": 878,
+        "y": 230
+      },
+      "data": {
+        "kind": "server",
+        "ports": 4
+      }
+    },
+    {
+      "id": "RAD-2",
+      "type": "device",
+      "position": {
+        "x": 1018,
+        "y": 90
+      },
+      "data": {
+        "kind": "radio",
+        "ports": 2
+      }
+    },
+    {
+      "id": "PIS-2",
+      "type": "device",
+      "position": {
+        "x": 1154,
+        "y": 90
+      },
+      "data": {
+        "kind": "passengerinfo",
+        "ports": 2
+      }
+    },
+    {
+      "id": "DCU-2L",
+      "type": "device",
+      "position": {
+        "x": 1288,
+        "y": 230
+      },
+      "data": {
+        "kind": "door",
+        "ports": 2
+      }
+    },
+    {
+      "id": "HVAC-2",
+      "type": "device",
+      "position": {
+        "x": 952,
+        "y": 870
+      },
+      "data": {
+        "kind": "hvac",
+        "ports": 2
+      }
+    },
+    {
+      "id": "BCU-2",
+      "type": "device",
+      "position": {
+        "x": 1086,
+        "y": 870
+      },
+      "data": {
+        "kind": "brake",
+        "ports": 2
+      }
+    },
+    {
+      "id": "DCU-2R",
+      "type": "device",
+      "position": {
+        "x": 1220,
+        "y": 870
+      },
+      "data": {
+        "kind": "door",
+        "ports": 2
+      }
+    },
+    {
+      "id": "SW-3A",
+      "type": "device",
+      "position": {
+        "x": 1740,
+        "y": 320
+      },
+      "data": {
+        "kind": "switch",
+        "ports": 12
+      }
+    },
+    {
+      "id": "SW-3B",
+      "type": "device",
+      "position": {
+        "x": 1740,
+        "y": 640
+      },
+      "data": {
+        "kind": "switch",
+        "ports": 12
+      }
+    },
+    {
+      "id": "DCU-3L",
+      "type": "device",
+      "position": {
+        "x": 1544,
+        "y": 230
+      },
+      "data": {
+        "kind": "door",
+        "ports": 2
+      }
+    },
+    {
+      "id": "DMI-3",
+      "type": "device",
+      "position": {
+        "x": 1678,
+        "y": 90
+      },
+      "data": {
+        "kind": "driverdisplay",
+        "ports": 2
+      }
+    },
+    {
+      "id": "PIS-3",
+      "type": "device",
+      "position": {
+        "x": 1814,
+        "y": 90
+      },
+      "data": {
+        "kind": "passengerinfo",
+        "ports": 2
+      }
+    },
+    {
+      "id": "TCMS-3",
+      "type": "device",
+      "position": {
+        "x": 1942,
+        "y": 230
+      },
+      "data": {
+        "kind": "traincontrol",
+        "ports": 4
+      }
+    },
+    {
+      "id": "DCU-3R",
+      "type": "device",
+      "position": {
+        "x": 1490,
+        "y": 770
+      },
+      "data": {
+        "kind": "door",
+        "ports": 2
+      }
+    },
+    {
+      "id": "HVAC-3",
+      "type": "device",
+      "position": {
+        "x": 1618,
+        "y": 870
+      },
+      "data": {
+        "kind": "hvac",
+        "ports": 2
+      }
+    },
+    {
+      "id": "BCU-3",
+      "type": "device",
+      "position": {
+        "x": 1746,
+        "y": 870
+      },
+      "data": {
+        "kind": "brake",
+        "ports": 2
+      }
+    },
+    {
+      "id": "TRU-3",
+      "type": "device",
+      "position": {
+        "x": 1874,
+        "y": 870
+      },
+      "data": {
+        "kind": "traction",
+        "ports": 2
+      }
+    },
+    {
+      "id": "CAM-3",
+      "type": "device",
+      "position": {
+        "x": 2002,
+        "y": 770
+      },
+      "data": {
+        "kind": "camera",
+        "ports": 2
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "l1",
+      "type": "link",
+      "source": "TCMS-1",
+      "target": "SW-1A",
+      "sourceHandle": "p1",
+      "targetHandle": "p7",
+      "data": {
+        "bandwidth": 1000,
+        "length": 8
+      }
+    },
+    {
+      "id": "l2",
+      "type": "link",
+      "source": "ETCS-1",
+      "target": "SW-1A",
+      "sourceHandle": "p1",
+      "targetHandle": "p0",
+      "data": {
+        "bandwidth": 100,
+        "length": 8
+      }
+    },
+    {
+      "id": "l3",
+      "type": "link",
+      "source": "DMI-1",
+      "target": "SW-1A",
+      "sourceHandle": "p1",
+      "targetHandle": "p4",
+      "data": {
+        "bandwidth": 100,
+        "length": 8
+      }
+    },
+    {
+      "id": "l4",
+      "type": "link",
+      "source": "DCU-1L",
+      "target": "SW-1A",
+      "sourceHandle": "p1",
+      "targetHandle": "p1",
+      "data": {
+        "bandwidth": 100,
+        "length": 8
+      }
+    },
+    {
+      "id": "l5",
+      "type": "link",
+      "source": "CAM-1",
+      "target": "SW-1B",
+      "sourceHandle": "p0",
+      "targetHandle": "p7",
+      "data": {
+        "bandwidth": 1000,
+        "length": 8
+      }
+    },
+    {
+      "id": "l6",
+      "type": "link",
+      "source": "TRU-1",
+      "target": "SW-1B",
+      "sourceHandle": "p0",
+      "targetHandle": "p2",
+      "data": {
+        "bandwidth": 100,
+        "length": 8
+      }
+    },
+    {
+      "id": "l7",
+      "type": "link",
+      "source": "BCU-1",
+      "target": "SW-1B",
+      "sourceHandle": "p0",
+      "targetHandle": "p6",
+      "data": {
+        "bandwidth": 100,
+        "length": 8
+      }
+    },
+    {
+      "id": "l8",
+      "type": "link",
+      "source": "HVAC-1",
+      "target": "SW-1B",
+      "sourceHandle": "p0",
+      "targetHandle": "p10",
+      "data": {
+        "bandwidth": 100,
+        "length": 8
+      }
+    },
+    {
+      "id": "l9",
+      "type": "link",
+      "source": "DCU-1R",
+      "target": "SW-1B",
+      "sourceHandle": "p0",
+      "targetHandle": "p5",
+      "data": {
+        "bandwidth": 100,
+        "length": 8
+      }
+    },
+    {
+      "id": "l10",
+      "type": "link",
+      "source": "SRV-2",
+      "target": "SW-2A",
+      "sourceHandle": "p1",
+      "targetHandle": "p3",
+      "data": {
+        "bandwidth": 1000,
+        "length": 8
+      }
+    },
+    {
+      "id": "l11",
+      "type": "link",
+      "source": "RAD-2",
+      "target": "SW-2A",
+      "sourceHandle": "p1",
+      "targetHandle": "p0",
+      "data": {
+        "bandwidth": 1000,
+        "length": 8
+      }
+    },
+    {
+      "id": "l12",
+      "type": "link",
+      "source": "PIS-2",
+      "target": "SW-2A",
+      "sourceHandle": "p1",
+      "targetHandle": "p4",
+      "data": {
+        "bandwidth": 100,
+        "length": 8
+      }
+    },
+    {
+      "id": "l13",
+      "type": "link",
+      "source": "DCU-2L",
+      "target": "SW-2A",
+      "sourceHandle": "p1",
+      "targetHandle": "p1",
+      "data": {
+        "bandwidth": 100,
+        "length": 8
+      }
+    },
+    {
+      "id": "l14",
+      "type": "link",
+      "source": "HVAC-2",
+      "target": "SW-2B",
+      "sourceHandle": "p0",
+      "targetHandle": "p2",
+      "data": {
+        "bandwidth": 100,
+        "length": 8
+      }
+    },
+    {
+      "id": "l15",
+      "type": "link",
+      "source": "BCU-2",
+      "target": "SW-2B",
+      "sourceHandle": "p0",
+      "targetHandle": "p6",
+      "data": {
+        "bandwidth": 100,
+        "length": 8
+      }
+    },
+    {
+      "id": "l16",
+      "type": "link",
+      "source": "DCU-2R",
+      "target": "SW-2B",
+      "sourceHandle": "p0",
+      "targetHandle": "p10",
+      "data": {
+        "bandwidth": 100,
+        "length": 8
+      }
+    },
+    {
+      "id": "l17",
+      "type": "link",
+      "source": "DCU-3L",
+      "target": "SW-3A",
+      "sourceHandle": "p1",
+      "targetHandle": "p3",
+      "data": {
+        "bandwidth": 100,
+        "length": 8
+      }
+    },
+    {
+      "id": "l18",
+      "type": "link",
+      "source": "DMI-3",
+      "target": "SW-3A",
+      "sourceHandle": "p1",
+      "targetHandle": "p0",
+      "data": {
+        "bandwidth": 100,
+        "length": 8
+      }
+    },
+    {
+      "id": "l19",
+      "type": "link",
+      "source": "PIS-3",
+      "target": "SW-3A",
+      "sourceHandle": "p1",
+      "targetHandle": "p4",
+      "data": {
+        "bandwidth": 100,
+        "length": 8
+      }
+    },
+    {
+      "id": "l20",
+      "type": "link",
+      "source": "TCMS-3",
+      "target": "SW-3A",
+      "sourceHandle": "p3",
+      "targetHandle": "p5",
+      "data": {
+        "bandwidth": 1000,
+        "length": 8
+      }
+    },
+    {
+      "id": "l21",
+      "type": "link",
+      "source": "DCU-3R",
+      "target": "SW-3B",
+      "sourceHandle": "p0",
+      "targetHandle": "p7",
+      "data": {
+        "bandwidth": 100,
+        "length": 8
+      }
+    },
+    {
+      "id": "l22",
+      "type": "link",
+      "source": "HVAC-3",
+      "target": "SW-3B",
+      "sourceHandle": "p0",
+      "targetHandle": "p2",
+      "data": {
+        "bandwidth": 100,
+        "length": 8
+      }
+    },
+    {
+      "id": "l23",
+      "type": "link",
+      "source": "BCU-3",
+      "target": "SW-3B",
+      "sourceHandle": "p0",
+      "targetHandle": "p6",
+      "data": {
+        "bandwidth": 100,
+        "length": 8
+      }
+    },
+    {
+      "id": "l24",
+      "type": "link",
+      "source": "TRU-3",
+      "target": "SW-3B",
+      "sourceHandle": "p0",
+      "targetHandle": "p10",
+      "data": {
+        "bandwidth": 100,
+        "length": 8
+      }
+    },
+    {
+      "id": "l25",
+      "type": "link",
+      "source": "CAM-3",
+      "target": "SW-3B",
+      "sourceHandle": "p0",
+      "targetHandle": "p5",
+      "data": {
+        "bandwidth": 1000,
+        "length": 8
+      }
+    },
+    {
+      "id": "l26",
+      "type": "link",
+      "source": "SW-1A",
+      "target": "SW-2A",
+      "sourceHandle": "p5",
+      "targetHandle": "p7",
+      "data": {
+        "bandwidth": 1000,
+        "length": 28
+      }
+    },
+    {
+      "id": "l27",
+      "type": "link",
+      "source": "SW-2A",
+      "target": "SW-3A",
+      "sourceHandle": "p5",
+      "targetHandle": "p7",
+      "data": {
+        "bandwidth": 1000,
+        "length": 28
+      }
+    },
+    {
+      "id": "l28",
+      "type": "link",
+      "source": "SW-1B",
+      "target": "SW-2B",
+      "sourceHandle": "p1",
+      "targetHandle": "p7",
+      "data": {
+        "bandwidth": 1000,
+        "length": 28
+      }
+    },
+    {
+      "id": "l29",
+      "type": "link",
+      "source": "SW-2B",
+      "target": "SW-3B",
+      "sourceHandle": "p5",
+      "targetHandle": "p3",
+      "data": {
+        "bandwidth": 1000,
+        "length": 28
+      }
+    },
+    {
+      "id": "l30",
+      "type": "link",
+      "source": "SW-1A",
+      "target": "SW-1B",
+      "sourceHandle": "p6",
+      "targetHandle": "p4",
+      "data": {
+        "bandwidth": 1000,
+        "length": 6
+      }
+    },
+    {
+      "id": "l31",
+      "type": "link",
+      "source": "SW-3A",
+      "target": "SW-3B",
+      "sourceHandle": "p6",
+      "targetHandle": "p4",
+      "data": {
+        "bandwidth": 1000,
+        "length": 6
+      }
+    }
+  ],
+  "streams": [
+    {
+      "id": "S1",
+      "talker": "TCMS-1",
+      "listener": "BCU-1",
+      "size": 256,
+      "period": 1000,
+      "latency": 400,
+      "jitter": 20,
+      "route": [
+        "TCMS-1",
+        "SW-1A",
+        "SW-1B",
+        "BCU-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S2",
+      "talker": "BCU-1",
+      "listener": "TCMS-1",
+      "size": 256,
+      "period": 1000,
+      "latency": 400,
+      "jitter": 20,
+      "route": [
+        "BCU-1",
+        "SW-1B",
+        "SW-1A",
+        "TCMS-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S3",
+      "talker": "TCMS-1",
+      "listener": "BCU-2",
+      "size": 256,
+      "period": 1000,
+      "latency": 400,
+      "jitter": 20,
+      "route": [
+        "TCMS-1",
+        "SW-1A",
+        "SW-1B",
+        "SW-2B",
+        "BCU-2"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S4",
+      "talker": "BCU-2",
+      "listener": "TCMS-1",
+      "size": 256,
+      "period": 1000,
+      "latency": 400,
+      "jitter": 20,
+      "route": [
+        "BCU-2",
+        "SW-2B",
+        "SW-1B",
+        "SW-1A",
+        "TCMS-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S5",
+      "talker": "TCMS-1",
+      "listener": "BCU-3",
+      "size": 256,
+      "period": 1000,
+      "latency": 400,
+      "jitter": 20,
+      "route": [
+        "TCMS-1",
+        "SW-1A",
+        "SW-2A",
+        "SW-3A",
+        "SW-3B",
+        "BCU-3"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S6",
+      "talker": "BCU-3",
+      "listener": "TCMS-1",
+      "size": 256,
+      "period": 1000,
+      "latency": 400,
+      "jitter": 20,
+      "route": [
+        "BCU-3",
+        "SW-3B",
+        "SW-2B",
+        "SW-1B",
+        "SW-1A",
+        "TCMS-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S7",
+      "talker": "TCMS-1",
+      "listener": "TRU-1",
+      "size": 256,
+      "period": 1000,
+      "latency": 400,
+      "jitter": 20,
+      "route": [
+        "TCMS-1",
+        "SW-1A",
+        "SW-1B",
+        "TRU-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S8",
+      "talker": "TRU-1",
+      "listener": "TCMS-1",
+      "size": 256,
+      "period": 1000,
+      "latency": 400,
+      "jitter": 20,
+      "route": [
+        "TRU-1",
+        "SW-1B",
+        "SW-1A",
+        "TCMS-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S9",
+      "talker": "TCMS-1",
+      "listener": "TRU-3",
+      "size": 256,
+      "period": 1000,
+      "latency": 400,
+      "jitter": 20,
+      "route": [
+        "TCMS-1",
+        "SW-1A",
+        "SW-2A",
+        "SW-3A",
+        "SW-3B",
+        "TRU-3"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S10",
+      "talker": "TRU-3",
+      "listener": "TCMS-1",
+      "size": 256,
+      "period": 1000,
+      "latency": 400,
+      "jitter": 20,
+      "route": [
+        "TRU-3",
+        "SW-3B",
+        "SW-2B",
+        "SW-1B",
+        "SW-1A",
+        "TCMS-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S11",
+      "talker": "ETCS-1",
+      "listener": "TCMS-1",
+      "size": 256,
+      "period": 1000,
+      "latency": 300,
+      "jitter": 20,
+      "route": [
+        "ETCS-1",
+        "SW-1A",
+        "TCMS-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S12",
+      "talker": "TCMS-1",
+      "listener": "ETCS-1",
+      "size": 256,
+      "period": 1000,
+      "latency": 300,
+      "jitter": 20,
+      "route": [
+        "TCMS-1",
+        "SW-1A",
+        "ETCS-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S13",
+      "talker": "ETCS-1",
+      "listener": "DMI-1",
+      "size": 1000,
+      "period": 2000,
+      "latency": 1000,
+      "jitter": 100,
+      "route": [
+        "ETCS-1",
+        "SW-1A",
+        "DMI-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S14",
+      "talker": "DMI-1",
+      "listener": "ETCS-1",
+      "size": 128,
+      "period": 2000,
+      "latency": 1000,
+      "jitter": 100,
+      "route": [
+        "DMI-1",
+        "SW-1A",
+        "ETCS-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S15",
+      "talker": "ETCS-1",
+      "listener": "BCU-1",
+      "size": 128,
+      "period": 1000,
+      "latency": 400,
+      "jitter": 20,
+      "route": [
+        "ETCS-1",
+        "SW-1A",
+        "SW-1B",
+        "BCU-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S16",
+      "talker": "ETCS-1",
+      "listener": "BCU-2",
+      "size": 128,
+      "period": 1000,
+      "latency": 400,
+      "jitter": 20,
+      "route": [
+        "ETCS-1",
+        "SW-1A",
+        "SW-1B",
+        "SW-2B",
+        "BCU-2"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S17",
+      "talker": "ETCS-1",
+      "listener": "BCU-3",
+      "size": 128,
+      "period": 1000,
+      "latency": 400,
+      "jitter": 20,
+      "route": [
+        "ETCS-1",
+        "SW-1A",
+        "SW-2A",
+        "SW-3A",
+        "SW-3B",
+        "BCU-3"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S18",
+      "talker": "TCMS-1",
+      "listener": "TCMS-3",
+      "size": 1500,
+      "period": 1000,
+      "latency": 500,
+      "jitter": 50,
+      "route": [
+        "TCMS-1",
+        "SW-1A",
+        "SW-2A",
+        "SW-3A",
+        "TCMS-3"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S19",
+      "talker": "TCMS-3",
+      "listener": "TCMS-1",
+      "size": 512,
+      "period": 1000,
+      "latency": 500,
+      "jitter": 50,
+      "route": [
+        "TCMS-3",
+        "SW-3A",
+        "SW-2A",
+        "SW-1A",
+        "TCMS-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S20",
+      "talker": "TCMS-1",
+      "listener": "DMI-1",
+      "size": 1000,
+      "period": 4000,
+      "latency": 2000,
+      "jitter": 200,
+      "route": [
+        "TCMS-1",
+        "SW-1A",
+        "DMI-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S21",
+      "talker": "TCMS-3",
+      "listener": "DMI-3",
+      "size": 1000,
+      "period": 4000,
+      "latency": 2000,
+      "jitter": 200,
+      "route": [
+        "TCMS-3",
+        "SW-3A",
+        "DMI-3"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S22",
+      "talker": "DMI-1",
+      "listener": "TCMS-1",
+      "size": 128,
+      "period": 2000,
+      "latency": 1000,
+      "jitter": 100,
+      "route": [
+        "DMI-1",
+        "SW-1A",
+        "TCMS-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S23",
+      "talker": "TCMS-1",
+      "listener": "DCU-1L",
+      "size": 128,
+      "period": 4000,
+      "latency": 2000,
+      "jitter": 200,
+      "route": [
+        "TCMS-1",
+        "SW-1A",
+        "DCU-1L"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S24",
+      "talker": "DCU-1L",
+      "listener": "TCMS-1",
+      "size": 128,
+      "period": 2000,
+      "latency": 2000,
+      "jitter": 200,
+      "route": [
+        "DCU-1L",
+        "SW-1A",
+        "TCMS-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S25",
+      "talker": "TCMS-1",
+      "listener": "DCU-1R",
+      "size": 128,
+      "period": 4000,
+      "latency": 2000,
+      "jitter": 200,
+      "route": [
+        "TCMS-1",
+        "SW-1A",
+        "SW-1B",
+        "DCU-1R"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S26",
+      "talker": "DCU-1R",
+      "listener": "TCMS-1",
+      "size": 128,
+      "period": 2000,
+      "latency": 2000,
+      "jitter": 200,
+      "route": [
+        "DCU-1R",
+        "SW-1B",
+        "SW-1A",
+        "TCMS-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S27",
+      "talker": "TCMS-1",
+      "listener": "HVAC-1",
+      "size": 128,
+      "period": 4000,
+      "latency": 4000,
+      "jitter": 400,
+      "route": [
+        "TCMS-1",
+        "SW-1A",
+        "SW-1B",
+        "HVAC-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S28",
+      "talker": "HVAC-1",
+      "listener": "TCMS-1",
+      "size": 256,
+      "period": 4000,
+      "latency": 4000,
+      "jitter": 400,
+      "route": [
+        "HVAC-1",
+        "SW-1B",
+        "SW-1A",
+        "TCMS-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S29",
+      "talker": "TCMS-1",
+      "listener": "DCU-2L",
+      "size": 128,
+      "period": 4000,
+      "latency": 2000,
+      "jitter": 200,
+      "route": [
+        "TCMS-1",
+        "SW-1A",
+        "SW-2A",
+        "DCU-2L"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S30",
+      "talker": "DCU-2L",
+      "listener": "TCMS-1",
+      "size": 128,
+      "period": 2000,
+      "latency": 2000,
+      "jitter": 200,
+      "route": [
+        "DCU-2L",
+        "SW-2A",
+        "SW-1A",
+        "TCMS-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S31",
+      "talker": "TCMS-1",
+      "listener": "DCU-2R",
+      "size": 128,
+      "period": 4000,
+      "latency": 2000,
+      "jitter": 200,
+      "route": [
+        "TCMS-1",
+        "SW-1A",
+        "SW-1B",
+        "SW-2B",
+        "DCU-2R"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S32",
+      "talker": "DCU-2R",
+      "listener": "TCMS-1",
+      "size": 128,
+      "period": 2000,
+      "latency": 2000,
+      "jitter": 200,
+      "route": [
+        "DCU-2R",
+        "SW-2B",
+        "SW-1B",
+        "SW-1A",
+        "TCMS-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S33",
+      "talker": "TCMS-1",
+      "listener": "HVAC-2",
+      "size": 128,
+      "period": 4000,
+      "latency": 4000,
+      "jitter": 400,
+      "route": [
+        "TCMS-1",
+        "SW-1A",
+        "SW-1B",
+        "SW-2B",
+        "HVAC-2"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S34",
+      "talker": "HVAC-2",
+      "listener": "TCMS-1",
+      "size": 256,
+      "period": 4000,
+      "latency": 4000,
+      "jitter": 400,
+      "route": [
+        "HVAC-2",
+        "SW-2B",
+        "SW-1B",
+        "SW-1A",
+        "TCMS-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S35",
+      "talker": "TCMS-1",
+      "listener": "DCU-3L",
+      "size": 128,
+      "period": 4000,
+      "latency": 2000,
+      "jitter": 200,
+      "route": [
+        "TCMS-1",
+        "SW-1A",
+        "SW-2A",
+        "SW-3A",
+        "DCU-3L"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S36",
+      "talker": "DCU-3L",
+      "listener": "TCMS-1",
+      "size": 128,
+      "period": 2000,
+      "latency": 2000,
+      "jitter": 200,
+      "route": [
+        "DCU-3L",
+        "SW-3A",
+        "SW-2A",
+        "SW-1A",
+        "TCMS-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S37",
+      "talker": "TCMS-1",
+      "listener": "DCU-3R",
+      "size": 128,
+      "period": 4000,
+      "latency": 2000,
+      "jitter": 200,
+      "route": [
+        "TCMS-1",
+        "SW-1A",
+        "SW-2A",
+        "SW-3A",
+        "SW-3B",
+        "DCU-3R"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S38",
+      "talker": "DCU-3R",
+      "listener": "TCMS-1",
+      "size": 128,
+      "period": 2000,
+      "latency": 2000,
+      "jitter": 200,
+      "route": [
+        "DCU-3R",
+        "SW-3B",
+        "SW-2B",
+        "SW-1B",
+        "SW-1A",
+        "TCMS-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S39",
+      "talker": "TCMS-1",
+      "listener": "HVAC-3",
+      "size": 128,
+      "period": 4000,
+      "latency": 4000,
+      "jitter": 400,
+      "route": [
+        "TCMS-1",
+        "SW-1A",
+        "SW-2A",
+        "SW-3A",
+        "SW-3B",
+        "HVAC-3"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S40",
+      "talker": "HVAC-3",
+      "listener": "TCMS-1",
+      "size": 256,
+      "period": 4000,
+      "latency": 4000,
+      "jitter": 400,
+      "route": [
+        "HVAC-3",
+        "SW-3B",
+        "SW-2B",
+        "SW-1B",
+        "SW-1A",
+        "TCMS-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S41",
+      "talker": "SRV-2",
+      "listener": "PIS-2",
+      "size": 1500,
+      "period": 2000,
+      "latency": 2000,
+      "jitter": 200,
+      "route": [
+        "SRV-2",
+        "SW-2A",
+        "PIS-2"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S42",
+      "talker": "SRV-2",
+      "listener": "PIS-3",
+      "size": 1500,
+      "period": 2000,
+      "latency": 2000,
+      "jitter": 200,
+      "route": [
+        "SRV-2",
+        "SW-2A",
+        "SW-3A",
+        "PIS-3"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S43",
+      "talker": "CAM-1",
+      "listener": "SRV-2",
+      "size": 1500,
+      "period": 500,
+      "latency": 500,
+      "jitter": 50,
+      "route": [
+        "CAM-1",
+        "SW-1B",
+        "SW-1A",
+        "SW-2A",
+        "SRV-2"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S44",
+      "talker": "CAM-3",
+      "listener": "SRV-2",
+      "size": 1500,
+      "period": 500,
+      "latency": 500,
+      "jitter": 50,
+      "route": [
+        "CAM-3",
+        "SW-3B",
+        "SW-3A",
+        "SW-2A",
+        "SRV-2"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S45",
+      "talker": "CAM-1",
+      "listener": "DMI-1",
+      "size": 1500,
+      "period": 2000,
+      "latency": 1000,
+      "jitter": 100,
+      "route": [
+        "CAM-1",
+        "SW-1B",
+        "SW-1A",
+        "DMI-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S46",
+      "talker": "RAD-2",
+      "listener": "TCMS-1",
+      "size": 512,
+      "period": 4000,
+      "latency": 2000,
+      "jitter": 200,
+      "route": [
+        "RAD-2",
+        "SW-2A",
+        "SW-1A",
+        "TCMS-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S47",
+      "talker": "TCMS-1",
+      "listener": "RAD-2",
+      "size": 1000,
+      "period": 4000,
+      "latency": 2000,
+      "jitter": 200,
+      "route": [
+        "TCMS-1",
+        "SW-1A",
+        "SW-2A",
+        "RAD-2"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S48",
+      "talker": "RAD-2",
+      "listener": "SRV-2",
+      "size": 1500,
+      "period": 2000,
+      "latency": 2000,
+      "jitter": 200,
+      "route": [
+        "RAD-2",
+        "SW-2A",
+        "SRV-2"
+      ],
+      "withinPeriod": true
+    }
+  ],
+  "gcl": null
+}

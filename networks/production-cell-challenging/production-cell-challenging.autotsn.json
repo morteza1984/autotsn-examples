@@ -1,0 +1,533 @@
+{
+  "format": "autotsn-studio/1",
+  "name": "Production cell (challenging)",
+  "nodes": [
+    {
+      "id": "PLC",
+      "type": "device",
+      "position": {
+        "x": 120,
+        "y": 300
+      },
+      "data": {
+        "kind": "plc",
+        "ports": 4
+      }
+    },
+    {
+      "id": "HMI",
+      "type": "device",
+      "position": {
+        "x": 120,
+        "y": 520
+      },
+      "data": {
+        "kind": "hmi",
+        "ports": 2
+      }
+    },
+    {
+      "id": "SW-1",
+      "type": "device",
+      "position": {
+        "x": 340,
+        "y": 320
+      },
+      "data": {
+        "kind": "switch",
+        "ports": 6
+      }
+    },
+    {
+      "id": "SW-2",
+      "type": "device",
+      "position": {
+        "x": 600,
+        "y": 320
+      },
+      "data": {
+        "kind": "switch",
+        "ports": 6
+      }
+    },
+    {
+      "id": "SW-3",
+      "type": "device",
+      "position": {
+        "x": 860,
+        "y": 320
+      },
+      "data": {
+        "kind": "switch",
+        "ports": 6
+      }
+    },
+    {
+      "id": "Edge",
+      "type": "device",
+      "position": {
+        "x": 1100,
+        "y": 200
+      },
+      "data": {
+        "kind": "server",
+        "ports": 4
+      }
+    },
+    {
+      "id": "Drive-1",
+      "type": "device",
+      "position": {
+        "x": 520,
+        "y": 90
+      },
+      "data": {
+        "kind": "servo",
+        "ports": 2
+      }
+    },
+    {
+      "id": "Drive-2",
+      "type": "device",
+      "position": {
+        "x": 700,
+        "y": 90
+      },
+      "data": {
+        "kind": "servo",
+        "ports": 2
+      }
+    },
+    {
+      "id": "CAM-1",
+      "type": "device",
+      "position": {
+        "x": 600,
+        "y": 540
+      },
+      "data": {
+        "kind": "camera",
+        "ports": 2
+      }
+    },
+    {
+      "id": "CAM-2",
+      "type": "device",
+      "position": {
+        "x": 880,
+        "y": 90
+      },
+      "data": {
+        "kind": "camera",
+        "ports": 2
+      }
+    },
+    {
+      "id": "SW-4",
+      "type": "device",
+      "position": {
+        "x": 860,
+        "y": 480
+      },
+      "data": {
+        "kind": "switch",
+        "ports": 4
+      }
+    },
+    {
+      "id": "SA-1",
+      "type": "device",
+      "position": {
+        "x": 720,
+        "y": 640
+      },
+      "data": {
+        "kind": "sensor",
+        "ports": 2
+      }
+    },
+    {
+      "id": "SA-2",
+      "type": "device",
+      "position": {
+        "x": 860,
+        "y": 660
+      },
+      "data": {
+        "kind": "sensor",
+        "ports": 2
+      }
+    },
+    {
+      "id": "SA-3",
+      "type": "device",
+      "position": {
+        "x": 1000,
+        "y": 640
+      },
+      "data": {
+        "kind": "sensor",
+        "ports": 2
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "f1",
+      "type": "link",
+      "source": "PLC",
+      "target": "SW-1",
+      "sourceHandle": "p0",
+      "targetHandle": "p0",
+      "data": {
+        "bandwidth": 1000
+      }
+    },
+    {
+      "id": "f2",
+      "type": "link",
+      "source": "HMI",
+      "target": "SW-1",
+      "sourceHandle": "p1",
+      "targetHandle": "p3",
+      "data": {
+        "bandwidth": 1000
+      }
+    },
+    {
+      "id": "f3",
+      "type": "link",
+      "source": "SW-1",
+      "target": "SW-2",
+      "sourceHandle": "p2",
+      "targetHandle": "p5",
+      "data": {
+        "bandwidth": 1000
+      }
+    },
+    {
+      "id": "f4",
+      "type": "link",
+      "source": "Drive-1",
+      "target": "SW-2",
+      "sourceHandle": "p1",
+      "targetHandle": "p3",
+      "data": {
+        "bandwidth": 1000
+      }
+    },
+    {
+      "id": "f5",
+      "type": "link",
+      "source": "Drive-2",
+      "target": "SW-2",
+      "sourceHandle": "p0",
+      "targetHandle": "p0",
+      "data": {
+        "bandwidth": 1000
+      }
+    },
+    {
+      "id": "f6",
+      "type": "link",
+      "source": "SW-2",
+      "target": "CAM-1",
+      "sourceHandle": "p2",
+      "targetHandle": "p0",
+      "data": {
+        "bandwidth": 1000
+      }
+    },
+    {
+      "id": "f7",
+      "type": "link",
+      "source": "SW-2",
+      "target": "SW-3",
+      "sourceHandle": "p4",
+      "targetHandle": "p0",
+      "data": {
+        "bandwidth": 1000
+      }
+    },
+    {
+      "id": "f8",
+      "type": "link",
+      "source": "CAM-2",
+      "target": "SW-3",
+      "sourceHandle": "p1",
+      "targetHandle": "p4",
+      "data": {
+        "bandwidth": 1000
+      }
+    },
+    {
+      "id": "f9",
+      "type": "link",
+      "source": "SW-3",
+      "target": "Edge",
+      "sourceHandle": "p1",
+      "targetHandle": "p2",
+      "data": {
+        "bandwidth": 1000
+      }
+    },
+    {
+      "id": "f10",
+      "type": "link",
+      "source": "SW-3",
+      "target": "SW-4",
+      "sourceHandle": "p2",
+      "targetHandle": "p0",
+      "data": {
+        "bandwidth": 100
+      }
+    },
+    {
+      "id": "f11",
+      "type": "link",
+      "source": "SW-4",
+      "target": "SA-1",
+      "sourceHandle": "p3",
+      "targetHandle": "p0",
+      "data": {
+        "bandwidth": 100
+      }
+    },
+    {
+      "id": "f12",
+      "type": "link",
+      "source": "SW-4",
+      "target": "SA-2",
+      "sourceHandle": "p2",
+      "targetHandle": "p0",
+      "data": {
+        "bandwidth": 100
+      }
+    },
+    {
+      "id": "f13",
+      "type": "link",
+      "source": "SW-4",
+      "target": "SA-3",
+      "sourceHandle": "p1",
+      "targetHandle": "p0",
+      "data": {
+        "bandwidth": 100
+      }
+    }
+  ],
+  "streams": [
+    {
+      "id": "S1",
+      "talker": "PLC",
+      "listener": "Drive-1",
+      "size": 200,
+      "period": 500,
+      "latency": 100,
+      "jitter": 0,
+      "route": [
+        "PLC",
+        "SW-1",
+        "SW-2",
+        "Drive-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S2",
+      "talker": "PLC",
+      "listener": "Drive-2",
+      "size": 200,
+      "period": 500,
+      "latency": 100,
+      "jitter": 0,
+      "route": [
+        "PLC",
+        "SW-1",
+        "SW-2",
+        "Drive-2"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S3",
+      "talker": "Drive-1",
+      "listener": "PLC",
+      "size": 300,
+      "period": 500,
+      "latency": 100,
+      "jitter": 0,
+      "route": [
+        "Drive-1",
+        "SW-2",
+        "SW-1",
+        "PLC"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S4",
+      "talker": "Drive-2",
+      "listener": "PLC",
+      "size": 300,
+      "period": 500,
+      "latency": 100,
+      "jitter": 0,
+      "route": [
+        "Drive-2",
+        "SW-2",
+        "SW-1",
+        "PLC"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S5",
+      "talker": "SA-1",
+      "listener": "PLC",
+      "size": 1000,
+      "period": 300,
+      "latency": 300,
+      "jitter": 100,
+      "route": [
+        "SA-1",
+        "SW-4",
+        "SW-3",
+        "SW-2",
+        "SW-1",
+        "PLC"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S6",
+      "talker": "SA-2",
+      "listener": "PLC",
+      "size": 1000,
+      "period": 500,
+      "latency": 400,
+      "jitter": 100,
+      "route": [
+        "SA-2",
+        "SW-4",
+        "SW-3",
+        "SW-2",
+        "SW-1",
+        "PLC"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S7",
+      "talker": "SA-3",
+      "listener": "Edge",
+      "size": 800,
+      "period": 400,
+      "latency": 1000,
+      "jitter": 800,
+      "route": [
+        "SA-3",
+        "SW-4",
+        "SW-3",
+        "Edge"
+      ]
+    },
+    {
+      "id": "S8",
+      "talker": "PLC",
+      "listener": "SA-2",
+      "size": 300,
+      "period": 500,
+      "latency": 300,
+      "jitter": 0,
+      "route": [
+        "PLC",
+        "SW-1",
+        "SW-2",
+        "SW-3",
+        "SW-4",
+        "SA-2"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S9",
+      "talker": "CAM-1",
+      "listener": "Edge",
+      "size": 1500,
+      "period": 250,
+      "latency": 250,
+      "jitter": 50,
+      "route": [
+        "CAM-1",
+        "SW-2",
+        "SW-3",
+        "Edge"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S10",
+      "talker": "CAM-2",
+      "listener": "Edge",
+      "size": 1500,
+      "period": 250,
+      "latency": 100,
+      "jitter": 50,
+      "route": [
+        "CAM-2",
+        "SW-3",
+        "Edge"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S11",
+      "talker": "Edge",
+      "listener": "PLC",
+      "size": 500,
+      "period": 1000,
+      "latency": 200,
+      "jitter": 0,
+      "route": [
+        "Edge",
+        "SW-3",
+        "SW-2",
+        "SW-1",
+        "PLC"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S12",
+      "talker": "PLC",
+      "listener": "HMI",
+      "size": 1000,
+      "period": 2000,
+      "latency": 1000,
+      "jitter": 500,
+      "route": [
+        "PLC",
+        "SW-1",
+        "HMI"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S13",
+      "talker": "HMI",
+      "listener": "PLC",
+      "size": 200,
+      "period": 2000,
+      "latency": 1000,
+      "jitter": 500,
+      "route": [
+        "HMI",
+        "SW-1",
+        "PLC"
+      ],
+      "withinPeriod": true
+    }
+  ],
+  "gcl": null
+}

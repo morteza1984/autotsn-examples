@@ -1,0 +1,8884 @@
+{
+  "cycleTimeNs": 2000000,
+  "baseTimeNs": 0,
+  "tasPcps": [
+    7
+  ],
+  "streams": [
+    {
+      "stream": "S1",
+      "talker": "ADC-1",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:01",
+      "vlan": 1
+    },
+    {
+      "stream": "S2",
+      "talker": "FCC-1",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:02",
+      "vlan": 1
+    },
+    {
+      "stream": "S3",
+      "talker": "ACT-AL",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:03",
+      "vlan": 1
+    },
+    {
+      "stream": "S4",
+      "talker": "FCC-1",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:04",
+      "vlan": 1
+    },
+    {
+      "stream": "S5",
+      "talker": "ACT-AR",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:05",
+      "vlan": 1
+    },
+    {
+      "stream": "S6",
+      "talker": "FCC-1",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:06",
+      "vlan": 1
+    },
+    {
+      "stream": "S7",
+      "talker": "ACT-EL",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:07",
+      "vlan": 1
+    },
+    {
+      "stream": "S8",
+      "talker": "FCC-1",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:08",
+      "vlan": 1
+    },
+    {
+      "stream": "S9",
+      "talker": "ACT-RU",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:09",
+      "vlan": 1
+    },
+    {
+      "stream": "S10",
+      "talker": "FCC-1",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:0A",
+      "vlan": 1
+    },
+    {
+      "stream": "S11",
+      "talker": "EEC-1",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:0B",
+      "vlan": 1
+    },
+    {
+      "stream": "S12",
+      "talker": "FCC-1",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:0C",
+      "vlan": 1
+    },
+    {
+      "stream": "S13",
+      "talker": "ADC-1",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:0D",
+      "vlan": 1
+    },
+    {
+      "stream": "S14",
+      "talker": "EEC-1",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:0E",
+      "vlan": 1
+    },
+    {
+      "stream": "S15",
+      "talker": "DU-1",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:0F",
+      "vlan": 1
+    },
+    {
+      "stream": "S16",
+      "talker": "FCC-1",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:10",
+      "vlan": 1
+    },
+    {
+      "stream": "S17",
+      "talker": "COM-1",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:11",
+      "vlan": 1
+    },
+    {
+      "stream": "S18",
+      "talker": "RDC-1",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:12",
+      "vlan": 1
+    },
+    {
+      "stream": "S19",
+      "talker": "FCC-1",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:13",
+      "vlan": 1
+    },
+    {
+      "stream": "S20",
+      "talker": "RDC-3",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:14",
+      "vlan": 1
+    },
+    {
+      "stream": "S21",
+      "talker": "FCC-1",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:15",
+      "vlan": 1
+    },
+    {
+      "stream": "S22",
+      "talker": "ADC-2",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:16",
+      "vlan": 1
+    },
+    {
+      "stream": "S23",
+      "talker": "FCC-2",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:17",
+      "vlan": 1
+    },
+    {
+      "stream": "S24",
+      "talker": "ACT-AL",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:18",
+      "vlan": 1
+    },
+    {
+      "stream": "S25",
+      "talker": "FCC-2",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:19",
+      "vlan": 1
+    },
+    {
+      "stream": "S26",
+      "talker": "ACT-AR",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:1A",
+      "vlan": 1
+    },
+    {
+      "stream": "S27",
+      "talker": "FCC-2",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:1B",
+      "vlan": 1
+    },
+    {
+      "stream": "S28",
+      "talker": "ACT-EL",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:1C",
+      "vlan": 1
+    },
+    {
+      "stream": "S29",
+      "talker": "FCC-2",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:1D",
+      "vlan": 1
+    },
+    {
+      "stream": "S30",
+      "talker": "ACT-RU",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:1E",
+      "vlan": 1
+    },
+    {
+      "stream": "S31",
+      "talker": "FCC-2",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:1F",
+      "vlan": 1
+    },
+    {
+      "stream": "S32",
+      "talker": "EEC-2",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:20",
+      "vlan": 1
+    },
+    {
+      "stream": "S33",
+      "talker": "FCC-2",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:21",
+      "vlan": 1
+    },
+    {
+      "stream": "S34",
+      "talker": "ADC-2",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:22",
+      "vlan": 1
+    },
+    {
+      "stream": "S35",
+      "talker": "EEC-2",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:23",
+      "vlan": 1
+    },
+    {
+      "stream": "S36",
+      "talker": "DU-2",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:24",
+      "vlan": 1
+    },
+    {
+      "stream": "S37",
+      "talker": "FCC-2",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:25",
+      "vlan": 1
+    },
+    {
+      "stream": "S38",
+      "talker": "COM-2",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:26",
+      "vlan": 1
+    },
+    {
+      "stream": "S39",
+      "talker": "RDC-2",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:27",
+      "vlan": 1
+    },
+    {
+      "stream": "S40",
+      "talker": "FCC-2",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:28",
+      "vlan": 1
+    },
+    {
+      "stream": "S41",
+      "talker": "RDC-4",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:29",
+      "vlan": 1
+    },
+    {
+      "stream": "S42",
+      "talker": "FCC-2",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:2A",
+      "vlan": 1
+    },
+    {
+      "stream": "S43",
+      "talker": "FCC-1",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:2B",
+      "vlan": 1
+    },
+    {
+      "stream": "S44",
+      "talker": "FCC-2",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:2C",
+      "vlan": 1
+    },
+    {
+      "stream": "S45",
+      "talker": "PL-1",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:2D",
+      "vlan": 1
+    },
+    {
+      "stream": "S46",
+      "talker": "PL-1",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:2E",
+      "vlan": 1
+    },
+    {
+      "stream": "S47",
+      "talker": "SRV-1",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:2F",
+      "vlan": 1
+    },
+    {
+      "stream": "S48",
+      "talker": "SRV-1",
+      "class": "scheduled",
+      "pcp": 7,
+      "mac": "91:E0:F0:00:00:30",
+      "vlan": 1
+    }
+  ],
+  "sendTimes": [
+    {
+      "stream": "S1",
+      "talker": "ADC-1",
+      "port": "ADC-1-p0",
+      "everyNs": 1000000,
+      "windows": [
+        {
+          "offsetNs": 1000,
+          "durationNs": 11840
+        },
+        {
+          "offsetNs": 1001000,
+          "durationNs": 11840
+        }
+      ]
+    },
+    {
+      "stream": "S2",
+      "talker": "FCC-1",
+      "port": "FCC-1-p0",
+      "everyNs": 1000000,
+      "windows": [
+        {
+          "offsetNs": 3208,
+          "durationNs": 1184
+        },
+        {
+          "offsetNs": 1003208,
+          "durationNs": 1184
+        }
+      ]
+    },
+    {
+      "stream": "S3",
+      "talker": "ACT-AL",
+      "port": "ACT-AL-p0",
+      "everyNs": 1000000,
+      "windows": [
+        {
+          "offsetNs": 1556,
+          "durationNs": 11840
+        },
+        {
+          "offsetNs": 1001556,
+          "durationNs": 11840
+        }
+      ]
+    },
+    {
+      "stream": "S4",
+      "talker": "FCC-1",
+      "port": "FCC-1-p0",
+      "everyNs": 1000000,
+      "windows": [
+        {
+          "offsetNs": 503208,
+          "durationNs": 1184
+        },
+        {
+          "offsetNs": 1503208,
+          "durationNs": 1184
+        }
+      ]
+    },
+    {
+      "stream": "S5",
+      "talker": "ACT-AR",
+      "port": "ACT-AR-p0",
+      "everyNs": 1000000,
+      "windows": [
+        {
+          "offsetNs": 6556,
+          "durationNs": 11840
+        },
+        {
+          "offsetNs": 1006556,
+          "durationNs": 11840
+        }
+      ]
+    },
+    {
+      "stream": "S6",
+      "talker": "FCC-1",
+      "port": "FCC-1-p0",
+      "everyNs": 1000000,
+      "windows": [
+        {
+          "offsetNs": 13208,
+          "durationNs": 1184
+        },
+        {
+          "offsetNs": 1013208,
+          "durationNs": 1184
+        }
+      ]
+    },
+    {
+      "stream": "S7",
+      "talker": "ACT-EL",
+      "port": "ACT-EL-p0",
+      "everyNs": 1000000,
+      "windows": [
+        {
+          "offsetNs": 11556,
+          "durationNs": 11840
+        },
+        {
+          "offsetNs": 1011556,
+          "durationNs": 11840
+        }
+      ]
+    },
+    {
+      "stream": "S8",
+      "talker": "FCC-1",
+      "port": "FCC-1-p0",
+      "everyNs": 1000000,
+      "windows": [
+        {
+          "offsetNs": 18208,
+          "durationNs": 1184
+        },
+        {
+          "offsetNs": 1018208,
+          "durationNs": 1184
+        }
+      ]
+    },
+    {
+      "stream": "S9",
+      "talker": "ACT-RU",
+      "port": "ACT-RU-p0",
+      "everyNs": 1000000,
+      "windows": [
+        {
+          "offsetNs": 16556,
+          "durationNs": 11840
+        },
+        {
+          "offsetNs": 1016556,
+          "durationNs": 11840
+        }
+      ]
+    },
+    {
+      "stream": "S10",
+      "talker": "FCC-1",
+      "port": "FCC-1-p0",
+      "everyNs": 1000000,
+      "windows": [
+        {
+          "offsetNs": 23208,
+          "durationNs": 1184
+        },
+        {
+          "offsetNs": 1023208,
+          "durationNs": 1184
+        }
+      ]
+    },
+    {
+      "stream": "S11",
+      "talker": "EEC-1",
+      "port": "EEC-1-p0",
+      "everyNs": 1000000,
+      "windows": [
+        {
+          "offsetNs": 11316,
+          "durationNs": 22080
+        },
+        {
+          "offsetNs": 1011316,
+          "durationNs": 22080
+        }
+      ]
+    },
+    {
+      "stream": "S12",
+      "talker": "FCC-1",
+      "port": "FCC-1-p0",
+      "everyNs": 2000000,
+      "windows": [
+        {
+          "offsetNs": 31760,
+          "durationNs": 8160
+        }
+      ]
+    },
+    {
+      "stream": "S13",
+      "talker": "ADC-1",
+      "port": "ADC-1-p0",
+      "everyNs": 2000000,
+      "windows": [
+        {
+          "offsetNs": 12840,
+          "durationNs": 22080
+        }
+      ]
+    },
+    {
+      "stream": "S14",
+      "talker": "EEC-1",
+      "port": "EEC-1-p0",
+      "everyNs": 2000000,
+      "windows": [
+        {
+          "offsetNs": 33396,
+          "durationNs": 42560
+        }
+      ]
+    },
+    {
+      "stream": "S15",
+      "talker": "DU-1",
+      "port": "DU-1-p0",
+      "everyNs": 2000000,
+      "windows": [
+        {
+          "offsetNs": 1000,
+          "durationNs": 1184
+        }
+      ]
+    },
+    {
+      "stream": "S16",
+      "talker": "FCC-1",
+      "port": "FCC-1-p0",
+      "everyNs": 2000000,
+      "windows": [
+        {
+          "offsetNs": 39920,
+          "durationNs": 4256
+        }
+      ]
+    },
+    {
+      "stream": "S17",
+      "talker": "COM-1",
+      "port": "COM-1-p1",
+      "everyNs": 2000000,
+      "windows": [
+        {
+          "offsetNs": 2918,
+          "durationNs": 4256
+        }
+      ]
+    },
+    {
+      "stream": "S18",
+      "talker": "RDC-1",
+      "port": "RDC-1-p2",
+      "everyNs": 2000000,
+      "windows": [
+        {
+          "offsetNs": 1294,
+          "durationNs": 42560
+        }
+      ]
+    },
+    {
+      "stream": "S19",
+      "talker": "FCC-1",
+      "port": "FCC-1-p0",
+      "everyNs": 2000000,
+      "windows": [
+        {
+          "offsetNs": 4392,
+          "durationNs": 2208
+        }
+      ]
+    },
+    {
+      "stream": "S20",
+      "talker": "RDC-3",
+      "port": "RDC-3-p2",
+      "everyNs": 2000000,
+      "windows": [
+        {
+          "offsetNs": 1000,
+          "durationNs": 42560
+        }
+      ]
+    },
+    {
+      "stream": "S21",
+      "talker": "FCC-1",
+      "port": "FCC-1-p0",
+      "everyNs": 2000000,
+      "windows": [
+        {
+          "offsetNs": 29552,
+          "durationNs": 2208
+        }
+      ]
+    },
+    {
+      "stream": "S22",
+      "talker": "ADC-2",
+      "port": "ADC-2-p1",
+      "everyNs": 1000000,
+      "windows": [
+        {
+          "offsetNs": 1000,
+          "durationNs": 11840
+        },
+        {
+          "offsetNs": 1001000,
+          "durationNs": 11840
+        }
+      ]
+    },
+    {
+      "stream": "S23",
+      "talker": "FCC-2",
+      "port": "FCC-2-p2",
+      "everyNs": 1000000,
+      "windows": [
+        {
+          "offsetNs": 3208,
+          "durationNs": 1184
+        },
+        {
+          "offsetNs": 1003208,
+          "durationNs": 1184
+        }
+      ]
+    },
+    {
+      "stream": "S24",
+      "talker": "ACT-AL",
+      "port": "ACT-AL-p1",
+      "everyNs": 1000000,
+      "windows": [
+        {
+          "offsetNs": 67725,
+          "durationNs": 11840
+        },
+        {
+          "offsetNs": 1067725,
+          "durationNs": 11840
+        }
+      ]
+    },
+    {
+      "stream": "S25",
+      "talker": "FCC-2",
+      "port": "FCC-2-p2",
+      "everyNs": 1000000,
+      "windows": [
+        {
+          "offsetNs": 503208,
+          "durationNs": 1184
+        },
+        {
+          "offsetNs": 1503208,
+          "durationNs": 1184
+        }
+      ]
+    },
+    {
+      "stream": "S26",
+      "talker": "ACT-AR",
+      "port": "ACT-AR-p1",
+      "everyNs": 1000000,
+      "windows": [
+        {
+          "offsetNs": 317725,
+          "durationNs": 11840
+        },
+        {
+          "offsetNs": 1317725,
+          "durationNs": 11840
+        }
+      ]
+    },
+    {
+      "stream": "S27",
+      "talker": "FCC-2",
+      "port": "FCC-2-p2",
+      "everyNs": 1000000,
+      "windows": [
+        {
+          "offsetNs": 13208,
+          "durationNs": 1184
+        },
+        {
+          "offsetNs": 1013208,
+          "durationNs": 1184
+        }
+      ]
+    },
+    {
+      "stream": "S28",
+      "talker": "ACT-EL",
+      "port": "ACT-EL-p1",
+      "everyNs": 1000000,
+      "windows": [
+        {
+          "offsetNs": 23405,
+          "durationNs": 11840
+        },
+        {
+          "offsetNs": 1023405,
+          "durationNs": 11840
+        }
+      ]
+    },
+    {
+      "stream": "S29",
+      "talker": "FCC-2",
+      "port": "FCC-2-p2",
+      "everyNs": 1000000,
+      "windows": [
+        {
+          "offsetNs": 30576,
+          "durationNs": 1184
+        },
+        {
+          "offsetNs": 1030576,
+          "durationNs": 1184
+        }
+      ]
+    },
+    {
+      "stream": "S30",
+      "talker": "ACT-RU",
+      "port": "ACT-RU-p1",
+      "everyNs": 1000000,
+      "windows": [
+        {
+          "offsetNs": 28405,
+          "durationNs": 11840
+        },
+        {
+          "offsetNs": 1028405,
+          "durationNs": 11840
+        }
+      ]
+    },
+    {
+      "stream": "S31",
+      "talker": "FCC-2",
+      "port": "FCC-2-p2",
+      "everyNs": 1000000,
+      "windows": [
+        {
+          "offsetNs": 23208,
+          "durationNs": 1184
+        },
+        {
+          "offsetNs": 1023208,
+          "durationNs": 1184
+        }
+      ]
+    },
+    {
+      "stream": "S32",
+      "talker": "EEC-2",
+      "port": "EEC-2-p1",
+      "everyNs": 1000000,
+      "windows": [
+        {
+          "offsetNs": 23165,
+          "durationNs": 22080
+        },
+        {
+          "offsetNs": 1023165,
+          "durationNs": 22080
+        }
+      ]
+    },
+    {
+      "stream": "S33",
+      "talker": "FCC-2",
+      "port": "FCC-2-p2",
+      "everyNs": 2000000,
+      "windows": [
+        {
+          "offsetNs": 31760,
+          "durationNs": 8160
+        }
+      ]
+    },
+    {
+      "stream": "S34",
+      "talker": "ADC-2",
+      "port": "ADC-2-p1",
+      "everyNs": 2000000,
+      "windows": [
+        {
+          "offsetNs": 12840,
+          "durationNs": 22080
+        }
+      ]
+    },
+    {
+      "stream": "S35",
+      "talker": "EEC-2",
+      "port": "EEC-2-p1",
+      "everyNs": 2000000,
+      "windows": [
+        {
+          "offsetNs": 45245,
+          "durationNs": 42560
+        }
+      ]
+    },
+    {
+      "stream": "S36",
+      "talker": "DU-2",
+      "port": "DU-2-p1",
+      "everyNs": 2000000,
+      "windows": [
+        {
+          "offsetNs": 1000,
+          "durationNs": 1184
+        }
+      ]
+    },
+    {
+      "stream": "S37",
+      "talker": "FCC-2",
+      "port": "FCC-2-p2",
+      "everyNs": 2000000,
+      "windows": [
+        {
+          "offsetNs": 39920,
+          "durationNs": 4256
+        }
+      ]
+    },
+    {
+      "stream": "S38",
+      "talker": "COM-2",
+      "port": "COM-2-p0",
+      "everyNs": 2000000,
+      "windows": [
+        {
+          "offsetNs": 2918,
+          "durationNs": 4256
+        }
+      ]
+    },
+    {
+      "stream": "S39",
+      "talker": "RDC-2",
+      "port": "RDC-2-p0",
+      "everyNs": 2000000,
+      "windows": [
+        {
+          "offsetNs": 20191,
+          "durationNs": 42560
+        }
+      ]
+    },
+    {
+      "stream": "S40",
+      "talker": "FCC-2",
+      "port": "FCC-2-p2",
+      "everyNs": 2000000,
+      "windows": [
+        {
+          "offsetNs": 4392,
+          "durationNs": 2208
+        }
+      ]
+    },
+    {
+      "stream": "S41",
+      "talker": "RDC-4",
+      "port": "RDC-4-p0",
+      "everyNs": 2000000,
+      "windows": [
+        {
+          "offsetNs": 7760,
+          "durationNs": 42560
+        }
+      ]
+    },
+    {
+      "stream": "S42",
+      "talker": "FCC-2",
+      "port": "FCC-2-p2",
+      "everyNs": 2000000,
+      "windows": [
+        {
+          "offsetNs": 44176,
+          "durationNs": 2208
+        }
+      ]
+    },
+    {
+      "stream": "S43",
+      "talker": "FCC-1",
+      "port": "FCC-1-p0",
+      "everyNs": 500000,
+      "windows": [
+        {
+          "offsetNs": 1000,
+          "durationNs": 2208
+        },
+        {
+          "offsetNs": 501000,
+          "durationNs": 2208
+        },
+        {
+          "offsetNs": 1001000,
+          "durationNs": 2208
+        },
+        {
+          "offsetNs": 1501000,
+          "durationNs": 2208
+        }
+      ]
+    },
+    {
+      "stream": "S44",
+      "talker": "FCC-2",
+      "port": "FCC-2-p2",
+      "everyNs": 500000,
+      "windows": [
+        {
+          "offsetNs": 1000,
+          "durationNs": 2208
+        },
+        {
+          "offsetNs": 501000,
+          "durationNs": 2208
+        },
+        {
+          "offsetNs": 1001000,
+          "durationNs": 2208
+        },
+        {
+          "offsetNs": 1501000,
+          "durationNs": 2208
+        }
+      ]
+    },
+    {
+      "stream": "S45",
+      "talker": "PL-1",
+      "port": "PL-1-p0",
+      "everyNs": 250000,
+      "windows": [
+        {
+          "offsetNs": 55320,
+          "durationNs": 12160
+        },
+        {
+          "offsetNs": 305320,
+          "durationNs": 12160
+        },
+        {
+          "offsetNs": 555320,
+          "durationNs": 12160
+        },
+        {
+          "offsetNs": 805320,
+          "durationNs": 12160
+        },
+        {
+          "offsetNs": 1055320,
+          "durationNs": 12160
+        },
+        {
+          "offsetNs": 1305320,
+          "durationNs": 12160
+        },
+        {
+          "offsetNs": 1555320,
+          "durationNs": 12160
+        },
+        {
+          "offsetNs": 1805320,
+          "durationNs": 12160
+        }
+      ]
+    },
+    {
+      "stream": "S46",
+      "talker": "PL-1",
+      "port": "PL-1-p0",
+      "everyNs": 1000000,
+      "windows": [
+        {
+          "offsetNs": 43160,
+          "durationNs": 12160
+        },
+        {
+          "offsetNs": 1043160,
+          "durationNs": 12160
+        }
+      ]
+    },
+    {
+      "stream": "S47",
+      "talker": "SRV-1",
+      "port": "SRV-1-p0",
+      "everyNs": 2000000,
+      "windows": [
+        {
+          "offsetNs": 58495,
+          "durationNs": 2208
+        }
+      ]
+    },
+    {
+      "stream": "S48",
+      "talker": "SRV-1",
+      "port": "SRV-1-p0",
+      "everyNs": 1000000,
+      "windows": [
+        {
+          "offsetNs": 46335,
+          "durationNs": 12160
+        },
+        {
+          "offsetNs": 1046335,
+          "durationNs": 12160
+        }
+      ]
+    }
+  ],
+  "forwarding": [
+    {
+      "bridge": "SW-A1",
+      "entries": [
+        {
+          "mac": "91:E0:F0:00:00:01",
+          "vlan": 1,
+          "port": "SW-A1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S1"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:02",
+          "vlan": 1,
+          "port": "SW-A1-p1",
+          "portNumber": 2,
+          "streams": [
+            "S2"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:03",
+          "vlan": 1,
+          "port": "SW-A1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S3"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:04",
+          "vlan": 1,
+          "port": "SW-A1-p1",
+          "portNumber": 2,
+          "streams": [
+            "S4"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:05",
+          "vlan": 1,
+          "port": "SW-A1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S5"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:06",
+          "vlan": 1,
+          "port": "SW-A1-p1",
+          "portNumber": 2,
+          "streams": [
+            "S6"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:07",
+          "vlan": 1,
+          "port": "SW-A1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S7"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:08",
+          "vlan": 1,
+          "port": "SW-A1-p1",
+          "portNumber": 2,
+          "streams": [
+            "S8"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:09",
+          "vlan": 1,
+          "port": "SW-A1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S9"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:0A",
+          "vlan": 1,
+          "port": "SW-A1-p1",
+          "portNumber": 2,
+          "streams": [
+            "S10"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:0B",
+          "vlan": 1,
+          "port": "SW-A1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S11"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:0C",
+          "vlan": 1,
+          "port": "SW-A1-p9",
+          "portNumber": 10,
+          "streams": [
+            "S12"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:0D",
+          "vlan": 1,
+          "port": "SW-A1-p9",
+          "portNumber": 10,
+          "streams": [
+            "S13"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:0E",
+          "vlan": 1,
+          "port": "SW-A1-p9",
+          "portNumber": 10,
+          "streams": [
+            "S14"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:0F",
+          "vlan": 1,
+          "port": "SW-A1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S15"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:10",
+          "vlan": 1,
+          "port": "SW-A1-p0",
+          "portNumber": 1,
+          "streams": [
+            "S16"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:11",
+          "vlan": 1,
+          "port": "SW-A1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S17"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:12",
+          "vlan": 1,
+          "port": "SW-A1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S18"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:13",
+          "vlan": 1,
+          "port": "SW-A1-p4",
+          "portNumber": 5,
+          "streams": [
+            "S19"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:14",
+          "vlan": 1,
+          "port": "SW-A1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S20"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:15",
+          "vlan": 1,
+          "port": "SW-A1-p1",
+          "portNumber": 2,
+          "streams": [
+            "S21"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:2B",
+          "vlan": 1,
+          "port": "SW-A1-p7",
+          "portNumber": 8,
+          "streams": [
+            "S43"
+          ]
+        }
+      ],
+      "vlans": [
+        {
+          "port": "SW-A1-p0",
+          "portNumber": 1,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-A1-p1",
+          "portNumber": 2,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-A1-p2",
+          "portNumber": 3,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-A1-p3",
+          "portNumber": 4,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-A1-p4",
+          "portNumber": 5,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-A1-p7",
+          "portNumber": 8,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-A1-p9",
+          "portNumber": 10,
+          "vids": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "bridge": "SW-A2",
+      "entries": [
+        {
+          "mac": "91:E0:F0:00:00:02",
+          "vlan": 1,
+          "port": "SW-A2-p2",
+          "portNumber": 3,
+          "streams": [
+            "S2"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:03",
+          "vlan": 1,
+          "port": "SW-A2-p3",
+          "portNumber": 4,
+          "streams": [
+            "S3"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:04",
+          "vlan": 1,
+          "port": "SW-A2-p6",
+          "portNumber": 7,
+          "streams": [
+            "S4"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:05",
+          "vlan": 1,
+          "port": "SW-A2-p3",
+          "portNumber": 4,
+          "streams": [
+            "S5"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:06",
+          "vlan": 1,
+          "port": "SW-A2-p5",
+          "portNumber": 6,
+          "streams": [
+            "S6"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:07",
+          "vlan": 1,
+          "port": "SW-A2-p3",
+          "portNumber": 4,
+          "streams": [
+            "S7"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:08",
+          "vlan": 1,
+          "port": "SW-A2-p1",
+          "portNumber": 2,
+          "streams": [
+            "S8"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:09",
+          "vlan": 1,
+          "port": "SW-A2-p3",
+          "portNumber": 4,
+          "streams": [
+            "S9"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:0A",
+          "vlan": 1,
+          "port": "SW-A2-p7",
+          "portNumber": 8,
+          "streams": [
+            "S10"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:0B",
+          "vlan": 1,
+          "port": "SW-A2-p3",
+          "portNumber": 4,
+          "streams": [
+            "S11"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:0E",
+          "vlan": 1,
+          "port": "SW-A2-p3",
+          "portNumber": 4,
+          "streams": [
+            "S14"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:14",
+          "vlan": 1,
+          "port": "SW-A2-p3",
+          "portNumber": 4,
+          "streams": [
+            "S20"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:15",
+          "vlan": 1,
+          "port": "SW-A2-p4",
+          "portNumber": 5,
+          "streams": [
+            "S21"
+          ]
+        }
+      ],
+      "vlans": [
+        {
+          "port": "SW-A2-p1",
+          "portNumber": 2,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-A2-p2",
+          "portNumber": 3,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-A2-p3",
+          "portNumber": 4,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-A2-p4",
+          "portNumber": 5,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-A2-p5",
+          "portNumber": 6,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-A2-p6",
+          "portNumber": 7,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-A2-p7",
+          "portNumber": 8,
+          "vids": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "bridge": "SW-B1",
+      "entries": [
+        {
+          "mac": "91:E0:F0:00:00:16",
+          "vlan": 1,
+          "port": "SW-B1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S22"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:17",
+          "vlan": 1,
+          "port": "SW-B1-p9",
+          "portNumber": 10,
+          "streams": [
+            "S23"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:18",
+          "vlan": 1,
+          "port": "SW-B1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S24"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:19",
+          "vlan": 1,
+          "port": "SW-B1-p9",
+          "portNumber": 10,
+          "streams": [
+            "S25"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:1A",
+          "vlan": 1,
+          "port": "SW-B1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S26"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:1B",
+          "vlan": 1,
+          "port": "SW-B1-p9",
+          "portNumber": 10,
+          "streams": [
+            "S27"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:1C",
+          "vlan": 1,
+          "port": "SW-B1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S28"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:1D",
+          "vlan": 1,
+          "port": "SW-B1-p9",
+          "portNumber": 10,
+          "streams": [
+            "S29"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:1E",
+          "vlan": 1,
+          "port": "SW-B1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S30"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:1F",
+          "vlan": 1,
+          "port": "SW-B1-p9",
+          "portNumber": 10,
+          "streams": [
+            "S31"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:20",
+          "vlan": 1,
+          "port": "SW-B1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S32"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:21",
+          "vlan": 1,
+          "port": "SW-B1-p5",
+          "portNumber": 6,
+          "streams": [
+            "S33"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:22",
+          "vlan": 1,
+          "port": "SW-B1-p5",
+          "portNumber": 6,
+          "streams": [
+            "S34"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:23",
+          "vlan": 1,
+          "port": "SW-B1-p5",
+          "portNumber": 6,
+          "streams": [
+            "S35"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:24",
+          "vlan": 1,
+          "port": "SW-B1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S36"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:25",
+          "vlan": 1,
+          "port": "SW-B1-p2",
+          "portNumber": 3,
+          "streams": [
+            "S37"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:26",
+          "vlan": 1,
+          "port": "SW-B1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S38"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:27",
+          "vlan": 1,
+          "port": "SW-B1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S39"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:28",
+          "vlan": 1,
+          "port": "SW-B1-p6",
+          "portNumber": 7,
+          "streams": [
+            "S40"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:29",
+          "vlan": 1,
+          "port": "SW-B1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S41"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:2A",
+          "vlan": 1,
+          "port": "SW-B1-p9",
+          "portNumber": 10,
+          "streams": [
+            "S42"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:2C",
+          "vlan": 1,
+          "port": "SW-B1-p7",
+          "portNumber": 8,
+          "streams": [
+            "S44"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:2D",
+          "vlan": 1,
+          "port": "SW-B1-p10",
+          "portNumber": 11,
+          "streams": [
+            "S45"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:2E",
+          "vlan": 1,
+          "port": "SW-B1-p2",
+          "portNumber": 3,
+          "streams": [
+            "S46"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:2F",
+          "vlan": 1,
+          "port": "SW-B1-p9",
+          "portNumber": 10,
+          "streams": [
+            "S47"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:30",
+          "vlan": 1,
+          "port": "SW-B1-p2",
+          "portNumber": 3,
+          "streams": [
+            "S48"
+          ]
+        }
+      ],
+      "vlans": [
+        {
+          "port": "SW-B1-p2",
+          "portNumber": 3,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-B1-p3",
+          "portNumber": 4,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-B1-p4",
+          "portNumber": 5,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-B1-p5",
+          "portNumber": 6,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-B1-p6",
+          "portNumber": 7,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-B1-p7",
+          "portNumber": 8,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-B1-p9",
+          "portNumber": 10,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-B1-p10",
+          "portNumber": 11,
+          "vids": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "bridge": "SW-B2",
+      "entries": [
+        {
+          "mac": "91:E0:F0:00:00:17",
+          "vlan": 1,
+          "port": "SW-B2-p0",
+          "portNumber": 1,
+          "streams": [
+            "S23"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:18",
+          "vlan": 1,
+          "port": "SW-B2-p11",
+          "portNumber": 12,
+          "streams": [
+            "S24"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:19",
+          "vlan": 1,
+          "port": "SW-B2-p4",
+          "portNumber": 5,
+          "streams": [
+            "S25"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:1A",
+          "vlan": 1,
+          "port": "SW-B2-p11",
+          "portNumber": 12,
+          "streams": [
+            "S26"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:1B",
+          "vlan": 1,
+          "port": "SW-B2-p1",
+          "portNumber": 2,
+          "streams": [
+            "S27"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:1C",
+          "vlan": 1,
+          "port": "SW-B2-p11",
+          "portNumber": 12,
+          "streams": [
+            "S28"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:1D",
+          "vlan": 1,
+          "port": "SW-B2-p5",
+          "portNumber": 6,
+          "streams": [
+            "S29"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:1E",
+          "vlan": 1,
+          "port": "SW-B2-p11",
+          "portNumber": 12,
+          "streams": [
+            "S30"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:1F",
+          "vlan": 1,
+          "port": "SW-B2-p3",
+          "portNumber": 4,
+          "streams": [
+            "S31"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:20",
+          "vlan": 1,
+          "port": "SW-B2-p11",
+          "portNumber": 12,
+          "streams": [
+            "S32"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:23",
+          "vlan": 1,
+          "port": "SW-B2-p11",
+          "portNumber": 12,
+          "streams": [
+            "S35"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:29",
+          "vlan": 1,
+          "port": "SW-B2-p11",
+          "portNumber": 12,
+          "streams": [
+            "S41"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:2A",
+          "vlan": 1,
+          "port": "SW-B2-p6",
+          "portNumber": 7,
+          "streams": [
+            "S42"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:2D",
+          "vlan": 1,
+          "port": "SW-B2-p11",
+          "portNumber": 12,
+          "streams": [
+            "S45"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:2E",
+          "vlan": 1,
+          "port": "SW-B2-p11",
+          "portNumber": 12,
+          "streams": [
+            "S46"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:2F",
+          "vlan": 1,
+          "port": "SW-B2-p2",
+          "portNumber": 3,
+          "streams": [
+            "S47"
+          ]
+        }
+      ],
+      "vlans": [
+        {
+          "port": "SW-B2-p0",
+          "portNumber": 1,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-B2-p1",
+          "portNumber": 2,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-B2-p2",
+          "portNumber": 3,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-B2-p3",
+          "portNumber": 4,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-B2-p4",
+          "portNumber": 5,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-B2-p5",
+          "portNumber": 6,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-B2-p6",
+          "portNumber": 7,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-B2-p11",
+          "portNumber": 12,
+          "vids": [
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "ports": [
+    {
+      "name": "ACT-AL-p0",
+      "node": "ACT-AL",
+      "peer": "SW-A2",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 1556,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1556,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S3"
+        },
+        {
+          "startNs": 13396,
+          "durationNs": 864800,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 878196,
+          "durationNs": 123360,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1001556,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S3"
+        },
+        {
+          "startNs": 1013396,
+          "durationNs": 864800,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1878196,
+          "durationNs": 121804,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "ACT-AL-p1",
+      "node": "ACT-AL",
+      "peer": "SW-B2",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 67725,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 67725,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S24"
+        },
+        {
+          "startNs": 79565,
+          "durationNs": 864800,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 944365,
+          "durationNs": 123360,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1067725,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S24"
+        },
+        {
+          "startNs": 1079565,
+          "durationNs": 864800,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1944365,
+          "durationNs": 55635,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "ACT-AR-p0",
+      "node": "ACT-AR",
+      "peer": "SW-A2",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 6556,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 6556,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S5"
+        },
+        {
+          "startNs": 18396,
+          "durationNs": 864800,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 883196,
+          "durationNs": 123360,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1006556,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S5"
+        },
+        {
+          "startNs": 1018396,
+          "durationNs": 864800,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1883196,
+          "durationNs": 116804,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "ACT-AR-p1",
+      "node": "ACT-AR",
+      "peer": "SW-B2",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 194365,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 194365,
+          "durationNs": 123360,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 317725,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S26"
+        },
+        {
+          "startNs": 329565,
+          "durationNs": 864800,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1194365,
+          "durationNs": 123360,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1317725,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S26"
+        },
+        {
+          "startNs": 1329565,
+          "durationNs": 670435,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "ACT-EL-p0",
+      "node": "ACT-EL",
+      "peer": "SW-A2",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 11556,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 11556,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S7"
+        },
+        {
+          "startNs": 23396,
+          "durationNs": 864800,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 888196,
+          "durationNs": 123360,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1011556,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S7"
+        },
+        {
+          "startNs": 1023396,
+          "durationNs": 864800,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1888196,
+          "durationNs": 111804,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "ACT-EL-p1",
+      "node": "ACT-EL",
+      "peer": "SW-B2",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 23405,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 23405,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S28"
+        },
+        {
+          "startNs": 35245,
+          "durationNs": 864800,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 900045,
+          "durationNs": 123360,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1023405,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S28"
+        },
+        {
+          "startNs": 1035245,
+          "durationNs": 864800,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1900045,
+          "durationNs": 99955,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "ACT-RU-p0",
+      "node": "ACT-RU",
+      "peer": "SW-A2",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 16556,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 16556,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S9"
+        },
+        {
+          "startNs": 28396,
+          "durationNs": 864800,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 893196,
+          "durationNs": 123360,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1016556,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S9"
+        },
+        {
+          "startNs": 1028396,
+          "durationNs": 864800,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1893196,
+          "durationNs": 106804,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "ACT-RU-p1",
+      "node": "ACT-RU",
+      "peer": "SW-B2",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 28405,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 28405,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S30"
+        },
+        {
+          "startNs": 40245,
+          "durationNs": 864800,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 905045,
+          "durationNs": 123360,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1028405,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S30"
+        },
+        {
+          "startNs": 1040245,
+          "durationNs": 864800,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1905045,
+          "durationNs": 94955,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "ADC-1-p0",
+      "node": "ADC-1",
+      "peer": "SW-A1",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 1000,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1000,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S1"
+        },
+        {
+          "startNs": 12840,
+          "durationNs": 22080,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S13"
+        },
+        {
+          "startNs": 34920,
+          "durationNs": 842720,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 877640,
+          "durationNs": 123360,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1001000,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S1"
+        },
+        {
+          "startNs": 1012840,
+          "durationNs": 864800,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1877640,
+          "durationNs": 122360,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "ADC-2-p1",
+      "node": "ADC-2",
+      "peer": "SW-B1",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 1000,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1000,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S22"
+        },
+        {
+          "startNs": 12840,
+          "durationNs": 22080,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S34"
+        },
+        {
+          "startNs": 34920,
+          "durationNs": 842720,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 877640,
+          "durationNs": 123360,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1001000,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S22"
+        },
+        {
+          "startNs": 1012840,
+          "durationNs": 864800,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1877640,
+          "durationNs": 122360,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "COM-1-p1",
+      "node": "COM-1",
+      "peer": "SW-A1",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 2918,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 2918,
+          "durationNs": 4256,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S17"
+        },
+        {
+          "startNs": 7174,
+          "durationNs": 1983408,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1990582,
+          "durationNs": 9418,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "COM-2-p0",
+      "node": "COM-2",
+      "peer": "SW-B1",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 2918,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 2918,
+          "durationNs": 4256,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S38"
+        },
+        {
+          "startNs": 7174,
+          "durationNs": 1983408,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1990582,
+          "durationNs": 9418,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "DU-1-p0",
+      "node": "DU-1",
+      "peer": "SW-A1",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 1000,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1000,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S15"
+        },
+        {
+          "startNs": 2184,
+          "durationNs": 1986480,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1988664,
+          "durationNs": 11336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "DU-2-p1",
+      "node": "DU-2",
+      "peer": "SW-B1",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 1000,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1000,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S36"
+        },
+        {
+          "startNs": 2184,
+          "durationNs": 1986480,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1988664,
+          "durationNs": 11336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "EEC-1-p0",
+      "node": "EEC-1",
+      "peer": "SW-A2",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 11316,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 11316,
+          "durationNs": 22080,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S11"
+        },
+        {
+          "startNs": 33396,
+          "durationNs": 42560,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S14"
+        },
+        {
+          "startNs": 75956,
+          "durationNs": 812000,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 887956,
+          "durationNs": 123360,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1011316,
+          "durationNs": 22080,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S11"
+        },
+        {
+          "startNs": 1033396,
+          "durationNs": 854560,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1887956,
+          "durationNs": 112044,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "EEC-2-p1",
+      "node": "EEC-2",
+      "peer": "SW-B2",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 23165,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 23165,
+          "durationNs": 22080,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S32"
+        },
+        {
+          "startNs": 45245,
+          "durationNs": 42560,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S35"
+        },
+        {
+          "startNs": 87805,
+          "durationNs": 812000,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 899805,
+          "durationNs": 123360,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1023165,
+          "durationNs": 22080,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S32"
+        },
+        {
+          "startNs": 1045245,
+          "durationNs": 854560,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1899805,
+          "durationNs": 100195,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "FCC-1-p0",
+      "node": "FCC-1",
+      "peer": "SW-A1",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 1000,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1000,
+          "durationNs": 2208,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S43"
+        },
+        {
+          "startNs": 3208,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S2"
+        },
+        {
+          "startNs": 4392,
+          "durationNs": 2208,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S19"
+        },
+        {
+          "startNs": 6600,
+          "durationNs": 6608,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 13208,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S6"
+        },
+        {
+          "startNs": 14392,
+          "durationNs": 3816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 18208,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S8"
+        },
+        {
+          "startNs": 19392,
+          "durationNs": 3816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 23208,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S10"
+        },
+        {
+          "startNs": 24392,
+          "durationNs": 5160,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 29552,
+          "durationNs": 2208,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S21"
+        },
+        {
+          "startNs": 31760,
+          "durationNs": 8160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S12"
+        },
+        {
+          "startNs": 39920,
+          "durationNs": 4256,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S16"
+        },
+        {
+          "startNs": 44176,
+          "durationNs": 444488,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 488664,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 501000,
+          "durationNs": 2208,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S43"
+        },
+        {
+          "startNs": 503208,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S4"
+        },
+        {
+          "startNs": 504392,
+          "durationNs": 484272,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 988664,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1001000,
+          "durationNs": 2208,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S43"
+        },
+        {
+          "startNs": 1003208,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S2"
+        },
+        {
+          "startNs": 1004392,
+          "durationNs": 8816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1013208,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S6"
+        },
+        {
+          "startNs": 1014392,
+          "durationNs": 3816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1018208,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S8"
+        },
+        {
+          "startNs": 1019392,
+          "durationNs": 3816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1023208,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S10"
+        },
+        {
+          "startNs": 1024392,
+          "durationNs": 464272,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1488664,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1501000,
+          "durationNs": 2208,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S43"
+        },
+        {
+          "startNs": 1503208,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S4"
+        },
+        {
+          "startNs": 1504392,
+          "durationNs": 484272,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1988664,
+          "durationNs": 11336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "FCC-2-p2",
+      "node": "FCC-2",
+      "peer": "SW-B1",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 1000,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1000,
+          "durationNs": 2208,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S44"
+        },
+        {
+          "startNs": 3208,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S23"
+        },
+        {
+          "startNs": 4392,
+          "durationNs": 2208,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S40"
+        },
+        {
+          "startNs": 6600,
+          "durationNs": 6608,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 13208,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S27"
+        },
+        {
+          "startNs": 14392,
+          "durationNs": 8816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 23208,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S31"
+        },
+        {
+          "startNs": 24392,
+          "durationNs": 6184,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 30576,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S29"
+        },
+        {
+          "startNs": 31760,
+          "durationNs": 8160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S33"
+        },
+        {
+          "startNs": 39920,
+          "durationNs": 4256,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S37"
+        },
+        {
+          "startNs": 44176,
+          "durationNs": 2208,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S42"
+        },
+        {
+          "startNs": 46384,
+          "durationNs": 442280,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 488664,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 501000,
+          "durationNs": 2208,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S44"
+        },
+        {
+          "startNs": 503208,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S25"
+        },
+        {
+          "startNs": 504392,
+          "durationNs": 484272,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 988664,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1001000,
+          "durationNs": 2208,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S44"
+        },
+        {
+          "startNs": 1003208,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S23"
+        },
+        {
+          "startNs": 1004392,
+          "durationNs": 8816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1013208,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S27"
+        },
+        {
+          "startNs": 1014392,
+          "durationNs": 8816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1023208,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S31"
+        },
+        {
+          "startNs": 1024392,
+          "durationNs": 6184,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1030576,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S29"
+        },
+        {
+          "startNs": 1031760,
+          "durationNs": 456904,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1488664,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1501000,
+          "durationNs": 2208,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S44"
+        },
+        {
+          "startNs": 1503208,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S25"
+        },
+        {
+          "startNs": 1504392,
+          "durationNs": 484272,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1988664,
+          "durationNs": 11336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "PL-1-p0",
+      "node": "PL-1",
+      "peer": "SW-B2",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 30824,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 30824,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 43160,
+          "durationNs": 12160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S46"
+        },
+        {
+          "startNs": 55320,
+          "durationNs": 12160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S45"
+        },
+        {
+          "startNs": 67480,
+          "durationNs": 225504,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 292984,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 305320,
+          "durationNs": 12160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S45"
+        },
+        {
+          "startNs": 317480,
+          "durationNs": 225504,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 542984,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 555320,
+          "durationNs": 12160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S45"
+        },
+        {
+          "startNs": 567480,
+          "durationNs": 225504,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 792984,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 805320,
+          "durationNs": 12160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S45"
+        },
+        {
+          "startNs": 817480,
+          "durationNs": 213344,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1030824,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1043160,
+          "durationNs": 12160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S46"
+        },
+        {
+          "startNs": 1055320,
+          "durationNs": 12160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S45"
+        },
+        {
+          "startNs": 1067480,
+          "durationNs": 225504,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1292984,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1305320,
+          "durationNs": 12160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S45"
+        },
+        {
+          "startNs": 1317480,
+          "durationNs": 225504,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1542984,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1555320,
+          "durationNs": 12160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S45"
+        },
+        {
+          "startNs": 1567480,
+          "durationNs": 225504,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1792984,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1805320,
+          "durationNs": 12160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S45"
+        },
+        {
+          "startNs": 1817480,
+          "durationNs": 182520,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "RDC-1-p2",
+      "node": "RDC-1",
+      "peer": "SW-A1",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 1294,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1294,
+          "durationNs": 42560,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S18"
+        },
+        {
+          "startNs": 43854,
+          "durationNs": 1834080,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1877934,
+          "durationNs": 122066,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "RDC-2-p0",
+      "node": "RDC-2",
+      "peer": "SW-B1",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 20191,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 20191,
+          "durationNs": 42560,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S39"
+        },
+        {
+          "startNs": 62751,
+          "durationNs": 1834080,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1896831,
+          "durationNs": 103169,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "RDC-3-p2",
+      "node": "RDC-3",
+      "peer": "SW-A2",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 1000,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1000,
+          "durationNs": 42560,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S20"
+        },
+        {
+          "startNs": 43560,
+          "durationNs": 1834080,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1877640,
+          "durationNs": 122360,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "RDC-4-p0",
+      "node": "RDC-4",
+      "peer": "SW-B2",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 7760,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 7760,
+          "durationNs": 42560,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S41"
+        },
+        {
+          "startNs": 50320,
+          "durationNs": 1834080,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1884400,
+          "durationNs": 115600,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "SRV-1-p0",
+      "node": "SRV-1",
+      "peer": "SW-B1",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 33999,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 33999,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 46335,
+          "durationNs": 12160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S48"
+        },
+        {
+          "startNs": 58495,
+          "durationNs": 2208,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S47"
+        },
+        {
+          "startNs": 60703,
+          "durationNs": 973296,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1033999,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1046335,
+          "durationNs": 12160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S48"
+        },
+        {
+          "startNs": 1058495,
+          "durationNs": 941505,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "SW-A1-p0",
+      "node": "SW-A1",
+      "peer": "COM-1",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 34880,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 34880,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 47216,
+          "durationNs": 4256,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S16"
+        },
+        {
+          "startNs": 51472,
+          "durationNs": 1948528,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "SW-A1-p9",
+      "node": "SW-A1",
+      "peer": "DU-1",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 25624,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 25624,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 37960,
+          "durationNs": 2208,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S13"
+        },
+        {
+          "startNs": 40168,
+          "durationNs": 2792,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 42960,
+          "durationNs": 8160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S12"
+        },
+        {
+          "startNs": 51120,
+          "durationNs": 23056,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 74176,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 86512,
+          "durationNs": 4256,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S14"
+        },
+        {
+          "startNs": 90768,
+          "durationNs": 1909232,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "SW-A1-p3",
+      "node": "SW-A1",
+      "peer": "FCC-1",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 5224,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 5224,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S15"
+        },
+        {
+          "startNs": 6408,
+          "durationNs": 3816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 10224,
+          "durationNs": 4256,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S17"
+        },
+        {
+          "startNs": 14480,
+          "durationNs": 1400,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 15880,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S1"
+        },
+        {
+          "startNs": 17064,
+          "durationNs": 3816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 20880,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S3"
+        },
+        {
+          "startNs": 22064,
+          "durationNs": 3816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 25880,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S5"
+        },
+        {
+          "startNs": 27064,
+          "durationNs": 3816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 30880,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S7"
+        },
+        {
+          "startNs": 32064,
+          "durationNs": 3816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 35880,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S9"
+        },
+        {
+          "startNs": 37064,
+          "durationNs": 4840,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 41904,
+          "durationNs": 2208,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S11"
+        },
+        {
+          "startNs": 44112,
+          "durationNs": 2792,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 46904,
+          "durationNs": 4256,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S18"
+        },
+        {
+          "startNs": 51160,
+          "durationNs": 2881,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 54041,
+          "durationNs": 4256,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S20"
+        },
+        {
+          "startNs": 58297,
+          "durationNs": 945247,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1003544,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1015880,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S1"
+        },
+        {
+          "startNs": 1017064,
+          "durationNs": 3816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1020880,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S3"
+        },
+        {
+          "startNs": 1022064,
+          "durationNs": 3816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1025880,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S5"
+        },
+        {
+          "startNs": 1027064,
+          "durationNs": 3816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1030880,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S7"
+        },
+        {
+          "startNs": 1032064,
+          "durationNs": 3816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1035880,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S9"
+        },
+        {
+          "startNs": 1037064,
+          "durationNs": 4840,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1041904,
+          "durationNs": 2208,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S11"
+        },
+        {
+          "startNs": 1044112,
+          "durationNs": 948776,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1992888,
+          "durationNs": 7112,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "SW-A1-p7",
+      "node": "SW-A1",
+      "peer": "FCC-2",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 6248,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 6248,
+          "durationNs": 2208,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S43"
+        },
+        {
+          "startNs": 8456,
+          "durationNs": 485456,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 493912,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 506248,
+          "durationNs": 2208,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S43"
+        },
+        {
+          "startNs": 508456,
+          "durationNs": 485456,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 993912,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1006248,
+          "durationNs": 2208,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S43"
+        },
+        {
+          "startNs": 1008456,
+          "durationNs": 485456,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1493912,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1506248,
+          "durationNs": 2208,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S43"
+        },
+        {
+          "startNs": 1508456,
+          "durationNs": 485456,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1993912,
+          "durationNs": 6088,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "SW-A1-p4",
+      "node": "SW-A1",
+      "peer": "RDC-1",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 9640,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 9640,
+          "durationNs": 22080,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S19"
+        },
+        {
+          "startNs": 31720,
+          "durationNs": 1854560,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1886280,
+          "durationNs": 113720,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "SW-A1-p1",
+      "node": "SW-A1",
+      "peer": "SW-A2",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 7432,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 7432,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S2"
+        },
+        {
+          "startNs": 8616,
+          "durationNs": 8816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 17432,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S6"
+        },
+        {
+          "startNs": 18616,
+          "durationNs": 3816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 22432,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S8"
+        },
+        {
+          "startNs": 23616,
+          "durationNs": 3816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 27432,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S10"
+        },
+        {
+          "startNs": 28616,
+          "durationNs": 6184,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 34800,
+          "durationNs": 2208,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S21"
+        },
+        {
+          "startNs": 37008,
+          "durationNs": 458088,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 495096,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 507432,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S4"
+        },
+        {
+          "startNs": 508616,
+          "durationNs": 486480,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 995096,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1007432,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S2"
+        },
+        {
+          "startNs": 1008616,
+          "durationNs": 8816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1017432,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S6"
+        },
+        {
+          "startNs": 1018616,
+          "durationNs": 3816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1022432,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S8"
+        },
+        {
+          "startNs": 1023616,
+          "durationNs": 3816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1027432,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S10"
+        },
+        {
+          "startNs": 1028616,
+          "durationNs": 466480,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1495096,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1507432,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S4"
+        },
+        {
+          "startNs": 1508616,
+          "durationNs": 486480,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1995096,
+          "durationNs": 4904,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "SW-A2-p2",
+      "node": "SW-A2",
+      "peer": "ACT-AL",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 11791,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 11791,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S2"
+        },
+        {
+          "startNs": 23631,
+          "durationNs": 864800,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 888431,
+          "durationNs": 123360,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1011791,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S2"
+        },
+        {
+          "startNs": 1023631,
+          "durationNs": 864800,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1888431,
+          "durationNs": 111569,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "SW-A2-p6",
+      "node": "SW-A2",
+      "peer": "ACT-AR",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 388431,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 388431,
+          "durationNs": 123360,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 511791,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S4"
+        },
+        {
+          "startNs": 523631,
+          "durationNs": 864800,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1388431,
+          "durationNs": 123360,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1511791,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S4"
+        },
+        {
+          "startNs": 1523631,
+          "durationNs": 476369,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "SW-A2-p5",
+      "node": "SW-A2",
+      "peer": "ACT-EL",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 21791,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 21791,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S6"
+        },
+        {
+          "startNs": 33631,
+          "durationNs": 864800,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 898431,
+          "durationNs": 123360,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1021791,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S6"
+        },
+        {
+          "startNs": 1033631,
+          "durationNs": 864800,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1898431,
+          "durationNs": 101569,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "SW-A2-p1",
+      "node": "SW-A2",
+      "peer": "ACT-RU",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 26791,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 26791,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S8"
+        },
+        {
+          "startNs": 38631,
+          "durationNs": 864800,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 903431,
+          "durationNs": 123360,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1026791,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S8"
+        },
+        {
+          "startNs": 1038631,
+          "durationNs": 864800,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1903431,
+          "durationNs": 96569,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "SW-A2-p7",
+      "node": "SW-A2",
+      "peer": "EEC-1",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 31791,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 31791,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S10"
+        },
+        {
+          "startNs": 43631,
+          "durationNs": 864800,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 908431,
+          "durationNs": 123360,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1031791,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S10"
+        },
+        {
+          "startNs": 1043631,
+          "durationNs": 864800,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1908431,
+          "durationNs": 91569,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "SW-A2-p4",
+      "node": "SW-A2",
+      "peer": "RDC-3",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 40183,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 40183,
+          "durationNs": 22080,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S21"
+        },
+        {
+          "startNs": 62263,
+          "durationNs": 1854560,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1916823,
+          "durationNs": 83177,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "SW-A2-p3",
+      "node": "SW-A2",
+      "peer": "SW-A1",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 4185,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 4185,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 16521,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S3"
+        },
+        {
+          "startNs": 17705,
+          "durationNs": 3816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 21521,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S5"
+        },
+        {
+          "startNs": 22705,
+          "durationNs": 3816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 26521,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S7"
+        },
+        {
+          "startNs": 27705,
+          "durationNs": 3816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 31521,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S9"
+        },
+        {
+          "startNs": 32705,
+          "durationNs": 3816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 36521,
+          "durationNs": 2208,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S11"
+        },
+        {
+          "startNs": 38729,
+          "durationNs": 7881,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 46610,
+          "durationNs": 4256,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S20"
+        },
+        {
+          "startNs": 50866,
+          "durationNs": 15879,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 66745,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 79081,
+          "durationNs": 4256,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S14"
+        },
+        {
+          "startNs": 83337,
+          "durationNs": 920848,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1004185,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1016521,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S3"
+        },
+        {
+          "startNs": 1017705,
+          "durationNs": 3816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1021521,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S5"
+        },
+        {
+          "startNs": 1022705,
+          "durationNs": 3816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1026521,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S7"
+        },
+        {
+          "startNs": 1027705,
+          "durationNs": 3816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1031521,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S9"
+        },
+        {
+          "startNs": 1032705,
+          "durationNs": 3816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1036521,
+          "durationNs": 2208,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S11"
+        },
+        {
+          "startNs": 1038729,
+          "durationNs": 961271,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "SW-B1-p2",
+      "node": "SW-B1",
+      "peer": "COM-2",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 34880,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 34880,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 47216,
+          "durationNs": 4256,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S37"
+        },
+        {
+          "startNs": 51472,
+          "durationNs": 10073,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 61545,
+          "durationNs": 12160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S48"
+        },
+        {
+          "startNs": 73705,
+          "durationNs": 12160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S46"
+        },
+        {
+          "startNs": 85865,
+          "durationNs": 963344,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1049209,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1061545,
+          "durationNs": 12160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S48"
+        },
+        {
+          "startNs": 1073705,
+          "durationNs": 12160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S46"
+        },
+        {
+          "startNs": 1085865,
+          "durationNs": 914135,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "SW-B1-p5",
+      "node": "SW-B1",
+      "peer": "DU-2",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 25624,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 25624,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 37960,
+          "durationNs": 2208,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S34"
+        },
+        {
+          "startNs": 40168,
+          "durationNs": 2792,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 42960,
+          "durationNs": 8160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S33"
+        },
+        {
+          "startNs": 51120,
+          "durationNs": 34905,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 86025,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 98361,
+          "durationNs": 4256,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S35"
+        },
+        {
+          "startNs": 102617,
+          "durationNs": 1897383,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "SW-B1-p7",
+      "node": "SW-B1",
+      "peer": "FCC-1",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 6248,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 6248,
+          "durationNs": 2208,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S44"
+        },
+        {
+          "startNs": 8456,
+          "durationNs": 485456,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 493912,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 506248,
+          "durationNs": 2208,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S44"
+        },
+        {
+          "startNs": 508456,
+          "durationNs": 485456,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 993912,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1006248,
+          "durationNs": 2208,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S44"
+        },
+        {
+          "startNs": 1008456,
+          "durationNs": 485456,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1493912,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1506248,
+          "durationNs": 2208,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S44"
+        },
+        {
+          "startNs": 1508456,
+          "durationNs": 485456,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1993912,
+          "durationNs": 6088,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "SW-B1-p3",
+      "node": "SW-B1",
+      "peer": "FCC-2",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 5224,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 5224,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S36"
+        },
+        {
+          "startNs": 6408,
+          "durationNs": 3816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 10224,
+          "durationNs": 4256,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S38"
+        },
+        {
+          "startNs": 14480,
+          "durationNs": 1400,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 15880,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S22"
+        },
+        {
+          "startNs": 17064,
+          "durationNs": 13329,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 30393,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 42729,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S28"
+        },
+        {
+          "startNs": 43913,
+          "durationNs": 3816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 47729,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S30"
+        },
+        {
+          "startNs": 48913,
+          "durationNs": 4840,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 53753,
+          "durationNs": 2208,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S32"
+        },
+        {
+          "startNs": 55961,
+          "durationNs": 4840,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 60801,
+          "durationNs": 4256,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S41"
+        },
+        {
+          "startNs": 65057,
+          "durationNs": 744,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 65801,
+          "durationNs": 4256,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S39"
+        },
+        {
+          "startNs": 70057,
+          "durationNs": 4656,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 74713,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 87049,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S24"
+        },
+        {
+          "startNs": 88233,
+          "durationNs": 236480,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 324713,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 337049,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S26"
+        },
+        {
+          "startNs": 338233,
+          "durationNs": 665311,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1003544,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1015880,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S22"
+        },
+        {
+          "startNs": 1017064,
+          "durationNs": 13329,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1030393,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1042729,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S28"
+        },
+        {
+          "startNs": 1043913,
+          "durationNs": 3816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1047729,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S30"
+        },
+        {
+          "startNs": 1048913,
+          "durationNs": 4840,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1053753,
+          "durationNs": 2208,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S32"
+        },
+        {
+          "startNs": 1055961,
+          "durationNs": 18752,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1074713,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1087049,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S24"
+        },
+        {
+          "startNs": 1088233,
+          "durationNs": 236480,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1324713,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1337049,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S26"
+        },
+        {
+          "startNs": 1338233,
+          "durationNs": 654655,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1992888,
+          "durationNs": 7112,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "SW-B1-p6",
+      "node": "SW-B1",
+      "peer": "RDC-2",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 9640,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 9640,
+          "durationNs": 22080,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S40"
+        },
+        {
+          "startNs": 31720,
+          "durationNs": 1854560,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1886280,
+          "durationNs": 113720,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "SW-B1-p10",
+      "node": "SW-B1",
+      "peer": "SRV-1",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 73529,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 73529,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 85865,
+          "durationNs": 12160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S45"
+        },
+        {
+          "startNs": 98025,
+          "durationNs": 225504,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 323529,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 335865,
+          "durationNs": 12160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S45"
+        },
+        {
+          "startNs": 348025,
+          "durationNs": 225504,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 573529,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 585865,
+          "durationNs": 12160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S45"
+        },
+        {
+          "startNs": 598025,
+          "durationNs": 225504,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 823529,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 835865,
+          "durationNs": 12160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S45"
+        },
+        {
+          "startNs": 848025,
+          "durationNs": 225504,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1073529,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1085865,
+          "durationNs": 12160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S45"
+        },
+        {
+          "startNs": 1098025,
+          "durationNs": 225504,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1323529,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1335865,
+          "durationNs": 12160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S45"
+        },
+        {
+          "startNs": 1348025,
+          "durationNs": 225504,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1573529,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1585865,
+          "durationNs": 12160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S45"
+        },
+        {
+          "startNs": 1598025,
+          "durationNs": 225504,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1823529,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1835865,
+          "durationNs": 12160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S45"
+        },
+        {
+          "startNs": 1848025,
+          "durationNs": 151975,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "SW-B1-p9",
+      "node": "SW-B1",
+      "peer": "SW-B2",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 7432,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 7432,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S23"
+        },
+        {
+          "startNs": 8616,
+          "durationNs": 8816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 17432,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S27"
+        },
+        {
+          "startNs": 18616,
+          "durationNs": 8816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 27432,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S31"
+        },
+        {
+          "startNs": 28616,
+          "durationNs": 6184,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 34800,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S29"
+        },
+        {
+          "startNs": 35984,
+          "durationNs": 1104,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 37088,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 49424,
+          "durationNs": 2208,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S42"
+        },
+        {
+          "startNs": 51632,
+          "durationNs": 12121,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 63753,
+          "durationNs": 2208,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S47"
+        },
+        {
+          "startNs": 65961,
+          "durationNs": 429135,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 495096,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 507432,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S25"
+        },
+        {
+          "startNs": 508616,
+          "durationNs": 486480,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 995096,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1007432,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S23"
+        },
+        {
+          "startNs": 1008616,
+          "durationNs": 8816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1017432,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S27"
+        },
+        {
+          "startNs": 1018616,
+          "durationNs": 8816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1027432,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S31"
+        },
+        {
+          "startNs": 1028616,
+          "durationNs": 6184,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1034800,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S29"
+        },
+        {
+          "startNs": 1035984,
+          "durationNs": 459112,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1495096,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1507432,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S25"
+        },
+        {
+          "startNs": 1508616,
+          "durationNs": 486480,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1995096,
+          "durationNs": 4904,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "SW-B2-p0",
+      "node": "SW-B2",
+      "peer": "ACT-AL",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 11791,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 11791,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S23"
+        },
+        {
+          "startNs": 23631,
+          "durationNs": 864800,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 888431,
+          "durationNs": 123360,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1011791,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S23"
+        },
+        {
+          "startNs": 1023631,
+          "durationNs": 864800,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1888431,
+          "durationNs": 111569,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "SW-B2-p4",
+      "node": "SW-B2",
+      "peer": "ACT-AR",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 388431,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 388431,
+          "durationNs": 123360,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 511791,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S25"
+        },
+        {
+          "startNs": 523631,
+          "durationNs": 864800,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1388431,
+          "durationNs": 123360,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1511791,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S25"
+        },
+        {
+          "startNs": 1523631,
+          "durationNs": 476369,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "SW-B2-p1",
+      "node": "SW-B2",
+      "peer": "ACT-EL",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 21791,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 21791,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S27"
+        },
+        {
+          "startNs": 33631,
+          "durationNs": 864800,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 898431,
+          "durationNs": 123360,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1021791,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S27"
+        },
+        {
+          "startNs": 1033631,
+          "durationNs": 864800,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1898431,
+          "durationNs": 101569,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "SW-B2-p5",
+      "node": "SW-B2",
+      "peer": "ACT-RU",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 39159,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 39159,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S29"
+        },
+        {
+          "startNs": 50999,
+          "durationNs": 864800,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 915799,
+          "durationNs": 123360,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1039159,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S29"
+        },
+        {
+          "startNs": 1050999,
+          "durationNs": 864800,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1915799,
+          "durationNs": 84201,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "SW-B2-p3",
+      "node": "SW-B2",
+      "peer": "EEC-2",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 31791,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 31791,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S31"
+        },
+        {
+          "startNs": 43631,
+          "durationNs": 864800,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 908431,
+          "durationNs": 123360,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1031791,
+          "durationNs": 11840,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S31"
+        },
+        {
+          "startNs": 1043631,
+          "durationNs": 864800,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1908431,
+          "durationNs": 91569,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "SW-B2-p2",
+      "node": "SW-B2",
+      "peer": "PL-1",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 56800,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 56800,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 69136,
+          "durationNs": 2208,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S47"
+        },
+        {
+          "startNs": 71344,
+          "durationNs": 1928656,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "SW-B2-p6",
+      "node": "SW-B2",
+      "peer": "RDC-4",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 54807,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 54807,
+          "durationNs": 22080,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S42"
+        },
+        {
+          "startNs": 76887,
+          "durationNs": 1854560,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1931447,
+          "durationNs": 68553,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        }
+      ]
+    },
+    {
+      "name": "SW-B2-p11",
+      "node": "SW-B2",
+      "peer": "SW-B1",
+      "baseTimeNs": 0,
+      "entries": [
+        {
+          "startNs": 0,
+          "durationNs": 26034,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 26034,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 38370,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S28"
+        },
+        {
+          "startNs": 39554,
+          "durationNs": 3816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 43370,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S30"
+        },
+        {
+          "startNs": 44554,
+          "durationNs": 3816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 48370,
+          "durationNs": 2208,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S32"
+        },
+        {
+          "startNs": 50578,
+          "durationNs": 2792,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 53370,
+          "durationNs": 4256,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S41"
+        },
+        {
+          "startNs": 57626,
+          "durationNs": 744,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 58370,
+          "durationNs": 12160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S46"
+        },
+        {
+          "startNs": 70530,
+          "durationNs": 12160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S45"
+        },
+        {
+          "startNs": 82690,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S24"
+        },
+        {
+          "startNs": 83874,
+          "durationNs": 7056,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 90930,
+          "durationNs": 4256,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S35"
+        },
+        {
+          "startNs": 95186,
+          "durationNs": 213008,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 308194,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 320530,
+          "durationNs": 12160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S45"
+        },
+        {
+          "startNs": 332690,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S26"
+        },
+        {
+          "startNs": 333874,
+          "durationNs": 224320,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 558194,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 570530,
+          "durationNs": 12160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S45"
+        },
+        {
+          "startNs": 582690,
+          "durationNs": 225504,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 808194,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 820530,
+          "durationNs": 12160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S45"
+        },
+        {
+          "startNs": 832690,
+          "durationNs": 193344,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1026034,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1038370,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S28"
+        },
+        {
+          "startNs": 1039554,
+          "durationNs": 3816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1043370,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S30"
+        },
+        {
+          "startNs": 1044554,
+          "durationNs": 3816,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1048370,
+          "durationNs": 2208,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S32"
+        },
+        {
+          "startNs": 1050578,
+          "durationNs": 7792,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1058370,
+          "durationNs": 12160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S46"
+        },
+        {
+          "startNs": 1070530,
+          "durationNs": 12160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S45"
+        },
+        {
+          "startNs": 1082690,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S24"
+        },
+        {
+          "startNs": 1083874,
+          "durationNs": 224320,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1308194,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1320530,
+          "durationNs": 12160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S45"
+        },
+        {
+          "startNs": 1332690,
+          "durationNs": 1184,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S26"
+        },
+        {
+          "startNs": 1333874,
+          "durationNs": 224320,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1558194,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1570530,
+          "durationNs": 12160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S45"
+        },
+        {
+          "startNs": 1582690,
+          "durationNs": 225504,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        },
+        {
+          "startNs": 1808194,
+          "durationNs": 12336,
+          "gateMask": 0,
+          "gates": [],
+          "kind": "guard",
+          "stream": null
+        },
+        {
+          "startNs": 1820530,
+          "durationNs": 12160,
+          "gateMask": 128,
+          "gates": [
+            7
+          ],
+          "kind": "tas",
+          "stream": "S45"
+        },
+        {
+          "startNs": 1832690,
+          "durationNs": 167310,
+          "gateMask": 127,
+          "gates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "auto",
+          "stream": null
+        }
+      ]
+    }
+  ]
+}

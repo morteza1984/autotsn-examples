@@ -1,0 +1,650 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://realtime-it.de/schemas/autotsn-project.schema.json",
+  "title": "AutoTSN project file",
+  "description": "A Time-Sensitive Network as saved by AutoTSN Studio (.autotsn.json). Documentation: https://realtime-it.de/autotsn/model",
+  "type": "object",
+  "required": [
+    "nodes",
+    "edges"
+  ],
+  "properties": {
+    "format": {
+      "const": "autotsn-studio/1",
+      "description": "Format identifier and version."
+    },
+    "name": {
+      "type": "string",
+      "description": "Name of the network."
+    },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/device"
+      }
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/link"
+      }
+    },
+    "streams": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/stream"
+      }
+    },
+    "gcl": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "Gate control lists as edited in the studio. Studio-internal; use the JSON export of the gate control lists for tooling."
+    },
+    "faultScenarios": {
+      "type": "array",
+      "description": "Optional. Custom single or dual-fault scenarios saved from Robustness → Your faults.",
+      "items": {
+        "$ref": "#/$defs/faultScenario"
+      }
+    },
+    "deviceDomains": {
+      "type": "array",
+      "description": "Optional. The user's own domains with the own device types and switch templates the devices use (data.customType). Schedules do not depend on them: a switch has its technical values in its own data.",
+      "items": {
+        "$ref": "#/$defs/deviceDomain"
+      }
+    }
+  },
+  "$defs": {
+    "deviceDomain": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "types"
+      ],
+      "description": "A domain of the user with own device types.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]{1,64}$",
+          "description": "Identifier, unique among the domains."
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40,
+          "description": "Name shown in the device list."
+        },
+        "types": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "label",
+              "icon",
+              "shape",
+              "ports",
+              "prefix"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9_-]{1,64}$",
+                "description": "Identifier, unique among all own types; data.customType of a device names it."
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 40,
+                "description": "Name shown to the user."
+              },
+              "icon": {
+                "enum": [
+                  "network",
+                  "router",
+                  "cpu",
+                  "circuit-board",
+                  "memory-stick",
+                  "hard-drive",
+                  "database",
+                  "server",
+                  "cloud",
+                  "laptop",
+                  "monitor",
+                  "tablet",
+                  "phone",
+                  "printer",
+                  "activity",
+                  "gauge",
+                  "thermometer",
+                  "weight",
+                  "radar",
+                  "eye",
+                  "camera",
+                  "scan",
+                  "microscope",
+                  "flask-conical",
+                  "clock",
+                  "timer",
+                  "cog",
+                  "wrench",
+                  "hammer",
+                  "drill",
+                  "fan",
+                  "wind",
+                  "droplets",
+                  "flame",
+                  "snowflake",
+                  "cylinder",
+                  "magnet",
+                  "sliders-vertical",
+                  "power",
+                  "zap",
+                  "plug-zap",
+                  "battery",
+                  "sun",
+                  "lightbulb",
+                  "wifi",
+                  "antenna",
+                  "radio-tower",
+                  "satellite-dish",
+                  "mic",
+                  "speaker",
+                  "headphones",
+                  "music",
+                  "video",
+                  "tv",
+                  "projector",
+                  "joystick",
+                  "bell",
+                  "megaphone",
+                  "lock",
+                  "key-round",
+                  "shield",
+                  "shield-check",
+                  "heart-pulse",
+                  "stethoscope",
+                  "syringe",
+                  "ambulance",
+                  "bot",
+                  "forklift",
+                  "truck",
+                  "bus",
+                  "bike",
+                  "tractor",
+                  "ship",
+                  "plane",
+                  "train-front",
+                  "rocket",
+                  "satellite",
+                  "factory",
+                  "warehouse",
+                  "package",
+                  "door-closed",
+                  "map-pin",
+                  "leaf"
+                ],
+                "description": "Icon. Readers should draw cpu for one they do not know."
+              },
+              "shape": {
+                "enum": [
+                  "round",
+                  "square"
+                ],
+                "description": "Outline of the device in the drawing."
+              },
+              "ports": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 16,
+                "description": "Number of ports of a new device of this type."
+              },
+              "prefix": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9_.-]{1,12}$",
+                "description": "Start of the name of new devices, followed by a number."
+              },
+              "role": {
+                "const": "switch",
+                "description": "Optional. switch: a switch template; without it, the type is an end station."
+              },
+              "values": {
+                "type": "object",
+                "description": "Switch templates only. Technical values a device takes over when it gets this type; a missing one is unknown. Only the device's own data counts for schedules.",
+                "properties": {
+                  "processingDelay": {
+                    "type": "number",
+                    "minimum": 0,
+                    "description": "Bridge delay in µs."
+                  },
+                  "maxGclEntries": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "description": "Gate control list entries per port."
+                  },
+                  "minGclIntervalNs": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "description": "Shortest gate control list entry in ns."
+                  },
+                  "gclTickNs": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "description": "Gate timer tick in ns."
+                  },
+                  "fixedGuardStartNs": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "description": "Room in ns a frame needs to start, for a switch that blocks a fixed time at the end of every window. Left out: it looks at the frame length."
+                  },
+                  "maxPsfpFilters": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "description": "IEEE 802.1Qci stream filters."
+                  }
+                }
+              },
+              "source": {
+                "type": "string",
+                "maxLength": 120,
+                "description": "Optional, switch templates only. Where the values come from."
+              }
+            }
+          }
+        }
+      }
+    },
+    "deviceId": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.-]+$"
+    },
+    "portId": {
+      "type": "string",
+      "pattern": "^p([0-9]|1[0-5])$"
+    },
+    "device": {
+      "type": "object",
+      "required": [
+        "id",
+        "data"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/deviceId",
+          "description": "Device name, unique in the network."
+        },
+        "type": {
+          "const": "device"
+        },
+        "position": {
+          "type": "object",
+          "description": "Canvas position in px. Layout only.",
+          "properties": {
+            "x": {
+              "type": "number"
+            },
+            "y": {
+              "type": "number"
+            }
+          }
+        },
+        "data": {
+          "type": "object",
+          "required": [
+            "kind",
+            "ports"
+          ],
+          "properties": {
+            "kind": {
+              "enum": [
+                "switch",
+                "station",
+                "hpc",
+                "zcu",
+                "camera",
+                "radio",
+                "drive",
+                "sensor",
+                "infotainment",
+                "cockpit",
+                "server",
+                "plc",
+                "safetyplc",
+                "hmi",
+                "servo",
+                "robot",
+                "remoteio",
+                "machine",
+                "agv",
+                "flightcomputer",
+                "concentrator",
+                "flightdisplay",
+                "flightactuator",
+                "engine",
+                "airdata",
+                "datalink",
+                "payload",
+                "traincontrol",
+                "trainprotection",
+                "driverdisplay",
+                "traction",
+                "brake",
+                "door",
+                "passengerinfo",
+                "hvac",
+                "controlcenter",
+                "gateway",
+                "protection",
+                "mergingunit",
+                "baycontroller",
+                "breaker",
+                "meter",
+                "inverter"
+              ],
+              "description": "switch is a bridge; every other kind is an end station. Which end station only decides how the device is drawn and named. Readers should treat a kind they do not know as station."
+            },
+            "customType": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9_-]{1,64}$",
+              "description": "Optional, with kind station or switch. Id of an own device type or switch template in deviceDomains; decides label, icon and shape only, the technical values are in this object. Readers that do not find it go by kind."
+            },
+            "ports": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 16,
+              "description": "Number of ports, named p0 … p(n-1)."
+            },
+            "precision": {
+              "type": "number",
+              "minimum": 0,
+              "description": "Optional. Clock-synchronisation precision of the device in µs. Without it, the studio's setting applies (default 1)."
+            },
+            "maxGclEntries": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Optional. Gate control list entries the device holds per port. Without it, the studio's setting applies (default: no limit)."
+            },
+            "minGclIntervalNs": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Optional. Minimum hardware gate-control-list entry duration in ns (e.g. 100 or 500). Without it, the studio's setting applies (default: no limit)."
+            },
+            "gclTickNs": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Optional. Hardware gate-control-list timer tick granularity in ns (e.g. 8 or 200). Without it, the studio's setting applies (default: 1 ns exact)."
+            },
+            "fixedGuardStartNs": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Optional, bridges only. Marks a switch that blocks a fixed time at the end of every window, whatever the length of the waiting frame: the time in ns that must remain for a frame to start (e.g. 35). Gates, Export and the certificate then name the frames it would drop or hold back; schedules do not depend on it."
+            },
+            "psfp": {
+              "type": "boolean",
+              "description": "Optional, bridges only. Whether this switch enforces IEEE 802.1Qci per-stream filtering and policing at ingress; without it, the Robustness tab setting applies."
+            },
+            "maxPsfpFilters": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Optional, bridges only. Maximum number of IEEE 802.1Qci ingress stream filters this switch holds (default: no limit)."
+            },
+            "mac": {
+              "type": "string",
+              "pattern": "^[0-9A-Fa-f]{2}([:-][0-9A-Fa-f]{2}){5}$",
+              "description": "Optional, end stations. MAC address of the device, for every port without its own; streams to it can use it as destination address."
+            },
+            "builtInSwitch": {
+              "type": "boolean",
+              "description": "Optional, end stations only, default false. true: the device has a built-in TSN switch and gets forwarding entries wherever a route runs through it (daisy chain). Routes, schedules and gate lists do not depend on it."
+            },
+            "innerPort": {
+              "type": "object",
+              "properties": {
+                "name": { "type": "string", "pattern": "^[A-Za-z0-9_][A-Za-z0-9_.:/-]{0,63}$", "description": "Interface name of the port." },
+                "number": { "type": "integer", "minimum": 2, "maximum": 65535, "description": "Port number in the NETCONF/YANG export; above the number of ports of the device." },
+                "bridge": { "type": "boolean", "description": "Optional, default false. true: on Linux the device is attached through the bridge interface itself, e.g. br0." }
+              },
+              "description": "Optional, with builtInSwitch. The port from the built-in switch to the device itself, for the streams the device sends or receives. Used by the exports only."
+            },
+            "portMacs": {
+              "type": "object",
+              "propertyNames": { "pattern": "^p[0-9]+$" },
+              "additionalProperties": {
+                "type": "string",
+                "pattern": "^[0-9A-Fa-f]{2}([:-][0-9A-Fa-f]{2}){5}$"
+              },
+              "description": "Optional, end stations. MAC address per port (p0, p1, …). Streams that use the listener's MAC are sent to the MAC of the port they arrive on; ports without one use mac."
+            },
+            "processingDelay": {
+              "type": "number",
+              "minimum": 0,
+              "description": "Optional. Bridge delay of the device in µs: time between receiving a frame completely and sending it on. Without it, the studio's setting applies (default 1)."
+            }
+          }
+        }
+      }
+    },
+    "link": {
+      "type": "object",
+      "required": [
+        "source",
+        "target",
+        "sourceHandle",
+        "targetHandle"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "type": {
+          "const": "link"
+        },
+        "source": {
+          "$ref": "#/$defs/deviceId"
+        },
+        "sourceHandle": {
+          "$ref": "#/$defs/portId"
+        },
+        "target": {
+          "$ref": "#/$defs/deviceId"
+        },
+        "targetHandle": {
+          "$ref": "#/$defs/portId"
+        },
+        "data": {
+          "type": "object",
+          "properties": {
+            "bandwidth": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "description": "Line rate in Mbit/s, both directions. Default 1000."
+            },
+            "length": {
+              "type": "number",
+              "minimum": 0,
+              "description": "Optional. Cable length in m; propagation delay is length / 200 m/µs. Default 100."
+            },
+            "sharedBg": {
+              "type": "object",
+              "description": "Optional. Other traffic on this link in the class of streams without windows (relaxed engine). Without it, the studio's settings apply.",
+              "properties": {
+                "burst": {
+                  "type": "number",
+                  "minimum": 0,
+                  "description": "Bytes that can arrive at once."
+                },
+                "rate": {
+                  "type": "number",
+                  "minimum": 0,
+                  "description": "kbit/s on average."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "stream": {
+      "type": "object",
+      "required": [
+        "id",
+        "talker",
+        "listener",
+        "size",
+        "period",
+        "latency",
+        "jitter",
+        "route"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "talker": {
+          "$ref": "#/$defs/deviceId"
+        },
+        "listener": {
+          "$ref": "#/$defs/deviceId"
+        },
+        "size": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 9000,
+          "description": "Frame size in bytes."
+        },
+        "period": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "µs, whole µs only"
+        },
+        "latency": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "Maximum end-to-end latency in µs."
+        },
+        "jitter": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Maximum jitter in µs."
+        },
+        "route": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "$ref": "#/$defs/deviceId"
+          },
+          "description": "Device ids from talker to listener."
+        },
+        "backupRoute": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "$ref": "#/$defs/deviceId"
+          },
+          "description": "Optional. Second path from talker to listener for IEEE 802.1CB frame replication and elimination (FRER). Both legs carry a 6-byte R-TAG and distinct VLANs."
+        },
+        "backupVlan": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4094,
+          "description": "Optional. Distinct VLAN ID for the IEEE 802.1CB backup leg (auto-assigned from 200 if omitted)."
+        },
+        "maxFrerSkew": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "Optional. Maximum IEEE 802.1CB arrival skew in µs between primary and backup legs at the merge device (sender clock margins included). Enforced by both the local scheduler and the AutoTSN server."
+        },
+        "fixedRoute": {
+          "type": "boolean",
+          "description": "Optional, default false. The studio's automatic repair does not move the route. Schedulers ignore it."
+        },
+        "fixedBackup": {
+          "type": "boolean",
+          "description": "Optional, default false. The studio's automatic repair and robustness proposal keep the backupRoute, and the route with it. Schedulers ignore it."
+        },
+        "frames": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000,
+          "description": "Optional, default 1. Frames of `size` bytes that the stream sends per period as one message; latency and jitter count until the last one has arrived. With more than 1 the stream gets no windows and needs \"Schedule all streams\"."
+        },
+        "content": {
+          "type": "object",
+          "required": ["kind"],
+          "properties": {
+            "kind": { "enum": ["video", "pictures", "audio", "event"] },
+            "mbps": { "type": "number", "exclusiveMinimum": 0, "description": "Video and pictures: data rate in Mbit/s." },
+            "fps": { "type": "number", "minimum": 1, "maximum": 1000, "description": "Pictures: how many per second." },
+            "largest": { "type": "number", "exclusiveMinimum": 0, "description": "Pictures: the largest one in kB (1000 bytes); absent: estimated from the data rate." },
+            "channels": { "type": "integer", "minimum": 1, "maximum": 64 },
+            "rate": { "type": "integer", "minimum": 1, "description": "Audio: samples per second." },
+            "bits": { "type": "integer", "minimum": 1, "description": "Audio: bits per sample." }
+          },
+          "description": "Optional. What the stream carries, as entered in the studio, which works out `size`, `period` and, for pictures, `frames` from it. Only \"event\" and \"pictures\" matter for planning: the stream then has no rhythm, `period` is the shortest time between two events or pictures, and it gets no windows, as with `anytime`."
+        },
+        "anytime": {
+          "type": "boolean",
+          "description": "Optional, default false. The talker sends when it likes, frames at least `period` apart. The stream gets no windows; it needs \"Schedule all streams\"."
+        },
+        "withinPeriod": {
+          "type": "boolean",
+          "description": "Optional, default false. Every frame is sent and delivered within one period, counted from the start of the cycle, clock margins included."
+        },
+        "mac": {
+          "type": "string",
+          "pattern": "^[0-9A-Fa-f]{2}([:-][0-9A-Fa-f]{2}){5}$",
+          "description": "Optional. Destination MAC address of the stream; switches recognise the stream by it and its VLAN. Without it, the studio assigns the next free address from 91:E0:F0:00:00:01."
+        },
+        "useListenerMac": {
+          "type": "boolean",
+          "description": "Optional, default false. Use the listener's MAC as destination address instead of mac: the MAC of the port the route arrives on (portMacs), else the device MAC."
+        },
+        "vlan": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4094,
+          "description": "Optional. VLAN ID of the stream. Without it, the studio uses its setting: VLAN 1 for all streams by default, or the next free one from 100 with an own VLAN per stream."
+        },
+        "pcp": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 7,
+          "description": "Optional. Pinned IEEE 802.1Q priority (PCP 0–7) for this stream so its talker keeps a fixed priority across re-schedules when multi-queue isolation is active."
+        }
+      }
+    },
+    "faultSpec": {
+      "type": "object",
+      "required": ["part", "kind"],
+      "properties": {
+        "part": { "enum": ["talker", "drop", "port", "switch", "cable", "clock", "inject"] },
+        "kind": { "enum": ["late", "early", "missing", "extra", "oversize", "drop", "gatesOpen", "shapingOff", "nodeDown", "linkDown", "rate", "clock", "clockSubtree", "inject"] },
+        "stream": { "type": "string" },
+        "link": { "type": "string" },
+        "node": { "type": "string" },
+        "nodes": { "type": "array", "items": { "$ref": "#/$defs/deviceId" }, "description": "Optional, for clockSubtree. Devices drifting together; derived from the gPTP sync tree when omitted." },
+        "byUs": { "type": "number" },
+        "size": { "type": "number" },
+        "offsetUs": { "type": "number" },
+        "bandwidth": { "type": "number" },
+        "both": { "type": "boolean" },
+        "cycle": { "type": "integer", "minimum": 1 },
+        "frames": { "enum": ["once", "count", "always"] },
+        "count": { "type": "integer", "minimum": 1 },
+        "second": { "$ref": "#/$defs/faultSpec" }
+      }
+    },
+    "faultScenario": {
+      "type": "object",
+      "required": ["spec"],
+      "properties": {
+        "id": { "type": "string" },
+        "spec": { "$ref": "#/$defs/faultSpec" }
+      }
+    }
+  }
+}

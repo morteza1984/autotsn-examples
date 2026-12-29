@@ -1,0 +1,2427 @@
+{
+  "commonClock": false,
+  "streams": [
+    {
+      "stream": "S1",
+      "talker": "ADC-1",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:01",
+      "vlan": 1
+    },
+    {
+      "stream": "S2",
+      "talker": "ADC-1",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:02",
+      "vlan": 1
+    },
+    {
+      "stream": "S3",
+      "talker": "FCC-1",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:03",
+      "vlan": 1
+    },
+    {
+      "stream": "S4",
+      "talker": "ACT-AL",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:04",
+      "vlan": 1
+    },
+    {
+      "stream": "S5",
+      "talker": "FCC-1",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:05",
+      "vlan": 1
+    },
+    {
+      "stream": "S6",
+      "talker": "ACT-AR",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:06",
+      "vlan": 1
+    },
+    {
+      "stream": "S7",
+      "talker": "FCC-1",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:07",
+      "vlan": 1
+    },
+    {
+      "stream": "S8",
+      "talker": "ACT-EL",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:08",
+      "vlan": 1
+    },
+    {
+      "stream": "S9",
+      "talker": "FCC-1",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:09",
+      "vlan": 1
+    },
+    {
+      "stream": "S10",
+      "talker": "ACT-RU",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:0A",
+      "vlan": 1
+    },
+    {
+      "stream": "S11",
+      "talker": "FCC-1",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:0B",
+      "vlan": 1
+    },
+    {
+      "stream": "S12",
+      "talker": "FCC-1",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:0C",
+      "vlan": 1
+    },
+    {
+      "stream": "S13",
+      "talker": "EEC-1",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:0D",
+      "vlan": 1
+    },
+    {
+      "stream": "S14",
+      "talker": "EEC-1",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:0E",
+      "vlan": 1
+    },
+    {
+      "stream": "S15",
+      "talker": "FCC-1",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "framesPerMessage": 4,
+      "mac": "91:E0:F0:00:00:0F",
+      "vlan": 1
+    },
+    {
+      "stream": "S16",
+      "talker": "DU-1",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:10",
+      "vlan": 1
+    },
+    {
+      "stream": "S17",
+      "talker": "RDC-1",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:11",
+      "vlan": 1
+    },
+    {
+      "stream": "S18",
+      "talker": "FCC-1",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:12",
+      "vlan": 1
+    },
+    {
+      "stream": "S19",
+      "talker": "RDC-1",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:13",
+      "vlan": 1
+    },
+    {
+      "stream": "S20",
+      "talker": "RDC-3",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:14",
+      "vlan": 1
+    },
+    {
+      "stream": "S21",
+      "talker": "FCC-1",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:15",
+      "vlan": 1
+    },
+    {
+      "stream": "S22",
+      "talker": "RDC-3",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:16",
+      "vlan": 1
+    },
+    {
+      "stream": "S23",
+      "talker": "FCC-1",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:17",
+      "vlan": 1
+    },
+    {
+      "stream": "S24",
+      "talker": "COM-1",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:18",
+      "vlan": 1
+    },
+    {
+      "stream": "S25",
+      "talker": "ADC-2",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:19",
+      "vlan": 1
+    },
+    {
+      "stream": "S26",
+      "talker": "ADC-2",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:1A",
+      "vlan": 1
+    },
+    {
+      "stream": "S27",
+      "talker": "FCC-2",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:1B",
+      "vlan": 1
+    },
+    {
+      "stream": "S28",
+      "talker": "ACT-AL",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:1C",
+      "vlan": 1
+    },
+    {
+      "stream": "S29",
+      "talker": "FCC-2",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:1D",
+      "vlan": 1
+    },
+    {
+      "stream": "S30",
+      "talker": "ACT-AR",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:1E",
+      "vlan": 1
+    },
+    {
+      "stream": "S31",
+      "talker": "FCC-2",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:1F",
+      "vlan": 1
+    },
+    {
+      "stream": "S32",
+      "talker": "ACT-EL",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:20",
+      "vlan": 1
+    },
+    {
+      "stream": "S33",
+      "talker": "FCC-2",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:21",
+      "vlan": 1
+    },
+    {
+      "stream": "S34",
+      "talker": "ACT-RU",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:22",
+      "vlan": 1
+    },
+    {
+      "stream": "S35",
+      "talker": "FCC-2",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:23",
+      "vlan": 1
+    },
+    {
+      "stream": "S36",
+      "talker": "FCC-2",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:24",
+      "vlan": 1
+    },
+    {
+      "stream": "S37",
+      "talker": "EEC-2",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:25",
+      "vlan": 1
+    },
+    {
+      "stream": "S38",
+      "talker": "EEC-2",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:26",
+      "vlan": 1
+    },
+    {
+      "stream": "S39",
+      "talker": "FCC-2",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "framesPerMessage": 4,
+      "mac": "91:E0:F0:00:00:27",
+      "vlan": 1
+    },
+    {
+      "stream": "S40",
+      "talker": "DU-2",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:28",
+      "vlan": 1
+    },
+    {
+      "stream": "S41",
+      "talker": "RDC-2",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:29",
+      "vlan": 1
+    },
+    {
+      "stream": "S42",
+      "talker": "FCC-2",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:2A",
+      "vlan": 1
+    },
+    {
+      "stream": "S43",
+      "talker": "RDC-2",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:2B",
+      "vlan": 1
+    },
+    {
+      "stream": "S44",
+      "talker": "RDC-4",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:2C",
+      "vlan": 1
+    },
+    {
+      "stream": "S45",
+      "talker": "FCC-2",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:2D",
+      "vlan": 1
+    },
+    {
+      "stream": "S46",
+      "talker": "RDC-4",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:2E",
+      "vlan": 1
+    },
+    {
+      "stream": "S47",
+      "talker": "FCC-2",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:2F",
+      "vlan": 1
+    },
+    {
+      "stream": "S48",
+      "talker": "COM-2",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:30",
+      "vlan": 1
+    },
+    {
+      "stream": "S49",
+      "talker": "PL-1",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "framesPerMessage": 16,
+      "mac": "91:E0:F0:00:00:31",
+      "vlan": 1
+    },
+    {
+      "stream": "S50",
+      "talker": "PL-1",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "framesPerMessage": 16,
+      "mac": "91:E0:F0:00:00:32",
+      "vlan": 1
+    },
+    {
+      "stream": "S51",
+      "talker": "PL-1",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "framesPerMessage": 16,
+      "mac": "91:E0:F0:00:00:33",
+      "vlan": 1
+    },
+    {
+      "stream": "S52",
+      "talker": "PL-1",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "framesPerMessage": 16,
+      "mac": "91:E0:F0:00:00:34",
+      "vlan": 1
+    },
+    {
+      "stream": "S53",
+      "talker": "PL-1",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "framesPerMessage": 12,
+      "mac": "91:E0:F0:00:00:35",
+      "vlan": 1
+    },
+    {
+      "stream": "S54",
+      "talker": "SRV-1",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "framesPerMessage": 12,
+      "mac": "91:E0:F0:00:00:36",
+      "vlan": 1
+    },
+    {
+      "stream": "S55",
+      "talker": "SRV-1",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "mac": "91:E0:F0:00:00:37",
+      "vlan": 1
+    },
+    {
+      "stream": "S56",
+      "talker": "SRV-1",
+      "class": "shared",
+      "pcp": 7,
+      "shaped": "A",
+      "framesPerMessage": 4,
+      "mac": "91:E0:F0:00:00:38",
+      "vlan": 1
+    }
+  ],
+  "forwarding": [
+    {
+      "bridge": "SW-A1",
+      "entries": [
+        {
+          "mac": "91:E0:F0:00:00:01",
+          "vlan": 1,
+          "port": "SW-A1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S1"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:02",
+          "vlan": 1,
+          "port": "SW-A1-p9",
+          "portNumber": 10,
+          "streams": [
+            "S2"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:03",
+          "vlan": 1,
+          "port": "SW-A1-p1",
+          "portNumber": 2,
+          "streams": [
+            "S3"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:04",
+          "vlan": 1,
+          "port": "SW-A1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S4"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:05",
+          "vlan": 1,
+          "port": "SW-A1-p1",
+          "portNumber": 2,
+          "streams": [
+            "S5"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:06",
+          "vlan": 1,
+          "port": "SW-A1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S6"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:07",
+          "vlan": 1,
+          "port": "SW-A1-p1",
+          "portNumber": 2,
+          "streams": [
+            "S7"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:08",
+          "vlan": 1,
+          "port": "SW-A1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S8"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:09",
+          "vlan": 1,
+          "port": "SW-A1-p1",
+          "portNumber": 2,
+          "streams": [
+            "S9"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:0A",
+          "vlan": 1,
+          "port": "SW-A1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S10"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:0B",
+          "vlan": 1,
+          "port": "SW-A1-p7",
+          "portNumber": 8,
+          "streams": [
+            "S11"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:0C",
+          "vlan": 1,
+          "port": "SW-A1-p1",
+          "portNumber": 2,
+          "streams": [
+            "S12"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:0D",
+          "vlan": 1,
+          "port": "SW-A1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S13"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:0E",
+          "vlan": 1,
+          "port": "SW-A1-p9",
+          "portNumber": 10,
+          "streams": [
+            "S14"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:0F",
+          "vlan": 1,
+          "port": "SW-A1-p9",
+          "portNumber": 10,
+          "streams": [
+            "S15"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:10",
+          "vlan": 1,
+          "port": "SW-A1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S16"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:11",
+          "vlan": 1,
+          "port": "SW-A1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S17"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:12",
+          "vlan": 1,
+          "port": "SW-A1-p4",
+          "portNumber": 5,
+          "streams": [
+            "S18"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:13",
+          "vlan": 1,
+          "port": "SW-A1-p9",
+          "portNumber": 10,
+          "streams": [
+            "S19"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:14",
+          "vlan": 1,
+          "port": "SW-A1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S20"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:15",
+          "vlan": 1,
+          "port": "SW-A1-p1",
+          "portNumber": 2,
+          "streams": [
+            "S21"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:16",
+          "vlan": 1,
+          "port": "SW-A1-p9",
+          "portNumber": 10,
+          "streams": [
+            "S22"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:17",
+          "vlan": 1,
+          "port": "SW-A1-p0",
+          "portNumber": 1,
+          "streams": [
+            "S23"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:18",
+          "vlan": 1,
+          "port": "SW-A1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S24"
+          ]
+        }
+      ],
+      "vlans": [
+        {
+          "port": "SW-A1-p0",
+          "portNumber": 1,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-A1-p1",
+          "portNumber": 2,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-A1-p2",
+          "portNumber": 3,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-A1-p3",
+          "portNumber": 4,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-A1-p4",
+          "portNumber": 5,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-A1-p7",
+          "portNumber": 8,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-A1-p9",
+          "portNumber": 10,
+          "vids": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "bridge": "SW-A2",
+      "entries": [
+        {
+          "mac": "91:E0:F0:00:00:03",
+          "vlan": 1,
+          "port": "SW-A2-p2",
+          "portNumber": 3,
+          "streams": [
+            "S3"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:04",
+          "vlan": 1,
+          "port": "SW-A2-p3",
+          "portNumber": 4,
+          "streams": [
+            "S4"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:05",
+          "vlan": 1,
+          "port": "SW-A2-p6",
+          "portNumber": 7,
+          "streams": [
+            "S5"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:06",
+          "vlan": 1,
+          "port": "SW-A2-p3",
+          "portNumber": 4,
+          "streams": [
+            "S6"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:07",
+          "vlan": 1,
+          "port": "SW-A2-p5",
+          "portNumber": 6,
+          "streams": [
+            "S7"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:08",
+          "vlan": 1,
+          "port": "SW-A2-p3",
+          "portNumber": 4,
+          "streams": [
+            "S8"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:09",
+          "vlan": 1,
+          "port": "SW-A2-p1",
+          "portNumber": 2,
+          "streams": [
+            "S9"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:0A",
+          "vlan": 1,
+          "port": "SW-A2-p3",
+          "portNumber": 4,
+          "streams": [
+            "S10"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:0C",
+          "vlan": 1,
+          "port": "SW-A2-p7",
+          "portNumber": 8,
+          "streams": [
+            "S12"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:0D",
+          "vlan": 1,
+          "port": "SW-A2-p3",
+          "portNumber": 4,
+          "streams": [
+            "S13"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:0E",
+          "vlan": 1,
+          "port": "SW-A2-p3",
+          "portNumber": 4,
+          "streams": [
+            "S14"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:14",
+          "vlan": 1,
+          "port": "SW-A2-p3",
+          "portNumber": 4,
+          "streams": [
+            "S20"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:15",
+          "vlan": 1,
+          "port": "SW-A2-p4",
+          "portNumber": 5,
+          "streams": [
+            "S21"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:16",
+          "vlan": 1,
+          "port": "SW-A2-p3",
+          "portNumber": 4,
+          "streams": [
+            "S22"
+          ]
+        }
+      ],
+      "vlans": [
+        {
+          "port": "SW-A2-p1",
+          "portNumber": 2,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-A2-p2",
+          "portNumber": 3,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-A2-p3",
+          "portNumber": 4,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-A2-p4",
+          "portNumber": 5,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-A2-p5",
+          "portNumber": 6,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-A2-p6",
+          "portNumber": 7,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-A2-p7",
+          "portNumber": 8,
+          "vids": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "bridge": "SW-B1",
+      "entries": [
+        {
+          "mac": "91:E0:F0:00:00:19",
+          "vlan": 1,
+          "port": "SW-B1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S25"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:1A",
+          "vlan": 1,
+          "port": "SW-B1-p5",
+          "portNumber": 6,
+          "streams": [
+            "S26"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:1B",
+          "vlan": 1,
+          "port": "SW-B1-p9",
+          "portNumber": 10,
+          "streams": [
+            "S27"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:1C",
+          "vlan": 1,
+          "port": "SW-B1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S28"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:1D",
+          "vlan": 1,
+          "port": "SW-B1-p9",
+          "portNumber": 10,
+          "streams": [
+            "S29"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:1E",
+          "vlan": 1,
+          "port": "SW-B1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S30"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:1F",
+          "vlan": 1,
+          "port": "SW-B1-p9",
+          "portNumber": 10,
+          "streams": [
+            "S31"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:20",
+          "vlan": 1,
+          "port": "SW-B1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S32"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:21",
+          "vlan": 1,
+          "port": "SW-B1-p9",
+          "portNumber": 10,
+          "streams": [
+            "S33"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:22",
+          "vlan": 1,
+          "port": "SW-B1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S34"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:23",
+          "vlan": 1,
+          "port": "SW-B1-p7",
+          "portNumber": 8,
+          "streams": [
+            "S35"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:24",
+          "vlan": 1,
+          "port": "SW-B1-p9",
+          "portNumber": 10,
+          "streams": [
+            "S36"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:25",
+          "vlan": 1,
+          "port": "SW-B1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S37"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:26",
+          "vlan": 1,
+          "port": "SW-B1-p5",
+          "portNumber": 6,
+          "streams": [
+            "S38"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:27",
+          "vlan": 1,
+          "port": "SW-B1-p5",
+          "portNumber": 6,
+          "streams": [
+            "S39"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:28",
+          "vlan": 1,
+          "port": "SW-B1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S40"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:29",
+          "vlan": 1,
+          "port": "SW-B1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S41"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:2A",
+          "vlan": 1,
+          "port": "SW-B1-p6",
+          "portNumber": 7,
+          "streams": [
+            "S42"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:2B",
+          "vlan": 1,
+          "port": "SW-B1-p5",
+          "portNumber": 6,
+          "streams": [
+            "S43"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:2C",
+          "vlan": 1,
+          "port": "SW-B1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S44"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:2D",
+          "vlan": 1,
+          "port": "SW-B1-p9",
+          "portNumber": 10,
+          "streams": [
+            "S45"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:2E",
+          "vlan": 1,
+          "port": "SW-B1-p5",
+          "portNumber": 6,
+          "streams": [
+            "S46"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:2F",
+          "vlan": 1,
+          "port": "SW-B1-p2",
+          "portNumber": 3,
+          "streams": [
+            "S47"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:30",
+          "vlan": 1,
+          "port": "SW-B1-p3",
+          "portNumber": 4,
+          "streams": [
+            "S48"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:31",
+          "vlan": 1,
+          "port": "SW-B1-p10",
+          "portNumber": 11,
+          "streams": [
+            "S49"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:32",
+          "vlan": 1,
+          "port": "SW-B1-p10",
+          "portNumber": 11,
+          "streams": [
+            "S50"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:33",
+          "vlan": 1,
+          "port": "SW-B1-p10",
+          "portNumber": 11,
+          "streams": [
+            "S51"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:34",
+          "vlan": 1,
+          "port": "SW-B1-p10",
+          "portNumber": 11,
+          "streams": [
+            "S52"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:35",
+          "vlan": 1,
+          "port": "SW-B1-p2",
+          "portNumber": 3,
+          "streams": [
+            "S53"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:36",
+          "vlan": 1,
+          "port": "SW-B1-p2",
+          "portNumber": 3,
+          "streams": [
+            "S54"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:37",
+          "vlan": 1,
+          "port": "SW-B1-p9",
+          "portNumber": 10,
+          "streams": [
+            "S55"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:38",
+          "vlan": 1,
+          "port": "SW-B1-p5",
+          "portNumber": 6,
+          "streams": [
+            "S56"
+          ]
+        }
+      ],
+      "vlans": [
+        {
+          "port": "SW-B1-p2",
+          "portNumber": 3,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-B1-p3",
+          "portNumber": 4,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-B1-p4",
+          "portNumber": 5,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-B1-p5",
+          "portNumber": 6,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-B1-p6",
+          "portNumber": 7,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-B1-p7",
+          "portNumber": 8,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-B1-p9",
+          "portNumber": 10,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-B1-p10",
+          "portNumber": 11,
+          "vids": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "bridge": "SW-B2",
+      "entries": [
+        {
+          "mac": "91:E0:F0:00:00:1B",
+          "vlan": 1,
+          "port": "SW-B2-p0",
+          "portNumber": 1,
+          "streams": [
+            "S27"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:1C",
+          "vlan": 1,
+          "port": "SW-B2-p11",
+          "portNumber": 12,
+          "streams": [
+            "S28"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:1D",
+          "vlan": 1,
+          "port": "SW-B2-p4",
+          "portNumber": 5,
+          "streams": [
+            "S29"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:1E",
+          "vlan": 1,
+          "port": "SW-B2-p11",
+          "portNumber": 12,
+          "streams": [
+            "S30"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:1F",
+          "vlan": 1,
+          "port": "SW-B2-p1",
+          "portNumber": 2,
+          "streams": [
+            "S31"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:20",
+          "vlan": 1,
+          "port": "SW-B2-p11",
+          "portNumber": 12,
+          "streams": [
+            "S32"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:21",
+          "vlan": 1,
+          "port": "SW-B2-p5",
+          "portNumber": 6,
+          "streams": [
+            "S33"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:22",
+          "vlan": 1,
+          "port": "SW-B2-p11",
+          "portNumber": 12,
+          "streams": [
+            "S34"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:24",
+          "vlan": 1,
+          "port": "SW-B2-p3",
+          "portNumber": 4,
+          "streams": [
+            "S36"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:25",
+          "vlan": 1,
+          "port": "SW-B2-p11",
+          "portNumber": 12,
+          "streams": [
+            "S37"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:26",
+          "vlan": 1,
+          "port": "SW-B2-p11",
+          "portNumber": 12,
+          "streams": [
+            "S38"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:2C",
+          "vlan": 1,
+          "port": "SW-B2-p11",
+          "portNumber": 12,
+          "streams": [
+            "S44"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:2D",
+          "vlan": 1,
+          "port": "SW-B2-p6",
+          "portNumber": 7,
+          "streams": [
+            "S45"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:2E",
+          "vlan": 1,
+          "port": "SW-B2-p11",
+          "portNumber": 12,
+          "streams": [
+            "S46"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:31",
+          "vlan": 1,
+          "port": "SW-B2-p11",
+          "portNumber": 12,
+          "streams": [
+            "S49"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:32",
+          "vlan": 1,
+          "port": "SW-B2-p11",
+          "portNumber": 12,
+          "streams": [
+            "S50"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:33",
+          "vlan": 1,
+          "port": "SW-B2-p11",
+          "portNumber": 12,
+          "streams": [
+            "S51"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:34",
+          "vlan": 1,
+          "port": "SW-B2-p11",
+          "portNumber": 12,
+          "streams": [
+            "S52"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:35",
+          "vlan": 1,
+          "port": "SW-B2-p11",
+          "portNumber": 12,
+          "streams": [
+            "S53"
+          ]
+        },
+        {
+          "mac": "91:E0:F0:00:00:37",
+          "vlan": 1,
+          "port": "SW-B2-p2",
+          "portNumber": 3,
+          "streams": [
+            "S55"
+          ]
+        }
+      ],
+      "vlans": [
+        {
+          "port": "SW-B2-p0",
+          "portNumber": 1,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-B2-p1",
+          "portNumber": 2,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-B2-p2",
+          "portNumber": 3,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-B2-p3",
+          "portNumber": 4,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-B2-p4",
+          "portNumber": 5,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-B2-p5",
+          "portNumber": 6,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-B2-p6",
+          "portNumber": 7,
+          "vids": [
+            1
+          ]
+        },
+        {
+          "port": "SW-B2-p11",
+          "portNumber": 12,
+          "vids": [
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "creditShaping": {
+    "note": "The idle slope is the share of the whole link. No port has a gate list and the devices need no common clock; the worst-case values allow for clocks that run up to 100 ppm too fast or too slow. They have not been confirmed on hardware yet.",
+    "classes": [
+      {
+        "name": "A",
+        "pcp": 7
+      }
+    ],
+    "ports": [
+      {
+        "name": "ACT-AL-p0",
+        "node": "ACT-AL",
+        "peer": "SW-A2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "ACT-AL-p1",
+        "node": "ACT-AL",
+        "peer": "SW-B2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "ACT-AR-p0",
+        "node": "ACT-AR",
+        "peer": "SW-A2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "ACT-AR-p1",
+        "node": "ACT-AR",
+        "peer": "SW-B2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "ACT-EL-p0",
+        "node": "ACT-EL",
+        "peer": "SW-A2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "ACT-EL-p1",
+        "node": "ACT-EL",
+        "peer": "SW-B2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "ACT-RU-p0",
+        "node": "ACT-RU",
+        "peer": "SW-A2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "ACT-RU-p1",
+        "node": "ACT-RU",
+        "peer": "SW-B2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "ADC-1-p0",
+        "node": "ADC-1",
+        "peer": "SW-A1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -70
+          }
+        ]
+      },
+      {
+        "name": "ADC-2-p1",
+        "node": "ADC-2",
+        "peer": "SW-B1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -70
+          }
+        ]
+      },
+      {
+        "name": "COM-1-p1",
+        "node": "COM-1",
+        "peer": "SW-A1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -134
+          }
+        ]
+      },
+      {
+        "name": "COM-2-p0",
+        "node": "COM-2",
+        "peer": "SW-B1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -134
+          }
+        ]
+      },
+      {
+        "name": "DU-1-p0",
+        "node": "DU-1",
+        "peer": "SW-A1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "DU-2-p1",
+        "node": "DU-2",
+        "peer": "SW-B1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "EEC-1-p0",
+        "node": "EEC-1",
+        "peer": "SW-A2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -134
+          }
+        ]
+      },
+      {
+        "name": "EEC-2-p1",
+        "node": "EEC-2",
+        "peer": "SW-B2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -134
+          }
+        ]
+      },
+      {
+        "name": "FCC-1-p0",
+        "node": "FCC-1",
+        "peer": "SW-A1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -356
+          }
+        ]
+      },
+      {
+        "name": "FCC-2-p2",
+        "node": "FCC-2",
+        "peer": "SW-B1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -356
+          }
+        ]
+      },
+      {
+        "name": "PL-1-p0",
+        "node": "PL-1",
+        "peer": "SW-B2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -381
+          }
+        ]
+      },
+      {
+        "name": "RDC-1-p2",
+        "node": "RDC-1",
+        "peer": "SW-A1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -134
+          }
+        ]
+      },
+      {
+        "name": "RDC-2-p0",
+        "node": "RDC-2",
+        "peer": "SW-B1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -134
+          }
+        ]
+      },
+      {
+        "name": "RDC-3-p2",
+        "node": "RDC-3",
+        "peer": "SW-A2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -134
+          }
+        ]
+      },
+      {
+        "name": "RDC-4-p0",
+        "node": "RDC-4",
+        "peer": "SW-B2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -134
+          }
+        ]
+      },
+      {
+        "name": "SRV-1-p0",
+        "node": "SRV-1",
+        "peer": "SW-B1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -381
+          }
+        ]
+      },
+      {
+        "name": "SW-A1-p0",
+        "node": "SW-A1",
+        "peer": "COM-1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -134
+          }
+        ]
+      },
+      {
+        "name": "SW-A1-p9",
+        "node": "SW-A1",
+        "peer": "DU-1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -356
+          }
+        ]
+      },
+      {
+        "name": "SW-A1-p3",
+        "node": "SW-A1",
+        "peer": "FCC-1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -134
+          }
+        ]
+      },
+      {
+        "name": "SW-A1-p7",
+        "node": "SW-A1",
+        "peer": "FCC-2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -70
+          }
+        ]
+      },
+      {
+        "name": "SW-A1-p4",
+        "node": "SW-A1",
+        "peer": "RDC-1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -70
+          }
+        ]
+      },
+      {
+        "name": "SW-A1-p1",
+        "node": "SW-A1",
+        "peer": "SW-A2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -70
+          }
+        ]
+      },
+      {
+        "name": "SW-A2-p2",
+        "node": "SW-A2",
+        "peer": "ACT-AL",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "SW-A2-p6",
+        "node": "SW-A2",
+        "peer": "ACT-AR",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "SW-A2-p5",
+        "node": "SW-A2",
+        "peer": "ACT-EL",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "SW-A2-p1",
+        "node": "SW-A2",
+        "peer": "ACT-RU",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "SW-A2-p7",
+        "node": "SW-A2",
+        "peer": "EEC-1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "SW-A2-p4",
+        "node": "SW-A2",
+        "peer": "RDC-3",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -70
+          }
+        ]
+      },
+      {
+        "name": "SW-A2-p3",
+        "node": "SW-A2",
+        "peer": "SW-A1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -134
+          }
+        ]
+      },
+      {
+        "name": "SW-B1-p2",
+        "node": "SW-B1",
+        "peer": "COM-2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -381
+          }
+        ]
+      },
+      {
+        "name": "SW-B1-p5",
+        "node": "SW-B1",
+        "peer": "DU-2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -356
+          }
+        ]
+      },
+      {
+        "name": "SW-B1-p7",
+        "node": "SW-B1",
+        "peer": "FCC-1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -70
+          }
+        ]
+      },
+      {
+        "name": "SW-B1-p3",
+        "node": "SW-B1",
+        "peer": "FCC-2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -134
+          }
+        ]
+      },
+      {
+        "name": "SW-B1-p6",
+        "node": "SW-B1",
+        "peer": "RDC-2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -70
+          }
+        ]
+      },
+      {
+        "name": "SW-B1-p10",
+        "node": "SW-B1",
+        "peer": "SRV-1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -381
+          }
+        ]
+      },
+      {
+        "name": "SW-B1-p9",
+        "node": "SW-B1",
+        "peer": "SW-B2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -70
+          }
+        ]
+      },
+      {
+        "name": "SW-B2-p0",
+        "node": "SW-B2",
+        "peer": "ACT-AL",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "SW-B2-p4",
+        "node": "SW-B2",
+        "peer": "ACT-AR",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "SW-B2-p1",
+        "node": "SW-B2",
+        "peer": "ACT-EL",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "SW-B2-p5",
+        "node": "SW-B2",
+        "peer": "ACT-RU",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "SW-B2-p3",
+        "node": "SW-B2",
+        "peer": "EEC-2",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -38
+          }
+        ]
+      },
+      {
+        "name": "SW-B2-p2",
+        "node": "SW-B2",
+        "peer": "PL-1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -70
+          }
+        ]
+      },
+      {
+        "name": "SW-B2-p6",
+        "node": "SW-B2",
+        "peer": "RDC-4",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 75000,
+            "sendSlopeKbps": -25000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -70
+          }
+        ]
+      },
+      {
+        "name": "SW-B2-p11",
+        "node": "SW-B2",
+        "peer": "SW-B1",
+        "gateOpenShare": 1,
+        "queues": [
+          {
+            "pcp": 7,
+            "idleSlopeKbps": 750000,
+            "sendSlopeKbps": -250000,
+            "hiCreditBytes": 1157,
+            "loCreditBytes": -381
+          }
+        ]
+      }
+    ],
+    "talkerQueues": {
+      "note": "Each of these streams sends messages of several frames. It needs a queue of its own in its talker that hands the frames over to the queue of its priority one by one, by the idle slope given here. Nothing else in this file sets that up: configure it in the device, or let the application send the frames this far apart. The worst-case values depend on it.",
+      "streams": [
+        {
+          "stream": "S15",
+          "port": "FCC-1-p0",
+          "framesPerMessage": 4,
+          "idleSlopeKbps": 6816,
+          "spacingNs": 1666666
+        },
+        {
+          "stream": "S39",
+          "port": "FCC-2-p2",
+          "framesPerMessage": 4,
+          "idleSlopeKbps": 6816,
+          "spacingNs": 1666666
+        },
+        {
+          "stream": "S49",
+          "port": "PL-1-p0",
+          "framesPerMessage": 16,
+          "idleSlopeKbps": 18240,
+          "spacingNs": 666666
+        },
+        {
+          "stream": "S50",
+          "port": "PL-1-p0",
+          "framesPerMessage": 16,
+          "idleSlopeKbps": 18240,
+          "spacingNs": 666666
+        },
+        {
+          "stream": "S51",
+          "port": "PL-1-p0",
+          "framesPerMessage": 16,
+          "idleSlopeKbps": 18240,
+          "spacingNs": 666666
+        },
+        {
+          "stream": "S52",
+          "port": "PL-1-p0",
+          "framesPerMessage": 16,
+          "idleSlopeKbps": 18240,
+          "spacingNs": 666666
+        },
+        {
+          "stream": "S53",
+          "port": "PL-1-p0",
+          "framesPerMessage": 12,
+          "idleSlopeKbps": 13376,
+          "spacingNs": 909090
+        },
+        {
+          "stream": "S54",
+          "port": "SRV-1-p0",
+          "framesPerMessage": 12,
+          "idleSlopeKbps": 13376,
+          "spacingNs": 909090
+        },
+        {
+          "stream": "S56",
+          "port": "SRV-1-p0",
+          "framesPerMessage": 4,
+          "idleSlopeKbps": 6816,
+          "spacingNs": 1666666
+        }
+      ]
+    }
+  }
+}

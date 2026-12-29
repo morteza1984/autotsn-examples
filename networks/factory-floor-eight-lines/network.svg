@@ -1,0 +1,683 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-90 110 5710 4830" font-family="ui-monospace, monospace" font-size="20">
+<rect x="-90" y="110" width="5710" height="4830" rx="24" fill="#090e1a"/>
+<g stroke="#6f8dff" stroke-opacity="0.55" stroke-width="4">
+<line x1="2330" y1="560" x2="2090" y2="640"/>
+<line x1="2330" y1="730" x2="2090" y2="640"/>
+<line x1="2090" y1="470" x2="2090" y2="640"/>
+<line x1="2090" y1="820" x2="2090" y2="640"/>
+<line x1="1840" y1="320" x2="1670" y2="380"/>
+<line x1="1670" y1="180" x2="1670" y2="380"/>
+<line x1="1500" y1="320" x2="1670" y2="380"/>
+<line x1="1340" y1="320" x2="1170" y2="380"/>
+<line x1="1225" y1="180" x2="1170" y2="380"/>
+<line x1="1115" y1="180" x2="1170" y2="380"/>
+<line x1="1000" y1="320" x2="1170" y2="380"/>
+<line x1="840" y1="320" x2="670" y2="380"/>
+<line x1="725" y1="180" x2="670" y2="380"/>
+<line x1="615" y1="180" x2="670" y2="380"/>
+<line x1="500" y1="320" x2="670" y2="380"/>
+<line x1="340" y1="320" x2="170" y2="380"/>
+<line x1="225" y1="180" x2="170" y2="380"/>
+<line x1="115" y1="180" x2="170" y2="380"/>
+<line x1="0" y1="320" x2="170" y2="380"/>
+<line x1="340" y1="960" x2="170" y2="900"/>
+<line x1="225" y1="1100" x2="170" y2="900"/>
+<line x1="115" y1="1100" x2="170" y2="900"/>
+<line x1="0" y1="960" x2="170" y2="900"/>
+<line x1="840" y1="960" x2="670" y2="900"/>
+<line x1="725" y1="1100" x2="670" y2="900"/>
+<line x1="615" y1="1100" x2="670" y2="900"/>
+<line x1="500" y1="960" x2="670" y2="900"/>
+<line x1="1340" y1="960" x2="1170" y2="900"/>
+<line x1="1170" y1="1100" x2="1170" y2="900"/>
+<line x1="1000" y1="960" x2="1170" y2="900"/>
+<line x1="1840" y1="960" x2="1670" y2="900"/>
+<line x1="1670" y1="1100" x2="1670" y2="900"/>
+<line x1="1500" y1="960" x2="1670" y2="900"/>
+<line x1="2090" y1="640" x2="1670" y2="380"/>
+<line x1="1670" y1="380" x2="1170" y2="380"/>
+<line x1="1170" y1="380" x2="670" y2="380"/>
+<line x1="670" y1="380" x2="170" y2="380"/>
+<line x1="170" y1="380" x2="170" y2="900"/>
+<line x1="170" y1="900" x2="670" y2="900"/>
+<line x1="670" y1="900" x2="1170" y2="900"/>
+<line x1="1170" y1="900" x2="1670" y2="900"/>
+<line x1="1670" y1="900" x2="2090" y2="640"/>
+<line x1="3200" y1="560" x2="3440" y2="640"/>
+<line x1="3200" y1="730" x2="3440" y2="640"/>
+<line x1="3440" y1="470" x2="3440" y2="640"/>
+<line x1="3440" y1="820" x2="3440" y2="640"/>
+<line x1="3690" y1="320" x2="3860" y2="380"/>
+<line x1="3860" y1="180" x2="3860" y2="380"/>
+<line x1="4030" y1="320" x2="3860" y2="380"/>
+<line x1="4190" y1="320" x2="4360" y2="380"/>
+<line x1="4305" y1="180" x2="4360" y2="380"/>
+<line x1="4415" y1="180" x2="4360" y2="380"/>
+<line x1="4530" y1="320" x2="4360" y2="380"/>
+<line x1="4690" y1="320" x2="4860" y2="380"/>
+<line x1="4805" y1="180" x2="4860" y2="380"/>
+<line x1="4915" y1="180" x2="4860" y2="380"/>
+<line x1="5030" y1="320" x2="4860" y2="380"/>
+<line x1="5190" y1="320" x2="5360" y2="380"/>
+<line x1="5305" y1="180" x2="5360" y2="380"/>
+<line x1="5415" y1="180" x2="5360" y2="380"/>
+<line x1="5530" y1="320" x2="5360" y2="380"/>
+<line x1="5190" y1="960" x2="5360" y2="900"/>
+<line x1="5305" y1="1100" x2="5360" y2="900"/>
+<line x1="5415" y1="1100" x2="5360" y2="900"/>
+<line x1="5530" y1="960" x2="5360" y2="900"/>
+<line x1="4690" y1="960" x2="4860" y2="900"/>
+<line x1="4805" y1="1100" x2="4860" y2="900"/>
+<line x1="4915" y1="1100" x2="4860" y2="900"/>
+<line x1="5030" y1="960" x2="4860" y2="900"/>
+<line x1="4190" y1="960" x2="4360" y2="900"/>
+<line x1="4360" y1="1100" x2="4360" y2="900"/>
+<line x1="4530" y1="960" x2="4360" y2="900"/>
+<line x1="3690" y1="960" x2="3860" y2="900"/>
+<line x1="3860" y1="1100" x2="3860" y2="900"/>
+<line x1="4030" y1="960" x2="3860" y2="900"/>
+<line x1="3440" y1="640" x2="3860" y2="380"/>
+<line x1="3860" y1="380" x2="4360" y2="380"/>
+<line x1="4360" y1="380" x2="4860" y2="380"/>
+<line x1="4860" y1="380" x2="5360" y2="380"/>
+<line x1="5360" y1="380" x2="5360" y2="900"/>
+<line x1="5360" y1="900" x2="4860" y2="900"/>
+<line x1="4860" y1="900" x2="4360" y2="900"/>
+<line x1="4360" y1="900" x2="3860" y2="900"/>
+<line x1="3860" y1="900" x2="3440" y2="640"/>
+<line x1="2330" y1="1810" x2="2090" y2="1890"/>
+<line x1="2330" y1="1980" x2="2090" y2="1890"/>
+<line x1="2090" y1="1720" x2="2090" y2="1890"/>
+<line x1="2090" y1="2070" x2="2090" y2="1890"/>
+<line x1="1840" y1="1570" x2="1670" y2="1630"/>
+<line x1="1670" y1="1430" x2="1670" y2="1630"/>
+<line x1="1500" y1="1570" x2="1670" y2="1630"/>
+<line x1="1340" y1="1570" x2="1170" y2="1630"/>
+<line x1="1170" y1="1430" x2="1170" y2="1630"/>
+<line x1="1000" y1="1570" x2="1170" y2="1630"/>
+<line x1="840" y1="1570" x2="670" y2="1630"/>
+<line x1="670" y1="1430" x2="670" y2="1630"/>
+<line x1="500" y1="1570" x2="670" y2="1630"/>
+<line x1="340" y1="1570" x2="170" y2="1630"/>
+<line x1="225" y1="1430" x2="170" y2="1630"/>
+<line x1="115" y1="1430" x2="170" y2="1630"/>
+<line x1="0" y1="1570" x2="170" y2="1630"/>
+<line x1="340" y1="2210" x2="170" y2="2150"/>
+<line x1="170" y1="2350" x2="170" y2="2150"/>
+<line x1="0" y1="2210" x2="170" y2="2150"/>
+<line x1="840" y1="2210" x2="670" y2="2150"/>
+<line x1="670" y1="2350" x2="670" y2="2150"/>
+<line x1="500" y1="2210" x2="670" y2="2150"/>
+<line x1="1340" y1="2210" x2="1170" y2="2150"/>
+<line x1="1170" y1="2350" x2="1170" y2="2150"/>
+<line x1="1000" y1="2210" x2="1170" y2="2150"/>
+<line x1="1840" y1="2210" x2="1670" y2="2150"/>
+<line x1="1670" y1="2350" x2="1670" y2="2150"/>
+<line x1="1500" y1="2210" x2="1670" y2="2150"/>
+<line x1="2090" y1="1890" x2="1670" y2="1630"/>
+<line x1="1670" y1="1630" x2="1170" y2="1630"/>
+<line x1="1170" y1="1630" x2="670" y2="1630"/>
+<line x1="670" y1="1630" x2="170" y2="1630"/>
+<line x1="170" y1="1630" x2="170" y2="2150"/>
+<line x1="170" y1="2150" x2="670" y2="2150"/>
+<line x1="670" y1="2150" x2="1170" y2="2150"/>
+<line x1="1170" y1="2150" x2="1670" y2="2150"/>
+<line x1="1670" y1="2150" x2="2090" y2="1890"/>
+<line x1="3200" y1="1810" x2="3440" y2="1890"/>
+<line x1="3200" y1="1980" x2="3440" y2="1890"/>
+<line x1="3440" y1="1720" x2="3440" y2="1890"/>
+<line x1="3440" y1="2070" x2="3440" y2="1890"/>
+<line x1="3690" y1="1570" x2="3860" y2="1630"/>
+<line x1="3860" y1="1430" x2="3860" y2="1630"/>
+<line x1="4030" y1="1570" x2="3860" y2="1630"/>
+<line x1="4190" y1="1570" x2="4360" y2="1630"/>
+<line x1="4360" y1="1430" x2="4360" y2="1630"/>
+<line x1="4530" y1="1570" x2="4360" y2="1630"/>
+<line x1="4690" y1="1570" x2="4860" y2="1630"/>
+<line x1="4860" y1="1430" x2="4860" y2="1630"/>
+<line x1="5030" y1="1570" x2="4860" y2="1630"/>
+<line x1="5190" y1="1570" x2="5360" y2="1630"/>
+<line x1="5305" y1="1430" x2="5360" y2="1630"/>
+<line x1="5415" y1="1430" x2="5360" y2="1630"/>
+<line x1="5530" y1="1570" x2="5360" y2="1630"/>
+<line x1="5190" y1="2210" x2="5360" y2="2150"/>
+<line x1="5360" y1="2350" x2="5360" y2="2150"/>
+<line x1="5530" y1="2210" x2="5360" y2="2150"/>
+<line x1="4690" y1="2210" x2="4860" y2="2150"/>
+<line x1="4805" y1="2350" x2="4860" y2="2150"/>
+<line x1="4915" y1="2350" x2="4860" y2="2150"/>
+<line x1="5030" y1="2210" x2="4860" y2="2150"/>
+<line x1="4190" y1="2210" x2="4360" y2="2150"/>
+<line x1="4360" y1="2350" x2="4360" y2="2150"/>
+<line x1="4530" y1="2210" x2="4360" y2="2150"/>
+<line x1="3690" y1="2210" x2="3860" y2="2150"/>
+<line x1="3860" y1="2350" x2="3860" y2="2150"/>
+<line x1="4030" y1="2210" x2="3860" y2="2150"/>
+<line x1="3440" y1="1890" x2="3860" y2="1630"/>
+<line x1="3860" y1="1630" x2="4360" y2="1630"/>
+<line x1="4360" y1="1630" x2="4860" y2="1630"/>
+<line x1="4860" y1="1630" x2="5360" y2="1630"/>
+<line x1="5360" y1="1630" x2="5360" y2="2150"/>
+<line x1="5360" y1="2150" x2="4860" y2="2150"/>
+<line x1="4860" y1="2150" x2="4360" y2="2150"/>
+<line x1="4360" y1="2150" x2="3860" y2="2150"/>
+<line x1="3860" y1="2150" x2="3440" y2="1890"/>
+<line x1="2330" y1="3060" x2="2090" y2="3140"/>
+<line x1="2330" y1="3230" x2="2090" y2="3140"/>
+<line x1="2090" y1="2970" x2="2090" y2="3140"/>
+<line x1="2090" y1="3320" x2="2090" y2="3140"/>
+<line x1="1840" y1="2820" x2="1670" y2="2880"/>
+<line x1="1670" y1="2680" x2="1670" y2="2880"/>
+<line x1="1500" y1="2820" x2="1670" y2="2880"/>
+<line x1="1340" y1="2820" x2="1170" y2="2880"/>
+<line x1="1225" y1="2680" x2="1170" y2="2880"/>
+<line x1="1115" y1="2680" x2="1170" y2="2880"/>
+<line x1="1000" y1="2820" x2="1170" y2="2880"/>
+<line x1="840" y1="2820" x2="670" y2="2880"/>
+<line x1="725" y1="2680" x2="670" y2="2880"/>
+<line x1="615" y1="2680" x2="670" y2="2880"/>
+<line x1="500" y1="2820" x2="670" y2="2880"/>
+<line x1="340" y1="2820" x2="170" y2="2880"/>
+<line x1="170" y1="2680" x2="170" y2="2880"/>
+<line x1="0" y1="2820" x2="170" y2="2880"/>
+<line x1="340" y1="3460" x2="170" y2="3400"/>
+<line x1="225" y1="3600" x2="170" y2="3400"/>
+<line x1="115" y1="3600" x2="170" y2="3400"/>
+<line x1="0" y1="3460" x2="170" y2="3400"/>
+<line x1="840" y1="3460" x2="670" y2="3400"/>
+<line x1="725" y1="3600" x2="670" y2="3400"/>
+<line x1="615" y1="3600" x2="670" y2="3400"/>
+<line x1="500" y1="3460" x2="670" y2="3400"/>
+<line x1="1340" y1="3460" x2="1170" y2="3400"/>
+<line x1="1170" y1="3600" x2="1170" y2="3400"/>
+<line x1="1000" y1="3460" x2="1170" y2="3400"/>
+<line x1="1840" y1="3460" x2="1670" y2="3400"/>
+<line x1="1670" y1="3600" x2="1670" y2="3400"/>
+<line x1="1500" y1="3460" x2="1670" y2="3400"/>
+<line x1="2090" y1="3140" x2="1670" y2="2880"/>
+<line x1="1670" y1="2880" x2="1170" y2="2880"/>
+<line x1="1170" y1="2880" x2="670" y2="2880"/>
+<line x1="670" y1="2880" x2="170" y2="2880"/>
+<line x1="170" y1="2880" x2="170" y2="3400"/>
+<line x1="170" y1="3400" x2="670" y2="3400"/>
+<line x1="670" y1="3400" x2="1170" y2="3400"/>
+<line x1="1170" y1="3400" x2="1670" y2="3400"/>
+<line x1="1670" y1="3400" x2="2090" y2="3140"/>
+<line x1="3200" y1="3060" x2="3440" y2="3140"/>
+<line x1="3200" y1="3230" x2="3440" y2="3140"/>
+<line x1="3440" y1="2970" x2="3440" y2="3140"/>
+<line x1="3440" y1="3320" x2="3440" y2="3140"/>
+<line x1="3690" y1="2820" x2="3860" y2="2880"/>
+<line x1="3860" y1="2680" x2="3860" y2="2880"/>
+<line x1="4030" y1="2820" x2="3860" y2="2880"/>
+<line x1="4190" y1="2820" x2="4360" y2="2880"/>
+<line x1="4305" y1="2680" x2="4360" y2="2880"/>
+<line x1="4415" y1="2680" x2="4360" y2="2880"/>
+<line x1="4530" y1="2820" x2="4360" y2="2880"/>
+<line x1="4690" y1="2820" x2="4860" y2="2880"/>
+<line x1="4805" y1="2680" x2="4860" y2="2880"/>
+<line x1="4915" y1="2680" x2="4860" y2="2880"/>
+<line x1="5030" y1="2820" x2="4860" y2="2880"/>
+<line x1="5190" y1="2820" x2="5360" y2="2880"/>
+<line x1="5305" y1="2680" x2="5360" y2="2880"/>
+<line x1="5415" y1="2680" x2="5360" y2="2880"/>
+<line x1="5530" y1="2820" x2="5360" y2="2880"/>
+<line x1="5190" y1="3460" x2="5360" y2="3400"/>
+<line x1="5305" y1="3600" x2="5360" y2="3400"/>
+<line x1="5415" y1="3600" x2="5360" y2="3400"/>
+<line x1="5530" y1="3460" x2="5360" y2="3400"/>
+<line x1="4690" y1="3460" x2="4860" y2="3400"/>
+<line x1="4860" y1="3600" x2="4860" y2="3400"/>
+<line x1="5030" y1="3460" x2="4860" y2="3400"/>
+<line x1="4190" y1="3460" x2="4360" y2="3400"/>
+<line x1="4305" y1="3600" x2="4360" y2="3400"/>
+<line x1="4415" y1="3600" x2="4360" y2="3400"/>
+<line x1="4530" y1="3460" x2="4360" y2="3400"/>
+<line x1="3690" y1="3460" x2="3860" y2="3400"/>
+<line x1="3860" y1="3600" x2="3860" y2="3400"/>
+<line x1="4030" y1="3460" x2="3860" y2="3400"/>
+<line x1="3440" y1="3140" x2="3860" y2="2880"/>
+<line x1="3860" y1="2880" x2="4360" y2="2880"/>
+<line x1="4360" y1="2880" x2="4860" y2="2880"/>
+<line x1="4860" y1="2880" x2="5360" y2="2880"/>
+<line x1="5360" y1="2880" x2="5360" y2="3400"/>
+<line x1="5360" y1="3400" x2="4860" y2="3400"/>
+<line x1="4860" y1="3400" x2="4360" y2="3400"/>
+<line x1="4360" y1="3400" x2="3860" y2="3400"/>
+<line x1="3860" y1="3400" x2="3440" y2="3140"/>
+<line x1="2330" y1="4310" x2="2090" y2="4390"/>
+<line x1="2330" y1="4480" x2="2090" y2="4390"/>
+<line x1="2090" y1="4220" x2="2090" y2="4390"/>
+<line x1="2090" y1="4570" x2="2090" y2="4390"/>
+<line x1="1840" y1="4070" x2="1670" y2="4130"/>
+<line x1="1670" y1="3930" x2="1670" y2="4130"/>
+<line x1="1500" y1="4070" x2="1670" y2="4130"/>
+<line x1="1340" y1="4070" x2="1170" y2="4130"/>
+<line x1="1225" y1="3930" x2="1170" y2="4130"/>
+<line x1="1115" y1="3930" x2="1170" y2="4130"/>
+<line x1="1000" y1="4070" x2="1170" y2="4130"/>
+<line x1="840" y1="4070" x2="670" y2="4130"/>
+<line x1="670" y1="3930" x2="670" y2="4130"/>
+<line x1="500" y1="4070" x2="670" y2="4130"/>
+<line x1="340" y1="4070" x2="170" y2="4130"/>
+<line x1="225" y1="3930" x2="170" y2="4130"/>
+<line x1="115" y1="3930" x2="170" y2="4130"/>
+<line x1="0" y1="4070" x2="170" y2="4130"/>
+<line x1="340" y1="4710" x2="170" y2="4650"/>
+<line x1="170" y1="4850" x2="170" y2="4650"/>
+<line x1="0" y1="4710" x2="170" y2="4650"/>
+<line x1="840" y1="4710" x2="670" y2="4650"/>
+<line x1="670" y1="4850" x2="670" y2="4650"/>
+<line x1="500" y1="4710" x2="670" y2="4650"/>
+<line x1="1340" y1="4710" x2="1170" y2="4650"/>
+<line x1="1225" y1="4850" x2="1170" y2="4650"/>
+<line x1="1115" y1="4850" x2="1170" y2="4650"/>
+<line x1="1000" y1="4710" x2="1170" y2="4650"/>
+<line x1="1840" y1="4710" x2="1670" y2="4650"/>
+<line x1="1670" y1="4850" x2="1670" y2="4650"/>
+<line x1="1500" y1="4710" x2="1670" y2="4650"/>
+<line x1="2090" y1="4390" x2="1670" y2="4130"/>
+<line x1="1670" y1="4130" x2="1170" y2="4130"/>
+<line x1="1170" y1="4130" x2="670" y2="4130"/>
+<line x1="670" y1="4130" x2="170" y2="4130"/>
+<line x1="170" y1="4130" x2="170" y2="4650"/>
+<line x1="170" y1="4650" x2="670" y2="4650"/>
+<line x1="670" y1="4650" x2="1170" y2="4650"/>
+<line x1="1170" y1="4650" x2="1670" y2="4650"/>
+<line x1="1670" y1="4650" x2="2090" y2="4390"/>
+<line x1="3200" y1="4310" x2="3440" y2="4390"/>
+<line x1="3200" y1="4480" x2="3440" y2="4390"/>
+<line x1="3440" y1="4220" x2="3440" y2="4390"/>
+<line x1="3440" y1="4570" x2="3440" y2="4390"/>
+<line x1="3690" y1="4070" x2="3860" y2="4130"/>
+<line x1="3860" y1="3930" x2="3860" y2="4130"/>
+<line x1="4030" y1="4070" x2="3860" y2="4130"/>
+<line x1="4190" y1="4070" x2="4360" y2="4130"/>
+<line x1="4305" y1="3930" x2="4360" y2="4130"/>
+<line x1="4415" y1="3930" x2="4360" y2="4130"/>
+<line x1="4530" y1="4070" x2="4360" y2="4130"/>
+<line x1="4690" y1="4070" x2="4860" y2="4130"/>
+<line x1="4860" y1="3930" x2="4860" y2="4130"/>
+<line x1="5030" y1="4070" x2="4860" y2="4130"/>
+<line x1="5190" y1="4070" x2="5360" y2="4130"/>
+<line x1="5360" y1="3930" x2="5360" y2="4130"/>
+<line x1="5530" y1="4070" x2="5360" y2="4130"/>
+<line x1="5190" y1="4710" x2="5360" y2="4650"/>
+<line x1="5305" y1="4850" x2="5360" y2="4650"/>
+<line x1="5415" y1="4850" x2="5360" y2="4650"/>
+<line x1="5530" y1="4710" x2="5360" y2="4650"/>
+<line x1="4690" y1="4710" x2="4860" y2="4650"/>
+<line x1="4860" y1="4850" x2="4860" y2="4650"/>
+<line x1="5030" y1="4710" x2="4860" y2="4650"/>
+<line x1="4190" y1="4710" x2="4360" y2="4650"/>
+<line x1="4360" y1="4850" x2="4360" y2="4650"/>
+<line x1="4530" y1="4710" x2="4360" y2="4650"/>
+<line x1="3690" y1="4710" x2="3860" y2="4650"/>
+<line x1="3860" y1="4850" x2="3860" y2="4650"/>
+<line x1="4030" y1="4710" x2="3860" y2="4650"/>
+<line x1="3440" y1="4390" x2="3860" y2="4130"/>
+<line x1="3860" y1="4130" x2="4360" y2="4130"/>
+<line x1="4360" y1="4130" x2="4860" y2="4130"/>
+<line x1="4860" y1="4130" x2="5360" y2="4130"/>
+<line x1="5360" y1="4130" x2="5360" y2="4650"/>
+<line x1="5360" y1="4650" x2="4860" y2="4650"/>
+<line x1="4860" y1="4650" x2="4360" y2="4650"/>
+<line x1="4360" y1="4650" x2="3860" y2="4650"/>
+<line x1="3860" y1="4650" x2="3440" y2="4390"/>
+<line x1="2090" y1="640" x2="2610" y2="640"/>
+<line x1="2610" y1="640" x2="2970" y2="640"/>
+<line x1="2970" y1="640" x2="3440" y2="640"/>
+<line x1="2610" y1="640" x2="2610" y2="1890"/>
+<line x1="2970" y1="640" x2="2970" y2="1890"/>
+<line x1="2090" y1="1890" x2="2610" y2="1890"/>
+<line x1="2610" y1="1890" x2="2970" y2="1890"/>
+<line x1="2970" y1="1890" x2="3440" y2="1890"/>
+<line x1="2610" y1="1890" x2="2610" y2="3140"/>
+<line x1="2970" y1="1890" x2="2970" y2="3140"/>
+<line x1="2090" y1="3140" x2="2610" y2="3140"/>
+<line x1="2610" y1="3140" x2="2970" y2="3140"/>
+<line x1="2970" y1="3140" x2="3440" y2="3140"/>
+<line x1="2610" y1="3140" x2="2610" y2="4390"/>
+<line x1="2970" y1="3140" x2="2970" y2="4390"/>
+<line x1="2090" y1="4390" x2="2610" y2="4390"/>
+<line x1="2610" y1="4390" x2="2970" y2="4390"/>
+<line x1="2970" y1="4390" x2="3440" y2="4390"/>
+<line x1="2610" y1="330" x2="2610" y2="640"/>
+<line x1="2970" y1="330" x2="2970" y2="640"/>
+</g>
+<g fill="#101a2e" stroke-width="4">
+<rect x="2068" y="618" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="2330" cy="560" r="18" stroke="#e8edf6"/>
+<circle cx="2330" cy="730" r="18" stroke="#e8edf6"/>
+<circle cx="2090" cy="470" r="18" stroke="#e8edf6"/>
+<circle cx="2090" cy="820" r="18" stroke="#e8edf6"/>
+<rect x="1648" y="358" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="1840" cy="320" r="18" stroke="#e8edf6"/>
+<circle cx="1670" cy="180" r="18" stroke="#e8edf6"/>
+<circle cx="1500" cy="320" r="18" stroke="#e8edf6"/>
+<rect x="1148" y="358" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="1340" cy="320" r="18" stroke="#e8edf6"/>
+<circle cx="1225" cy="180" r="18" stroke="#e8edf6"/>
+<circle cx="1115" cy="180" r="18" stroke="#e8edf6"/>
+<circle cx="1000" cy="320" r="18" stroke="#e8edf6"/>
+<rect x="648" y="358" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="840" cy="320" r="18" stroke="#e8edf6"/>
+<circle cx="725" cy="180" r="18" stroke="#e8edf6"/>
+<circle cx="615" cy="180" r="18" stroke="#e8edf6"/>
+<circle cx="500" cy="320" r="18" stroke="#e8edf6"/>
+<rect x="148" y="358" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="340" cy="320" r="18" stroke="#e8edf6"/>
+<circle cx="225" cy="180" r="18" stroke="#e8edf6"/>
+<circle cx="115" cy="180" r="18" stroke="#e8edf6"/>
+<circle cx="0" cy="320" r="18" stroke="#e8edf6"/>
+<rect x="148" y="878" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="340" cy="960" r="18" stroke="#e8edf6"/>
+<circle cx="225" cy="1100" r="18" stroke="#e8edf6"/>
+<circle cx="115" cy="1100" r="18" stroke="#e8edf6"/>
+<circle cx="0" cy="960" r="18" stroke="#e8edf6"/>
+<rect x="648" y="878" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="840" cy="960" r="18" stroke="#e8edf6"/>
+<circle cx="725" cy="1100" r="18" stroke="#e8edf6"/>
+<circle cx="615" cy="1100" r="18" stroke="#e8edf6"/>
+<circle cx="500" cy="960" r="18" stroke="#e8edf6"/>
+<rect x="1148" y="878" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="1340" cy="960" r="18" stroke="#e8edf6"/>
+<circle cx="1170" cy="1100" r="18" stroke="#e8edf6"/>
+<circle cx="1000" cy="960" r="18" stroke="#e8edf6"/>
+<rect x="1648" y="878" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="1840" cy="960" r="18" stroke="#e8edf6"/>
+<circle cx="1670" cy="1100" r="18" stroke="#e8edf6"/>
+<circle cx="1500" cy="960" r="18" stroke="#e8edf6"/>
+<rect x="3418" y="618" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="3200" cy="560" r="18" stroke="#e8edf6"/>
+<circle cx="3200" cy="730" r="18" stroke="#e8edf6"/>
+<circle cx="3440" cy="470" r="18" stroke="#e8edf6"/>
+<circle cx="3440" cy="820" r="18" stroke="#e8edf6"/>
+<rect x="3838" y="358" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="3690" cy="320" r="18" stroke="#e8edf6"/>
+<circle cx="3860" cy="180" r="18" stroke="#e8edf6"/>
+<circle cx="4030" cy="320" r="18" stroke="#e8edf6"/>
+<rect x="4338" y="358" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="4190" cy="320" r="18" stroke="#e8edf6"/>
+<circle cx="4305" cy="180" r="18" stroke="#e8edf6"/>
+<circle cx="4415" cy="180" r="18" stroke="#e8edf6"/>
+<circle cx="4530" cy="320" r="18" stroke="#e8edf6"/>
+<rect x="4838" y="358" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="4690" cy="320" r="18" stroke="#e8edf6"/>
+<circle cx="4805" cy="180" r="18" stroke="#e8edf6"/>
+<circle cx="4915" cy="180" r="18" stroke="#e8edf6"/>
+<circle cx="5030" cy="320" r="18" stroke="#e8edf6"/>
+<rect x="5338" y="358" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="5190" cy="320" r="18" stroke="#e8edf6"/>
+<circle cx="5305" cy="180" r="18" stroke="#e8edf6"/>
+<circle cx="5415" cy="180" r="18" stroke="#e8edf6"/>
+<circle cx="5530" cy="320" r="18" stroke="#e8edf6"/>
+<rect x="5338" y="878" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="5190" cy="960" r="18" stroke="#e8edf6"/>
+<circle cx="5305" cy="1100" r="18" stroke="#e8edf6"/>
+<circle cx="5415" cy="1100" r="18" stroke="#e8edf6"/>
+<circle cx="5530" cy="960" r="18" stroke="#e8edf6"/>
+<rect x="4838" y="878" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="4690" cy="960" r="18" stroke="#e8edf6"/>
+<circle cx="4805" cy="1100" r="18" stroke="#e8edf6"/>
+<circle cx="4915" cy="1100" r="18" stroke="#e8edf6"/>
+<circle cx="5030" cy="960" r="18" stroke="#e8edf6"/>
+<rect x="4338" y="878" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="4190" cy="960" r="18" stroke="#e8edf6"/>
+<circle cx="4360" cy="1100" r="18" stroke="#e8edf6"/>
+<circle cx="4530" cy="960" r="18" stroke="#e8edf6"/>
+<rect x="3838" y="878" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="3690" cy="960" r="18" stroke="#e8edf6"/>
+<circle cx="3860" cy="1100" r="18" stroke="#e8edf6"/>
+<circle cx="4030" cy="960" r="18" stroke="#e8edf6"/>
+<rect x="2068" y="1868" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="2330" cy="1810" r="18" stroke="#e8edf6"/>
+<circle cx="2330" cy="1980" r="18" stroke="#e8edf6"/>
+<circle cx="2090" cy="1720" r="18" stroke="#e8edf6"/>
+<circle cx="2090" cy="2070" r="18" stroke="#e8edf6"/>
+<rect x="1648" y="1608" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="1840" cy="1570" r="18" stroke="#e8edf6"/>
+<circle cx="1670" cy="1430" r="18" stroke="#e8edf6"/>
+<circle cx="1500" cy="1570" r="18" stroke="#e8edf6"/>
+<rect x="1148" y="1608" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="1340" cy="1570" r="18" stroke="#e8edf6"/>
+<circle cx="1170" cy="1430" r="18" stroke="#e8edf6"/>
+<circle cx="1000" cy="1570" r="18" stroke="#e8edf6"/>
+<rect x="648" y="1608" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="840" cy="1570" r="18" stroke="#e8edf6"/>
+<circle cx="670" cy="1430" r="18" stroke="#e8edf6"/>
+<circle cx="500" cy="1570" r="18" stroke="#e8edf6"/>
+<rect x="148" y="1608" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="340" cy="1570" r="18" stroke="#e8edf6"/>
+<circle cx="225" cy="1430" r="18" stroke="#e8edf6"/>
+<circle cx="115" cy="1430" r="18" stroke="#e8edf6"/>
+<circle cx="0" cy="1570" r="18" stroke="#e8edf6"/>
+<rect x="148" y="2128" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="340" cy="2210" r="18" stroke="#e8edf6"/>
+<circle cx="170" cy="2350" r="18" stroke="#e8edf6"/>
+<circle cx="0" cy="2210" r="18" stroke="#e8edf6"/>
+<rect x="648" y="2128" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="840" cy="2210" r="18" stroke="#e8edf6"/>
+<circle cx="670" cy="2350" r="18" stroke="#e8edf6"/>
+<circle cx="500" cy="2210" r="18" stroke="#e8edf6"/>
+<rect x="1148" y="2128" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="1340" cy="2210" r="18" stroke="#e8edf6"/>
+<circle cx="1170" cy="2350" r="18" stroke="#e8edf6"/>
+<circle cx="1000" cy="2210" r="18" stroke="#e8edf6"/>
+<rect x="1648" y="2128" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="1840" cy="2210" r="18" stroke="#e8edf6"/>
+<circle cx="1670" cy="2350" r="18" stroke="#e8edf6"/>
+<circle cx="1500" cy="2210" r="18" stroke="#e8edf6"/>
+<rect x="3418" y="1868" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="3200" cy="1810" r="18" stroke="#e8edf6"/>
+<circle cx="3200" cy="1980" r="18" stroke="#e8edf6"/>
+<circle cx="3440" cy="1720" r="18" stroke="#e8edf6"/>
+<circle cx="3440" cy="2070" r="18" stroke="#e8edf6"/>
+<rect x="3838" y="1608" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="3690" cy="1570" r="18" stroke="#e8edf6"/>
+<circle cx="3860" cy="1430" r="18" stroke="#e8edf6"/>
+<circle cx="4030" cy="1570" r="18" stroke="#e8edf6"/>
+<rect x="4338" y="1608" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="4190" cy="1570" r="18" stroke="#e8edf6"/>
+<circle cx="4360" cy="1430" r="18" stroke="#e8edf6"/>
+<circle cx="4530" cy="1570" r="18" stroke="#e8edf6"/>
+<rect x="4838" y="1608" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="4690" cy="1570" r="18" stroke="#e8edf6"/>
+<circle cx="4860" cy="1430" r="18" stroke="#e8edf6"/>
+<circle cx="5030" cy="1570" r="18" stroke="#e8edf6"/>
+<rect x="5338" y="1608" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="5190" cy="1570" r="18" stroke="#e8edf6"/>
+<circle cx="5305" cy="1430" r="18" stroke="#e8edf6"/>
+<circle cx="5415" cy="1430" r="18" stroke="#e8edf6"/>
+<circle cx="5530" cy="1570" r="18" stroke="#e8edf6"/>
+<rect x="5338" y="2128" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="5190" cy="2210" r="18" stroke="#e8edf6"/>
+<circle cx="5360" cy="2350" r="18" stroke="#e8edf6"/>
+<circle cx="5530" cy="2210" r="18" stroke="#e8edf6"/>
+<rect x="4838" y="2128" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="4690" cy="2210" r="18" stroke="#e8edf6"/>
+<circle cx="4805" cy="2350" r="18" stroke="#e8edf6"/>
+<circle cx="4915" cy="2350" r="18" stroke="#e8edf6"/>
+<circle cx="5030" cy="2210" r="18" stroke="#e8edf6"/>
+<rect x="4338" y="2128" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="4190" cy="2210" r="18" stroke="#e8edf6"/>
+<circle cx="4360" cy="2350" r="18" stroke="#e8edf6"/>
+<circle cx="4530" cy="2210" r="18" stroke="#e8edf6"/>
+<rect x="3838" y="2128" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="3690" cy="2210" r="18" stroke="#e8edf6"/>
+<circle cx="3860" cy="2350" r="18" stroke="#e8edf6"/>
+<circle cx="4030" cy="2210" r="18" stroke="#e8edf6"/>
+<rect x="2068" y="3118" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="2330" cy="3060" r="18" stroke="#e8edf6"/>
+<circle cx="2330" cy="3230" r="18" stroke="#e8edf6"/>
+<circle cx="2090" cy="2970" r="18" stroke="#e8edf6"/>
+<circle cx="2090" cy="3320" r="18" stroke="#e8edf6"/>
+<rect x="1648" y="2858" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="1840" cy="2820" r="18" stroke="#e8edf6"/>
+<circle cx="1670" cy="2680" r="18" stroke="#e8edf6"/>
+<circle cx="1500" cy="2820" r="18" stroke="#e8edf6"/>
+<rect x="1148" y="2858" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="1340" cy="2820" r="18" stroke="#e8edf6"/>
+<circle cx="1225" cy="2680" r="18" stroke="#e8edf6"/>
+<circle cx="1115" cy="2680" r="18" stroke="#e8edf6"/>
+<circle cx="1000" cy="2820" r="18" stroke="#e8edf6"/>
+<rect x="648" y="2858" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="840" cy="2820" r="18" stroke="#e8edf6"/>
+<circle cx="725" cy="2680" r="18" stroke="#e8edf6"/>
+<circle cx="615" cy="2680" r="18" stroke="#e8edf6"/>
+<circle cx="500" cy="2820" r="18" stroke="#e8edf6"/>
+<rect x="148" y="2858" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="340" cy="2820" r="18" stroke="#e8edf6"/>
+<circle cx="170" cy="2680" r="18" stroke="#e8edf6"/>
+<circle cx="0" cy="2820" r="18" stroke="#e8edf6"/>
+<rect x="148" y="3378" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="340" cy="3460" r="18" stroke="#e8edf6"/>
+<circle cx="225" cy="3600" r="18" stroke="#e8edf6"/>
+<circle cx="115" cy="3600" r="18" stroke="#e8edf6"/>
+<circle cx="0" cy="3460" r="18" stroke="#e8edf6"/>
+<rect x="648" y="3378" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="840" cy="3460" r="18" stroke="#e8edf6"/>
+<circle cx="725" cy="3600" r="18" stroke="#e8edf6"/>
+<circle cx="615" cy="3600" r="18" stroke="#e8edf6"/>
+<circle cx="500" cy="3460" r="18" stroke="#e8edf6"/>
+<rect x="1148" y="3378" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="1340" cy="3460" r="18" stroke="#e8edf6"/>
+<circle cx="1170" cy="3600" r="18" stroke="#e8edf6"/>
+<circle cx="1000" cy="3460" r="18" stroke="#e8edf6"/>
+<rect x="1648" y="3378" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="1840" cy="3460" r="18" stroke="#e8edf6"/>
+<circle cx="1670" cy="3600" r="18" stroke="#e8edf6"/>
+<circle cx="1500" cy="3460" r="18" stroke="#e8edf6"/>
+<rect x="3418" y="3118" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="3200" cy="3060" r="18" stroke="#e8edf6"/>
+<circle cx="3200" cy="3230" r="18" stroke="#e8edf6"/>
+<circle cx="3440" cy="2970" r="18" stroke="#e8edf6"/>
+<circle cx="3440" cy="3320" r="18" stroke="#e8edf6"/>
+<rect x="3838" y="2858" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="3690" cy="2820" r="18" stroke="#e8edf6"/>
+<circle cx="3860" cy="2680" r="18" stroke="#e8edf6"/>
+<circle cx="4030" cy="2820" r="18" stroke="#e8edf6"/>
+<rect x="4338" y="2858" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="4190" cy="2820" r="18" stroke="#e8edf6"/>
+<circle cx="4305" cy="2680" r="18" stroke="#e8edf6"/>
+<circle cx="4415" cy="2680" r="18" stroke="#e8edf6"/>
+<circle cx="4530" cy="2820" r="18" stroke="#e8edf6"/>
+<rect x="4838" y="2858" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="4690" cy="2820" r="18" stroke="#e8edf6"/>
+<circle cx="4805" cy="2680" r="18" stroke="#e8edf6"/>
+<circle cx="4915" cy="2680" r="18" stroke="#e8edf6"/>
+<circle cx="5030" cy="2820" r="18" stroke="#e8edf6"/>
+<rect x="5338" y="2858" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="5190" cy="2820" r="18" stroke="#e8edf6"/>
+<circle cx="5305" cy="2680" r="18" stroke="#e8edf6"/>
+<circle cx="5415" cy="2680" r="18" stroke="#e8edf6"/>
+<circle cx="5530" cy="2820" r="18" stroke="#e8edf6"/>
+<rect x="5338" y="3378" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="5190" cy="3460" r="18" stroke="#e8edf6"/>
+<circle cx="5305" cy="3600" r="18" stroke="#e8edf6"/>
+<circle cx="5415" cy="3600" r="18" stroke="#e8edf6"/>
+<circle cx="5530" cy="3460" r="18" stroke="#e8edf6"/>
+<rect x="4838" y="3378" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="4690" cy="3460" r="18" stroke="#e8edf6"/>
+<circle cx="4860" cy="3600" r="18" stroke="#e8edf6"/>
+<circle cx="5030" cy="3460" r="18" stroke="#e8edf6"/>
+<rect x="4338" y="3378" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="4190" cy="3460" r="18" stroke="#e8edf6"/>
+<circle cx="4305" cy="3600" r="18" stroke="#e8edf6"/>
+<circle cx="4415" cy="3600" r="18" stroke="#e8edf6"/>
+<circle cx="4530" cy="3460" r="18" stroke="#e8edf6"/>
+<rect x="3838" y="3378" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="3690" cy="3460" r="18" stroke="#e8edf6"/>
+<circle cx="3860" cy="3600" r="18" stroke="#e8edf6"/>
+<circle cx="4030" cy="3460" r="18" stroke="#e8edf6"/>
+<rect x="2068" y="4368" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="2330" cy="4310" r="18" stroke="#e8edf6"/>
+<circle cx="2330" cy="4480" r="18" stroke="#e8edf6"/>
+<circle cx="2090" cy="4220" r="18" stroke="#e8edf6"/>
+<circle cx="2090" cy="4570" r="18" stroke="#e8edf6"/>
+<rect x="1648" y="4108" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="1840" cy="4070" r="18" stroke="#e8edf6"/>
+<circle cx="1670" cy="3930" r="18" stroke="#e8edf6"/>
+<circle cx="1500" cy="4070" r="18" stroke="#e8edf6"/>
+<rect x="1148" y="4108" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="1340" cy="4070" r="18" stroke="#e8edf6"/>
+<circle cx="1225" cy="3930" r="18" stroke="#e8edf6"/>
+<circle cx="1115" cy="3930" r="18" stroke="#e8edf6"/>
+<circle cx="1000" cy="4070" r="18" stroke="#e8edf6"/>
+<rect x="648" y="4108" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="840" cy="4070" r="18" stroke="#e8edf6"/>
+<circle cx="670" cy="3930" r="18" stroke="#e8edf6"/>
+<circle cx="500" cy="4070" r="18" stroke="#e8edf6"/>
+<rect x="148" y="4108" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="340" cy="4070" r="18" stroke="#e8edf6"/>
+<circle cx="225" cy="3930" r="18" stroke="#e8edf6"/>
+<circle cx="115" cy="3930" r="18" stroke="#e8edf6"/>
+<circle cx="0" cy="4070" r="18" stroke="#e8edf6"/>
+<rect x="148" y="4628" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="340" cy="4710" r="18" stroke="#e8edf6"/>
+<circle cx="170" cy="4850" r="18" stroke="#e8edf6"/>
+<circle cx="0" cy="4710" r="18" stroke="#e8edf6"/>
+<rect x="648" y="4628" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="840" cy="4710" r="18" stroke="#e8edf6"/>
+<circle cx="670" cy="4850" r="18" stroke="#e8edf6"/>
+<circle cx="500" cy="4710" r="18" stroke="#e8edf6"/>
+<rect x="1148" y="4628" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="1340" cy="4710" r="18" stroke="#e8edf6"/>
+<circle cx="1225" cy="4850" r="18" stroke="#e8edf6"/>
+<circle cx="1115" cy="4850" r="18" stroke="#e8edf6"/>
+<circle cx="1000" cy="4710" r="18" stroke="#e8edf6"/>
+<rect x="1648" y="4628" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="1840" cy="4710" r="18" stroke="#e8edf6"/>
+<circle cx="1670" cy="4850" r="18" stroke="#e8edf6"/>
+<circle cx="1500" cy="4710" r="18" stroke="#e8edf6"/>
+<rect x="3418" y="4368" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="3200" cy="4310" r="18" stroke="#e8edf6"/>
+<circle cx="3200" cy="4480" r="18" stroke="#e8edf6"/>
+<circle cx="3440" cy="4220" r="18" stroke="#e8edf6"/>
+<circle cx="3440" cy="4570" r="18" stroke="#e8edf6"/>
+<rect x="3838" y="4108" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="3690" cy="4070" r="18" stroke="#e8edf6"/>
+<circle cx="3860" cy="3930" r="18" stroke="#e8edf6"/>
+<circle cx="4030" cy="4070" r="18" stroke="#e8edf6"/>
+<rect x="4338" y="4108" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="4190" cy="4070" r="18" stroke="#e8edf6"/>
+<circle cx="4305" cy="3930" r="18" stroke="#e8edf6"/>
+<circle cx="4415" cy="3930" r="18" stroke="#e8edf6"/>
+<circle cx="4530" cy="4070" r="18" stroke="#e8edf6"/>
+<rect x="4838" y="4108" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="4690" cy="4070" r="18" stroke="#e8edf6"/>
+<circle cx="4860" cy="3930" r="18" stroke="#e8edf6"/>
+<circle cx="5030" cy="4070" r="18" stroke="#e8edf6"/>
+<rect x="5338" y="4108" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="5190" cy="4070" r="18" stroke="#e8edf6"/>
+<circle cx="5360" cy="3930" r="18" stroke="#e8edf6"/>
+<circle cx="5530" cy="4070" r="18" stroke="#e8edf6"/>
+<rect x="5338" y="4628" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="5190" cy="4710" r="18" stroke="#e8edf6"/>
+<circle cx="5305" cy="4850" r="18" stroke="#e8edf6"/>
+<circle cx="5415" cy="4850" r="18" stroke="#e8edf6"/>
+<circle cx="5530" cy="4710" r="18" stroke="#e8edf6"/>
+<rect x="4838" y="4628" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="4690" cy="4710" r="18" stroke="#e8edf6"/>
+<circle cx="4860" cy="4850" r="18" stroke="#e8edf6"/>
+<circle cx="5030" cy="4710" r="18" stroke="#e8edf6"/>
+<rect x="4338" y="4628" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="4190" cy="4710" r="18" stroke="#e8edf6"/>
+<circle cx="4360" cy="4850" r="18" stroke="#e8edf6"/>
+<circle cx="4530" cy="4710" r="18" stroke="#e8edf6"/>
+<rect x="3838" y="4628" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="3690" cy="4710" r="18" stroke="#e8edf6"/>
+<circle cx="3860" cy="4850" r="18" stroke="#e8edf6"/>
+<circle cx="4030" cy="4710" r="18" stroke="#e8edf6"/>
+<rect x="2588" y="618" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<rect x="2948" y="618" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<rect x="2588" y="1868" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<rect x="2948" y="1868" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<rect x="2588" y="3118" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<rect x="2948" y="3118" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<rect x="2588" y="4368" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<rect x="2948" y="4368" width="44" height="44" rx="10" stroke="#6ed6ff"/>
+<circle cx="2610" cy="330" r="18" stroke="#e8edf6"/>
+<circle cx="2970" cy="330" r="18" stroke="#e8edf6"/>
+</g>
+</svg>

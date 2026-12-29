@@ -1,0 +1,1590 @@
+{
+  "format": "autotsn-studio/1",
+  "name": "Aircraft, no common clock",
+  "nodes": [
+    {
+      "id": "SW-A1",
+      "type": "device",
+      "position": {
+        "x": 480,
+        "y": 300
+      },
+      "data": {
+        "kind": "switch",
+        "ports": 12
+      }
+    },
+    {
+      "id": "SW-A2",
+      "type": "device",
+      "position": {
+        "x": 1480,
+        "y": 300
+      },
+      "data": {
+        "kind": "switch",
+        "ports": 12
+      }
+    },
+    {
+      "id": "SW-B1",
+      "type": "device",
+      "position": {
+        "x": 480,
+        "y": 860
+      },
+      "data": {
+        "kind": "switch",
+        "ports": 12
+      }
+    },
+    {
+      "id": "SW-B2",
+      "type": "device",
+      "position": {
+        "x": 1480,
+        "y": 860
+      },
+      "data": {
+        "kind": "switch",
+        "ports": 12
+      }
+    },
+    {
+      "id": "FCC-1",
+      "type": "device",
+      "position": {
+        "x": 105,
+        "y": 580
+      },
+      "data": {
+        "kind": "flightcomputer",
+        "ports": 4
+      }
+    },
+    {
+      "id": "FCC-2",
+      "type": "device",
+      "position": {
+        "x": 255,
+        "y": 580
+      },
+      "data": {
+        "kind": "flightcomputer",
+        "ports": 4
+      }
+    },
+    {
+      "id": "ADC-1",
+      "type": "device",
+      "position": {
+        "x": 411,
+        "y": 586
+      },
+      "data": {
+        "kind": "airdata",
+        "ports": 2
+      }
+    },
+    {
+      "id": "ADC-2",
+      "type": "device",
+      "position": {
+        "x": 561,
+        "y": 586
+      },
+      "data": {
+        "kind": "airdata",
+        "ports": 2
+      }
+    },
+    {
+      "id": "DU-1",
+      "type": "device",
+      "position": {
+        "x": 711,
+        "y": 586
+      },
+      "data": {
+        "kind": "flightdisplay",
+        "ports": 2
+      }
+    },
+    {
+      "id": "DU-2",
+      "type": "device",
+      "position": {
+        "x": 861,
+        "y": 586
+      },
+      "data": {
+        "kind": "flightdisplay",
+        "ports": 2
+      }
+    },
+    {
+      "id": "EEC-1",
+      "type": "device",
+      "position": {
+        "x": 1111,
+        "y": 586
+      },
+      "data": {
+        "kind": "engine",
+        "ports": 2
+      }
+    },
+    {
+      "id": "EEC-2",
+      "type": "device",
+      "position": {
+        "x": 1261,
+        "y": 586
+      },
+      "data": {
+        "kind": "engine",
+        "ports": 2
+      }
+    },
+    {
+      "id": "ACT-AL",
+      "type": "device",
+      "position": {
+        "x": 1411,
+        "y": 586
+      },
+      "data": {
+        "kind": "flightactuator",
+        "ports": 2
+      }
+    },
+    {
+      "id": "ACT-AR",
+      "type": "device",
+      "position": {
+        "x": 1561,
+        "y": 586
+      },
+      "data": {
+        "kind": "flightactuator",
+        "ports": 2
+      }
+    },
+    {
+      "id": "ACT-EL",
+      "type": "device",
+      "position": {
+        "x": 1711,
+        "y": 586
+      },
+      "data": {
+        "kind": "flightactuator",
+        "ports": 2
+      }
+    },
+    {
+      "id": "ACT-RU",
+      "type": "device",
+      "position": {
+        "x": 1861,
+        "y": 586
+      },
+      "data": {
+        "kind": "flightactuator",
+        "ports": 2
+      }
+    },
+    {
+      "id": "COM-1",
+      "type": "device",
+      "position": {
+        "x": 300,
+        "y": 90
+      },
+      "data": {
+        "kind": "datalink",
+        "ports": 2
+      }
+    },
+    {
+      "id": "RDC-1",
+      "type": "device",
+      "position": {
+        "x": 480,
+        "y": 70
+      },
+      "data": {
+        "kind": "concentrator",
+        "ports": 4
+      }
+    },
+    {
+      "id": "RDC-3",
+      "type": "device",
+      "position": {
+        "x": 1480,
+        "y": 70
+      },
+      "data": {
+        "kind": "concentrator",
+        "ports": 4
+      }
+    },
+    {
+      "id": "COM-2",
+      "type": "device",
+      "position": {
+        "x": 300,
+        "y": 1080
+      },
+      "data": {
+        "kind": "datalink",
+        "ports": 2
+      }
+    },
+    {
+      "id": "RDC-2",
+      "type": "device",
+      "position": {
+        "x": 480,
+        "y": 1090
+      },
+      "data": {
+        "kind": "concentrator",
+        "ports": 4
+      }
+    },
+    {
+      "id": "SRV-1",
+      "type": "device",
+      "position": {
+        "x": 660,
+        "y": 1070
+      },
+      "data": {
+        "kind": "server",
+        "ports": 4
+      }
+    },
+    {
+      "id": "PL-1",
+      "type": "device",
+      "position": {
+        "x": 1300,
+        "y": 1080
+      },
+      "data": {
+        "kind": "payload",
+        "ports": 2
+      }
+    },
+    {
+      "id": "RDC-4",
+      "type": "device",
+      "position": {
+        "x": 1480,
+        "y": 1090
+      },
+      "data": {
+        "kind": "concentrator",
+        "ports": 4
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "l1",
+      "type": "link",
+      "source": "SW-A1",
+      "target": "SW-A2",
+      "sourceHandle": "p1",
+      "targetHandle": "p3",
+      "data": {
+        "bandwidth": 1000,
+        "length": 35
+      }
+    },
+    {
+      "id": "l2",
+      "type": "link",
+      "source": "SW-B1",
+      "target": "SW-B2",
+      "sourceHandle": "p9",
+      "targetHandle": "p11",
+      "data": {
+        "bandwidth": 1000,
+        "length": 35
+      }
+    },
+    {
+      "id": "l3",
+      "type": "link",
+      "source": "FCC-1",
+      "target": "SW-A1",
+      "sourceHandle": "p0",
+      "targetHandle": "p3",
+      "data": {
+        "bandwidth": 1000,
+        "length": 8
+      }
+    },
+    {
+      "id": "l4",
+      "type": "link",
+      "source": "FCC-1",
+      "target": "SW-B1",
+      "sourceHandle": "p2",
+      "targetHandle": "p7",
+      "data": {
+        "bandwidth": 1000,
+        "length": 8
+      }
+    },
+    {
+      "id": "l5",
+      "type": "link",
+      "source": "FCC-2",
+      "target": "SW-A1",
+      "sourceHandle": "p0",
+      "targetHandle": "p7",
+      "data": {
+        "bandwidth": 1000,
+        "length": 8
+      }
+    },
+    {
+      "id": "l6",
+      "type": "link",
+      "source": "FCC-2",
+      "target": "SW-B1",
+      "sourceHandle": "p2",
+      "targetHandle": "p3",
+      "data": {
+        "bandwidth": 1000,
+        "length": 8
+      }
+    },
+    {
+      "id": "l7",
+      "type": "link",
+      "source": "ADC-1",
+      "target": "SW-A1",
+      "sourceHandle": "p0",
+      "targetHandle": "p2",
+      "data": {
+        "bandwidth": 100,
+        "length": 8
+      }
+    },
+    {
+      "id": "l8",
+      "type": "link",
+      "source": "ADC-1",
+      "target": "SW-B1",
+      "sourceHandle": "p1",
+      "targetHandle": "p0",
+      "data": {
+        "bandwidth": 100,
+        "length": 8
+      }
+    },
+    {
+      "id": "l9",
+      "type": "link",
+      "source": "ADC-2",
+      "target": "SW-A1",
+      "sourceHandle": "p0",
+      "targetHandle": "p6",
+      "data": {
+        "bandwidth": 100,
+        "length": 8
+      }
+    },
+    {
+      "id": "l10",
+      "type": "link",
+      "source": "ADC-2",
+      "target": "SW-B1",
+      "sourceHandle": "p1",
+      "targetHandle": "p4",
+      "data": {
+        "bandwidth": 100,
+        "length": 8
+      }
+    },
+    {
+      "id": "l11",
+      "type": "link",
+      "source": "DU-1",
+      "target": "SW-A1",
+      "sourceHandle": "p0",
+      "targetHandle": "p9",
+      "data": {
+        "bandwidth": 1000,
+        "length": 8
+      }
+    },
+    {
+      "id": "l12",
+      "type": "link",
+      "source": "DU-1",
+      "target": "SW-B1",
+      "sourceHandle": "p1",
+      "targetHandle": "p1",
+      "data": {
+        "bandwidth": 1000,
+        "length": 8
+      }
+    },
+    {
+      "id": "l13",
+      "type": "link",
+      "source": "DU-2",
+      "target": "SW-A1",
+      "sourceHandle": "p0",
+      "targetHandle": "p5",
+      "data": {
+        "bandwidth": 1000,
+        "length": 8
+      }
+    },
+    {
+      "id": "l14",
+      "type": "link",
+      "source": "DU-2",
+      "target": "SW-B1",
+      "sourceHandle": "p1",
+      "targetHandle": "p5",
+      "data": {
+        "bandwidth": 1000,
+        "length": 8
+      }
+    },
+    {
+      "id": "l15",
+      "type": "link",
+      "source": "EEC-1",
+      "target": "SW-A2",
+      "sourceHandle": "p0",
+      "targetHandle": "p7",
+      "data": {
+        "bandwidth": 100,
+        "length": 25
+      }
+    },
+    {
+      "id": "l16",
+      "type": "link",
+      "source": "EEC-1",
+      "target": "SW-B2",
+      "sourceHandle": "p1",
+      "targetHandle": "p7",
+      "data": {
+        "bandwidth": 100,
+        "length": 25
+      }
+    },
+    {
+      "id": "l17",
+      "type": "link",
+      "source": "EEC-2",
+      "target": "SW-A2",
+      "sourceHandle": "p0",
+      "targetHandle": "p11",
+      "data": {
+        "bandwidth": 100,
+        "length": 25
+      }
+    },
+    {
+      "id": "l18",
+      "type": "link",
+      "source": "EEC-2",
+      "target": "SW-B2",
+      "sourceHandle": "p1",
+      "targetHandle": "p3",
+      "data": {
+        "bandwidth": 100,
+        "length": 25
+      }
+    },
+    {
+      "id": "l19",
+      "type": "link",
+      "source": "ACT-AL",
+      "target": "SW-A2",
+      "sourceHandle": "p0",
+      "targetHandle": "p2",
+      "data": {
+        "bandwidth": 100,
+        "length": 25
+      }
+    },
+    {
+      "id": "l20",
+      "type": "link",
+      "source": "ACT-AL",
+      "target": "SW-B2",
+      "sourceHandle": "p1",
+      "targetHandle": "p0",
+      "data": {
+        "bandwidth": 100,
+        "length": 25
+      }
+    },
+    {
+      "id": "l21",
+      "type": "link",
+      "source": "ACT-AR",
+      "target": "SW-A2",
+      "sourceHandle": "p0",
+      "targetHandle": "p6",
+      "data": {
+        "bandwidth": 100,
+        "length": 25
+      }
+    },
+    {
+      "id": "l22",
+      "type": "link",
+      "source": "ACT-AR",
+      "target": "SW-B2",
+      "sourceHandle": "p1",
+      "targetHandle": "p4",
+      "data": {
+        "bandwidth": 100,
+        "length": 25
+      }
+    },
+    {
+      "id": "l23",
+      "type": "link",
+      "source": "ACT-EL",
+      "target": "SW-A2",
+      "sourceHandle": "p0",
+      "targetHandle": "p5",
+      "data": {
+        "bandwidth": 100,
+        "length": 25
+      }
+    },
+    {
+      "id": "l24",
+      "type": "link",
+      "source": "ACT-EL",
+      "target": "SW-B2",
+      "sourceHandle": "p1",
+      "targetHandle": "p1",
+      "data": {
+        "bandwidth": 100,
+        "length": 25
+      }
+    },
+    {
+      "id": "l25",
+      "type": "link",
+      "source": "ACT-RU",
+      "target": "SW-A2",
+      "sourceHandle": "p0",
+      "targetHandle": "p1",
+      "data": {
+        "bandwidth": 100,
+        "length": 25
+      }
+    },
+    {
+      "id": "l26",
+      "type": "link",
+      "source": "ACT-RU",
+      "target": "SW-B2",
+      "sourceHandle": "p1",
+      "targetHandle": "p5",
+      "data": {
+        "bandwidth": 100,
+        "length": 25
+      }
+    },
+    {
+      "id": "l27",
+      "type": "link",
+      "source": "COM-1",
+      "target": "SW-A1",
+      "sourceHandle": "p1",
+      "targetHandle": "p0",
+      "data": {
+        "bandwidth": 1000,
+        "length": 10
+      }
+    },
+    {
+      "id": "l28",
+      "type": "link",
+      "source": "RDC-1",
+      "target": "SW-A1",
+      "sourceHandle": "p2",
+      "targetHandle": "p4",
+      "data": {
+        "bandwidth": 100,
+        "length": 10
+      }
+    },
+    {
+      "id": "l29",
+      "type": "link",
+      "source": "RDC-3",
+      "target": "SW-A2",
+      "sourceHandle": "p2",
+      "targetHandle": "p4",
+      "data": {
+        "bandwidth": 100,
+        "length": 10
+      }
+    },
+    {
+      "id": "l30",
+      "type": "link",
+      "source": "COM-2",
+      "target": "SW-B1",
+      "sourceHandle": "p0",
+      "targetHandle": "p2",
+      "data": {
+        "bandwidth": 1000,
+        "length": 10
+      }
+    },
+    {
+      "id": "l31",
+      "type": "link",
+      "source": "RDC-2",
+      "target": "SW-B1",
+      "sourceHandle": "p0",
+      "targetHandle": "p6",
+      "data": {
+        "bandwidth": 100,
+        "length": 10
+      }
+    },
+    {
+      "id": "l32",
+      "type": "link",
+      "source": "SRV-1",
+      "target": "SW-B1",
+      "sourceHandle": "p0",
+      "targetHandle": "p10",
+      "data": {
+        "bandwidth": 1000,
+        "length": 10
+      }
+    },
+    {
+      "id": "l33",
+      "type": "link",
+      "source": "PL-1",
+      "target": "SW-B2",
+      "sourceHandle": "p0",
+      "targetHandle": "p2",
+      "data": {
+        "bandwidth": 1000,
+        "length": 10
+      }
+    },
+    {
+      "id": "l34",
+      "type": "link",
+      "source": "RDC-4",
+      "target": "SW-B2",
+      "sourceHandle": "p0",
+      "targetHandle": "p6",
+      "data": {
+        "bandwidth": 100,
+        "length": 10
+      }
+    }
+  ],
+  "streams": [
+    {
+      "id": "S1",
+      "talker": "ADC-1",
+      "listener": "FCC-1",
+      "size": 128,
+      "period": 10000,
+      "latency": 2000,
+      "jitter": 1000,
+      "route": [
+        "ADC-1",
+        "SW-A1",
+        "FCC-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S2",
+      "talker": "ADC-1",
+      "listener": "DU-1",
+      "size": 256,
+      "period": 40000,
+      "latency": 10000,
+      "jitter": 5000,
+      "route": [
+        "ADC-1",
+        "SW-A1",
+        "DU-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S3",
+      "talker": "FCC-1",
+      "listener": "ACT-AL",
+      "size": 128,
+      "period": 10000,
+      "latency": 2000,
+      "jitter": 1000,
+      "route": [
+        "FCC-1",
+        "SW-A1",
+        "SW-A2",
+        "ACT-AL"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S4",
+      "talker": "ACT-AL",
+      "listener": "FCC-1",
+      "size": 128,
+      "period": 10000,
+      "latency": 2000,
+      "jitter": 1000,
+      "route": [
+        "ACT-AL",
+        "SW-A2",
+        "SW-A1",
+        "FCC-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S5",
+      "talker": "FCC-1",
+      "listener": "ACT-AR",
+      "size": 128,
+      "period": 10000,
+      "latency": 2000,
+      "jitter": 1000,
+      "route": [
+        "FCC-1",
+        "SW-A1",
+        "SW-A2",
+        "ACT-AR"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S6",
+      "talker": "ACT-AR",
+      "listener": "FCC-1",
+      "size": 128,
+      "period": 10000,
+      "latency": 2000,
+      "jitter": 1000,
+      "route": [
+        "ACT-AR",
+        "SW-A2",
+        "SW-A1",
+        "FCC-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S7",
+      "talker": "FCC-1",
+      "listener": "ACT-EL",
+      "size": 128,
+      "period": 10000,
+      "latency": 2000,
+      "jitter": 1000,
+      "route": [
+        "FCC-1",
+        "SW-A1",
+        "SW-A2",
+        "ACT-EL"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S8",
+      "talker": "ACT-EL",
+      "listener": "FCC-1",
+      "size": 128,
+      "period": 10000,
+      "latency": 2000,
+      "jitter": 1000,
+      "route": [
+        "ACT-EL",
+        "SW-A2",
+        "SW-A1",
+        "FCC-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S9",
+      "talker": "FCC-1",
+      "listener": "ACT-RU",
+      "size": 128,
+      "period": 10000,
+      "latency": 2000,
+      "jitter": 1000,
+      "route": [
+        "FCC-1",
+        "SW-A1",
+        "SW-A2",
+        "ACT-RU"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S10",
+      "talker": "ACT-RU",
+      "listener": "FCC-1",
+      "size": 128,
+      "period": 10000,
+      "latency": 2000,
+      "jitter": 1000,
+      "route": [
+        "ACT-RU",
+        "SW-A2",
+        "SW-A1",
+        "FCC-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S11",
+      "talker": "FCC-1",
+      "listener": "FCC-2",
+      "size": 256,
+      "period": 10000,
+      "latency": 2000,
+      "jitter": 1000,
+      "route": [
+        "FCC-1",
+        "SW-A1",
+        "FCC-2"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S12",
+      "talker": "FCC-1",
+      "listener": "EEC-1",
+      "size": 128,
+      "period": 20000,
+      "latency": 5000,
+      "jitter": 2500,
+      "route": [
+        "FCC-1",
+        "SW-A1",
+        "SW-A2",
+        "EEC-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S13",
+      "talker": "EEC-1",
+      "listener": "FCC-1",
+      "size": 256,
+      "period": 20000,
+      "latency": 5000,
+      "jitter": 2500,
+      "route": [
+        "EEC-1",
+        "SW-A2",
+        "SW-A1",
+        "FCC-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S14",
+      "talker": "EEC-1",
+      "listener": "DU-1",
+      "size": 512,
+      "period": 40000,
+      "latency": 10000,
+      "jitter": 5000,
+      "route": [
+        "EEC-1",
+        "SW-A2",
+        "SW-A1",
+        "DU-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S15",
+      "talker": "FCC-1",
+      "listener": "DU-1",
+      "size": 1400,
+      "frames": 4,
+      "period": 40000,
+      "latency": 20000,
+      "jitter": 10000,
+      "route": [
+        "FCC-1",
+        "SW-A1",
+        "DU-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S16",
+      "talker": "DU-1",
+      "listener": "FCC-1",
+      "size": 128,
+      "period": 40000,
+      "latency": 10000,
+      "jitter": 5000,
+      "route": [
+        "DU-1",
+        "SW-A1",
+        "FCC-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S17",
+      "talker": "RDC-1",
+      "listener": "FCC-1",
+      "size": 512,
+      "period": 40000,
+      "latency": 10000,
+      "jitter": 5000,
+      "route": [
+        "RDC-1",
+        "SW-A1",
+        "FCC-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S18",
+      "talker": "FCC-1",
+      "listener": "RDC-1",
+      "size": 256,
+      "period": 40000,
+      "latency": 10000,
+      "jitter": 5000,
+      "route": [
+        "FCC-1",
+        "SW-A1",
+        "RDC-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S19",
+      "talker": "RDC-1",
+      "listener": "DU-1",
+      "size": 512,
+      "period": 80000,
+      "latency": 20000,
+      "jitter": 10000,
+      "route": [
+        "RDC-1",
+        "SW-A1",
+        "DU-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S20",
+      "talker": "RDC-3",
+      "listener": "FCC-1",
+      "size": 512,
+      "period": 40000,
+      "latency": 10000,
+      "jitter": 5000,
+      "route": [
+        "RDC-3",
+        "SW-A2",
+        "SW-A1",
+        "FCC-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S21",
+      "talker": "FCC-1",
+      "listener": "RDC-3",
+      "size": 256,
+      "period": 40000,
+      "latency": 10000,
+      "jitter": 5000,
+      "route": [
+        "FCC-1",
+        "SW-A1",
+        "SW-A2",
+        "RDC-3"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S22",
+      "talker": "RDC-3",
+      "listener": "DU-1",
+      "size": 512,
+      "period": 80000,
+      "latency": 20000,
+      "jitter": 10000,
+      "route": [
+        "RDC-3",
+        "SW-A2",
+        "SW-A1",
+        "DU-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S23",
+      "talker": "FCC-1",
+      "listener": "COM-1",
+      "size": 512,
+      "period": 80000,
+      "latency": 20000,
+      "jitter": 10000,
+      "route": [
+        "FCC-1",
+        "SW-A1",
+        "COM-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S24",
+      "talker": "COM-1",
+      "listener": "FCC-1",
+      "size": 512,
+      "period": 80000,
+      "latency": 20000,
+      "jitter": 10000,
+      "route": [
+        "COM-1",
+        "SW-A1",
+        "FCC-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S25",
+      "talker": "ADC-2",
+      "listener": "FCC-2",
+      "size": 128,
+      "period": 10000,
+      "latency": 2000,
+      "jitter": 1000,
+      "route": [
+        "ADC-2",
+        "SW-B1",
+        "FCC-2"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S26",
+      "talker": "ADC-2",
+      "listener": "DU-2",
+      "size": 256,
+      "period": 40000,
+      "latency": 10000,
+      "jitter": 5000,
+      "route": [
+        "ADC-2",
+        "SW-B1",
+        "DU-2"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S27",
+      "talker": "FCC-2",
+      "listener": "ACT-AL",
+      "size": 128,
+      "period": 10000,
+      "latency": 2000,
+      "jitter": 1000,
+      "route": [
+        "FCC-2",
+        "SW-B1",
+        "SW-B2",
+        "ACT-AL"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S28",
+      "talker": "ACT-AL",
+      "listener": "FCC-2",
+      "size": 128,
+      "period": 10000,
+      "latency": 2000,
+      "jitter": 1000,
+      "route": [
+        "ACT-AL",
+        "SW-B2",
+        "SW-B1",
+        "FCC-2"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S29",
+      "talker": "FCC-2",
+      "listener": "ACT-AR",
+      "size": 128,
+      "period": 10000,
+      "latency": 2000,
+      "jitter": 1000,
+      "route": [
+        "FCC-2",
+        "SW-B1",
+        "SW-B2",
+        "ACT-AR"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S30",
+      "talker": "ACT-AR",
+      "listener": "FCC-2",
+      "size": 128,
+      "period": 10000,
+      "latency": 2000,
+      "jitter": 1000,
+      "route": [
+        "ACT-AR",
+        "SW-B2",
+        "SW-B1",
+        "FCC-2"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S31",
+      "talker": "FCC-2",
+      "listener": "ACT-EL",
+      "size": 128,
+      "period": 10000,
+      "latency": 2000,
+      "jitter": 1000,
+      "route": [
+        "FCC-2",
+        "SW-B1",
+        "SW-B2",
+        "ACT-EL"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S32",
+      "talker": "ACT-EL",
+      "listener": "FCC-2",
+      "size": 128,
+      "period": 10000,
+      "latency": 2000,
+      "jitter": 1000,
+      "route": [
+        "ACT-EL",
+        "SW-B2",
+        "SW-B1",
+        "FCC-2"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S33",
+      "talker": "FCC-2",
+      "listener": "ACT-RU",
+      "size": 128,
+      "period": 10000,
+      "latency": 2000,
+      "jitter": 1000,
+      "route": [
+        "FCC-2",
+        "SW-B1",
+        "SW-B2",
+        "ACT-RU"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S34",
+      "talker": "ACT-RU",
+      "listener": "FCC-2",
+      "size": 128,
+      "period": 10000,
+      "latency": 2000,
+      "jitter": 1000,
+      "route": [
+        "ACT-RU",
+        "SW-B2",
+        "SW-B1",
+        "FCC-2"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S35",
+      "talker": "FCC-2",
+      "listener": "FCC-1",
+      "size": 256,
+      "period": 10000,
+      "latency": 2000,
+      "jitter": 1000,
+      "route": [
+        "FCC-2",
+        "SW-B1",
+        "FCC-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S36",
+      "talker": "FCC-2",
+      "listener": "EEC-2",
+      "size": 128,
+      "period": 20000,
+      "latency": 5000,
+      "jitter": 2500,
+      "route": [
+        "FCC-2",
+        "SW-B1",
+        "SW-B2",
+        "EEC-2"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S37",
+      "talker": "EEC-2",
+      "listener": "FCC-2",
+      "size": 256,
+      "period": 20000,
+      "latency": 5000,
+      "jitter": 2500,
+      "route": [
+        "EEC-2",
+        "SW-B2",
+        "SW-B1",
+        "FCC-2"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S38",
+      "talker": "EEC-2",
+      "listener": "DU-2",
+      "size": 512,
+      "period": 40000,
+      "latency": 10000,
+      "jitter": 5000,
+      "route": [
+        "EEC-2",
+        "SW-B2",
+        "SW-B1",
+        "DU-2"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S39",
+      "talker": "FCC-2",
+      "listener": "DU-2",
+      "size": 1400,
+      "frames": 4,
+      "period": 40000,
+      "latency": 20000,
+      "jitter": 10000,
+      "route": [
+        "FCC-2",
+        "SW-B1",
+        "DU-2"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S40",
+      "talker": "DU-2",
+      "listener": "FCC-2",
+      "size": 128,
+      "period": 40000,
+      "latency": 10000,
+      "jitter": 5000,
+      "route": [
+        "DU-2",
+        "SW-B1",
+        "FCC-2"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S41",
+      "talker": "RDC-2",
+      "listener": "FCC-2",
+      "size": 512,
+      "period": 40000,
+      "latency": 10000,
+      "jitter": 5000,
+      "route": [
+        "RDC-2",
+        "SW-B1",
+        "FCC-2"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S42",
+      "talker": "FCC-2",
+      "listener": "RDC-2",
+      "size": 256,
+      "period": 40000,
+      "latency": 10000,
+      "jitter": 5000,
+      "route": [
+        "FCC-2",
+        "SW-B1",
+        "RDC-2"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S43",
+      "talker": "RDC-2",
+      "listener": "DU-2",
+      "size": 512,
+      "period": 80000,
+      "latency": 20000,
+      "jitter": 10000,
+      "route": [
+        "RDC-2",
+        "SW-B1",
+        "DU-2"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S44",
+      "talker": "RDC-4",
+      "listener": "FCC-2",
+      "size": 512,
+      "period": 40000,
+      "latency": 10000,
+      "jitter": 5000,
+      "route": [
+        "RDC-4",
+        "SW-B2",
+        "SW-B1",
+        "FCC-2"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S45",
+      "talker": "FCC-2",
+      "listener": "RDC-4",
+      "size": 256,
+      "period": 40000,
+      "latency": 10000,
+      "jitter": 5000,
+      "route": [
+        "FCC-2",
+        "SW-B1",
+        "SW-B2",
+        "RDC-4"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S46",
+      "talker": "RDC-4",
+      "listener": "DU-2",
+      "size": 512,
+      "period": 80000,
+      "latency": 20000,
+      "jitter": 10000,
+      "route": [
+        "RDC-4",
+        "SW-B2",
+        "SW-B1",
+        "DU-2"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S47",
+      "talker": "FCC-2",
+      "listener": "COM-2",
+      "size": 512,
+      "period": 80000,
+      "latency": 20000,
+      "jitter": 10000,
+      "route": [
+        "FCC-2",
+        "SW-B1",
+        "COM-2"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S48",
+      "talker": "COM-2",
+      "listener": "FCC-2",
+      "size": 512,
+      "period": 80000,
+      "latency": 20000,
+      "jitter": 10000,
+      "route": [
+        "COM-2",
+        "SW-B1",
+        "FCC-2"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S49",
+      "talker": "PL-1",
+      "listener": "SRV-1",
+      "size": 1500,
+      "frames": 16,
+      "period": 40000,
+      "latency": 40000,
+      "jitter": 20000,
+      "route": [
+        "PL-1",
+        "SW-B2",
+        "SW-B1",
+        "SRV-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S50",
+      "talker": "PL-1",
+      "listener": "SRV-1",
+      "size": 1500,
+      "frames": 16,
+      "period": 40000,
+      "latency": 40000,
+      "jitter": 20000,
+      "route": [
+        "PL-1",
+        "SW-B2",
+        "SW-B1",
+        "SRV-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S51",
+      "talker": "PL-1",
+      "listener": "SRV-1",
+      "size": 1500,
+      "frames": 16,
+      "period": 40000,
+      "latency": 40000,
+      "jitter": 20000,
+      "route": [
+        "PL-1",
+        "SW-B2",
+        "SW-B1",
+        "SRV-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S52",
+      "talker": "PL-1",
+      "listener": "SRV-1",
+      "size": 1500,
+      "frames": 16,
+      "period": 40000,
+      "latency": 40000,
+      "jitter": 20000,
+      "route": [
+        "PL-1",
+        "SW-B2",
+        "SW-B1",
+        "SRV-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S53",
+      "talker": "PL-1",
+      "listener": "COM-2",
+      "size": 1500,
+      "frames": 12,
+      "period": 80000,
+      "latency": 40000,
+      "jitter": 20000,
+      "route": [
+        "PL-1",
+        "SW-B2",
+        "SW-B1",
+        "COM-2"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S54",
+      "talker": "SRV-1",
+      "listener": "COM-2",
+      "size": 1500,
+      "frames": 12,
+      "period": 80000,
+      "latency": 40000,
+      "jitter": 20000,
+      "route": [
+        "SRV-1",
+        "SW-B1",
+        "COM-2"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S55",
+      "talker": "SRV-1",
+      "listener": "PL-1",
+      "size": 256,
+      "period": 80000,
+      "latency": 20000,
+      "jitter": 10000,
+      "route": [
+        "SRV-1",
+        "SW-B1",
+        "SW-B2",
+        "PL-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S56",
+      "talker": "SRV-1",
+      "listener": "DU-2",
+      "size": 1400,
+      "frames": 4,
+      "period": 40000,
+      "latency": 20000,
+      "jitter": 10000,
+      "route": [
+        "SRV-1",
+        "SW-B1",
+        "DU-2"
+      ],
+      "withinPeriod": true
+    }
+  ],
+  "gcl": null
+}

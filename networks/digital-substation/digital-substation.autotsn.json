@@ -1,0 +1,1369 @@
+{
+  "format": "autotsn-studio/1",
+  "name": "Digital substation",
+  "nodes": [
+    {
+      "id": "SW-ST",
+      "type": "device",
+      "position": {
+        "x": 1000,
+        "y": 330
+      },
+      "data": {
+        "kind": "switch",
+        "ports": 12
+      }
+    },
+    {
+      "id": "CC-1",
+      "type": "device",
+      "position": {
+        "x": 680,
+        "y": 200
+      },
+      "data": {
+        "kind": "controlcenter",
+        "ports": 4
+      }
+    },
+    {
+      "id": "SRV-1",
+      "type": "device",
+      "position": {
+        "x": 900,
+        "y": 90
+      },
+      "data": {
+        "kind": "server",
+        "ports": 4
+      }
+    },
+    {
+      "id": "IED-BB",
+      "type": "device",
+      "position": {
+        "x": 1106,
+        "y": 96
+      },
+      "data": {
+        "kind": "protection",
+        "ports": 2
+      }
+    },
+    {
+      "id": "RTU-1",
+      "type": "device",
+      "position": {
+        "x": 1320,
+        "y": 200
+      },
+      "data": {
+        "kind": "gateway",
+        "ports": 4
+      }
+    },
+    {
+      "id": "SW-B1",
+      "type": "device",
+      "position": {
+        "x": 380,
+        "y": 700
+      },
+      "data": {
+        "kind": "switch",
+        "ports": 12
+      }
+    },
+    {
+      "id": "IED-1A",
+      "type": "device",
+      "position": {
+        "x": 170,
+        "y": 580
+      },
+      "data": {
+        "kind": "protection",
+        "ports": 2
+      }
+    },
+    {
+      "id": "IED-1B",
+      "type": "device",
+      "position": {
+        "x": 595,
+        "y": 580
+      },
+      "data": {
+        "kind": "protection",
+        "ports": 2
+      }
+    },
+    {
+      "id": "BAY-1",
+      "type": "device",
+      "position": {
+        "x": 170,
+        "y": 830
+      },
+      "data": {
+        "kind": "baycontroller",
+        "ports": 2
+      }
+    },
+    {
+      "id": "MU-1",
+      "type": "device",
+      "position": {
+        "x": 295,
+        "y": 930
+      },
+      "data": {
+        "kind": "mergingunit",
+        "ports": 2
+      }
+    },
+    {
+      "id": "CB-1",
+      "type": "device",
+      "position": {
+        "x": 477,
+        "y": 930
+      },
+      "data": {
+        "kind": "breaker",
+        "ports": 2
+      }
+    },
+    {
+      "id": "MTR-1",
+      "type": "device",
+      "position": {
+        "x": 595,
+        "y": 830
+      },
+      "data": {
+        "kind": "meter",
+        "ports": 2
+      }
+    },
+    {
+      "id": "SW-B2",
+      "type": "device",
+      "position": {
+        "x": 1000,
+        "y": 700
+      },
+      "data": {
+        "kind": "switch",
+        "ports": 12
+      }
+    },
+    {
+      "id": "IED-2A",
+      "type": "device",
+      "position": {
+        "x": 790,
+        "y": 580
+      },
+      "data": {
+        "kind": "protection",
+        "ports": 2
+      }
+    },
+    {
+      "id": "IED-2B",
+      "type": "device",
+      "position": {
+        "x": 1215,
+        "y": 580
+      },
+      "data": {
+        "kind": "protection",
+        "ports": 2
+      }
+    },
+    {
+      "id": "BAY-2",
+      "type": "device",
+      "position": {
+        "x": 790,
+        "y": 830
+      },
+      "data": {
+        "kind": "baycontroller",
+        "ports": 2
+      }
+    },
+    {
+      "id": "MU-2",
+      "type": "device",
+      "position": {
+        "x": 915,
+        "y": 930
+      },
+      "data": {
+        "kind": "mergingunit",
+        "ports": 2
+      }
+    },
+    {
+      "id": "CB-2",
+      "type": "device",
+      "position": {
+        "x": 1097,
+        "y": 930
+      },
+      "data": {
+        "kind": "breaker",
+        "ports": 2
+      }
+    },
+    {
+      "id": "MTR-2",
+      "type": "device",
+      "position": {
+        "x": 1215,
+        "y": 830
+      },
+      "data": {
+        "kind": "meter",
+        "ports": 2
+      }
+    },
+    {
+      "id": "SW-B3",
+      "type": "device",
+      "position": {
+        "x": 1620,
+        "y": 700
+      },
+      "data": {
+        "kind": "switch",
+        "ports": 12
+      }
+    },
+    {
+      "id": "IED-3A",
+      "type": "device",
+      "position": {
+        "x": 1410,
+        "y": 580
+      },
+      "data": {
+        "kind": "protection",
+        "ports": 2
+      }
+    },
+    {
+      "id": "IED-3B",
+      "type": "device",
+      "position": {
+        "x": 1835,
+        "y": 580
+      },
+      "data": {
+        "kind": "protection",
+        "ports": 2
+      }
+    },
+    {
+      "id": "BAY-3",
+      "type": "device",
+      "position": {
+        "x": 1410,
+        "y": 830
+      },
+      "data": {
+        "kind": "baycontroller",
+        "ports": 2
+      }
+    },
+    {
+      "id": "MU-3",
+      "type": "device",
+      "position": {
+        "x": 1535,
+        "y": 930
+      },
+      "data": {
+        "kind": "mergingunit",
+        "ports": 2
+      }
+    },
+    {
+      "id": "CB-3",
+      "type": "device",
+      "position": {
+        "x": 1717,
+        "y": 930
+      },
+      "data": {
+        "kind": "breaker",
+        "ports": 2
+      }
+    },
+    {
+      "id": "INV-3",
+      "type": "device",
+      "position": {
+        "x": 1835,
+        "y": 830
+      },
+      "data": {
+        "kind": "inverter",
+        "ports": 2
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "l1",
+      "type": "link",
+      "source": "CC-1",
+      "target": "SW-ST",
+      "sourceHandle": "p1",
+      "targetHandle": "p7",
+      "data": {
+        "bandwidth": 1000,
+        "length": 20
+      }
+    },
+    {
+      "id": "l2",
+      "type": "link",
+      "source": "SRV-1",
+      "target": "SW-ST",
+      "sourceHandle": "p2",
+      "targetHandle": "p0",
+      "data": {
+        "bandwidth": 1000,
+        "length": 20
+      }
+    },
+    {
+      "id": "l3",
+      "type": "link",
+      "source": "RTU-1",
+      "target": "SW-ST",
+      "sourceHandle": "p3",
+      "targetHandle": "p5",
+      "data": {
+        "bandwidth": 1000,
+        "length": 20
+      }
+    },
+    {
+      "id": "l4",
+      "type": "link",
+      "source": "IED-BB",
+      "target": "SW-ST",
+      "sourceHandle": "p1",
+      "targetHandle": "p4",
+      "data": {
+        "bandwidth": 1000,
+        "length": 20
+      }
+    },
+    {
+      "id": "l5",
+      "type": "link",
+      "source": "IED-1A",
+      "target": "SW-B1",
+      "sourceHandle": "p1",
+      "targetHandle": "p3",
+      "data": {
+        "bandwidth": 1000,
+        "length": 10
+      }
+    },
+    {
+      "id": "l6",
+      "type": "link",
+      "source": "IED-1B",
+      "target": "SW-B1",
+      "sourceHandle": "p1",
+      "targetHandle": "p1",
+      "data": {
+        "bandwidth": 1000,
+        "length": 10
+      }
+    },
+    {
+      "id": "l7",
+      "type": "link",
+      "source": "BAY-1",
+      "target": "SW-B1",
+      "sourceHandle": "p0",
+      "targetHandle": "p7",
+      "data": {
+        "bandwidth": 100,
+        "length": 10
+      }
+    },
+    {
+      "id": "l8",
+      "type": "link",
+      "source": "MU-1",
+      "target": "SW-B1",
+      "sourceHandle": "p0",
+      "targetHandle": "p2",
+      "data": {
+        "bandwidth": 100,
+        "length": 120
+      }
+    },
+    {
+      "id": "l9",
+      "type": "link",
+      "source": "CB-1",
+      "target": "SW-B1",
+      "sourceHandle": "p0",
+      "targetHandle": "p6",
+      "data": {
+        "bandwidth": 100,
+        "length": 120
+      }
+    },
+    {
+      "id": "l10",
+      "type": "link",
+      "source": "MTR-1",
+      "target": "SW-B1",
+      "sourceHandle": "p0",
+      "targetHandle": "p9",
+      "data": {
+        "bandwidth": 100,
+        "length": 30
+      }
+    },
+    {
+      "id": "l11",
+      "type": "link",
+      "source": "IED-2A",
+      "target": "SW-B2",
+      "sourceHandle": "p1",
+      "targetHandle": "p3",
+      "data": {
+        "bandwidth": 1000,
+        "length": 10
+      }
+    },
+    {
+      "id": "l12",
+      "type": "link",
+      "source": "IED-2B",
+      "target": "SW-B2",
+      "sourceHandle": "p1",
+      "targetHandle": "p1",
+      "data": {
+        "bandwidth": 1000,
+        "length": 10
+      }
+    },
+    {
+      "id": "l13",
+      "type": "link",
+      "source": "BAY-2",
+      "target": "SW-B2",
+      "sourceHandle": "p0",
+      "targetHandle": "p11",
+      "data": {
+        "bandwidth": 100,
+        "length": 10
+      }
+    },
+    {
+      "id": "l14",
+      "type": "link",
+      "source": "MU-2",
+      "target": "SW-B2",
+      "sourceHandle": "p0",
+      "targetHandle": "p2",
+      "data": {
+        "bandwidth": 100,
+        "length": 120
+      }
+    },
+    {
+      "id": "l15",
+      "type": "link",
+      "source": "CB-2",
+      "target": "SW-B2",
+      "sourceHandle": "p0",
+      "targetHandle": "p6",
+      "data": {
+        "bandwidth": 100,
+        "length": 120
+      }
+    },
+    {
+      "id": "l16",
+      "type": "link",
+      "source": "MTR-2",
+      "target": "SW-B2",
+      "sourceHandle": "p0",
+      "targetHandle": "p9",
+      "data": {
+        "bandwidth": 100,
+        "length": 30
+      }
+    },
+    {
+      "id": "l17",
+      "type": "link",
+      "source": "IED-3A",
+      "target": "SW-B3",
+      "sourceHandle": "p1",
+      "targetHandle": "p3",
+      "data": {
+        "bandwidth": 1000,
+        "length": 10
+      }
+    },
+    {
+      "id": "l18",
+      "type": "link",
+      "source": "IED-3B",
+      "target": "SW-B3",
+      "sourceHandle": "p1",
+      "targetHandle": "p1",
+      "data": {
+        "bandwidth": 1000,
+        "length": 10
+      }
+    },
+    {
+      "id": "l19",
+      "type": "link",
+      "source": "BAY-3",
+      "target": "SW-B3",
+      "sourceHandle": "p0",
+      "targetHandle": "p11",
+      "data": {
+        "bandwidth": 100,
+        "length": 10
+      }
+    },
+    {
+      "id": "l20",
+      "type": "link",
+      "source": "MU-3",
+      "target": "SW-B3",
+      "sourceHandle": "p0",
+      "targetHandle": "p2",
+      "data": {
+        "bandwidth": 100,
+        "length": 120
+      }
+    },
+    {
+      "id": "l21",
+      "type": "link",
+      "source": "CB-3",
+      "target": "SW-B3",
+      "sourceHandle": "p0",
+      "targetHandle": "p6",
+      "data": {
+        "bandwidth": 100,
+        "length": 120
+      }
+    },
+    {
+      "id": "l22",
+      "type": "link",
+      "source": "INV-3",
+      "target": "SW-B3",
+      "sourceHandle": "p0",
+      "targetHandle": "p5",
+      "data": {
+        "bandwidth": 100,
+        "length": 200
+      }
+    },
+    {
+      "id": "l23",
+      "type": "link",
+      "source": "SW-ST",
+      "target": "SW-B1",
+      "sourceHandle": "p2",
+      "targetHandle": "p4",
+      "data": {
+        "bandwidth": 1000,
+        "length": 150
+      }
+    },
+    {
+      "id": "l24",
+      "type": "link",
+      "source": "SW-B1",
+      "target": "SW-B2",
+      "sourceHandle": "p5",
+      "targetHandle": "p7",
+      "data": {
+        "bandwidth": 1000,
+        "length": 60
+      }
+    },
+    {
+      "id": "l25",
+      "type": "link",
+      "source": "SW-B2",
+      "target": "SW-B3",
+      "sourceHandle": "p5",
+      "targetHandle": "p7",
+      "data": {
+        "bandwidth": 1000,
+        "length": 60
+      }
+    },
+    {
+      "id": "l26",
+      "type": "link",
+      "source": "SW-B3",
+      "target": "SW-ST",
+      "sourceHandle": "p4",
+      "targetHandle": "p6",
+      "data": {
+        "bandwidth": 1000,
+        "length": 150
+      }
+    }
+  ],
+  "streams": [
+    {
+      "id": "S1",
+      "talker": "MU-1",
+      "listener": "IED-1A",
+      "size": 160,
+      "period": 250,
+      "latency": 150,
+      "jitter": 5,
+      "route": [
+        "MU-1",
+        "SW-B1",
+        "IED-1A"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S2",
+      "talker": "MU-1",
+      "listener": "IED-1B",
+      "size": 160,
+      "period": 250,
+      "latency": 150,
+      "jitter": 5,
+      "route": [
+        "MU-1",
+        "SW-B1",
+        "IED-1B"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S3",
+      "talker": "MU-1",
+      "listener": "IED-BB",
+      "size": 160,
+      "period": 250,
+      "latency": 200,
+      "jitter": 5,
+      "route": [
+        "MU-1",
+        "SW-B1",
+        "SW-ST",
+        "IED-BB"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S4",
+      "talker": "MU-2",
+      "listener": "IED-2A",
+      "size": 160,
+      "period": 250,
+      "latency": 150,
+      "jitter": 5,
+      "route": [
+        "MU-2",
+        "SW-B2",
+        "IED-2A"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S5",
+      "talker": "MU-2",
+      "listener": "IED-2B",
+      "size": 160,
+      "period": 250,
+      "latency": 150,
+      "jitter": 5,
+      "route": [
+        "MU-2",
+        "SW-B2",
+        "IED-2B"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S6",
+      "talker": "MU-2",
+      "listener": "IED-BB",
+      "size": 160,
+      "period": 250,
+      "latency": 200,
+      "jitter": 5,
+      "route": [
+        "MU-2",
+        "SW-B2",
+        "SW-B1",
+        "SW-ST",
+        "IED-BB"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S7",
+      "talker": "MU-3",
+      "listener": "IED-3A",
+      "size": 160,
+      "period": 250,
+      "latency": 150,
+      "jitter": 5,
+      "route": [
+        "MU-3",
+        "SW-B3",
+        "IED-3A"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S8",
+      "talker": "MU-3",
+      "listener": "IED-3B",
+      "size": 160,
+      "period": 250,
+      "latency": 150,
+      "jitter": 5,
+      "route": [
+        "MU-3",
+        "SW-B3",
+        "IED-3B"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S9",
+      "talker": "MU-3",
+      "listener": "IED-BB",
+      "size": 160,
+      "period": 250,
+      "latency": 200,
+      "jitter": 5,
+      "route": [
+        "MU-3",
+        "SW-B3",
+        "SW-ST",
+        "IED-BB"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S10",
+      "talker": "MU-1",
+      "listener": "MTR-1",
+      "size": 160,
+      "period": 250,
+      "latency": 250,
+      "jitter": 20,
+      "route": [
+        "MU-1",
+        "SW-B1",
+        "MTR-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S11",
+      "talker": "MU-2",
+      "listener": "MTR-2",
+      "size": 160,
+      "period": 250,
+      "latency": 250,
+      "jitter": 20,
+      "route": [
+        "MU-2",
+        "SW-B2",
+        "MTR-2"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S12",
+      "talker": "IED-1A",
+      "listener": "CB-1",
+      "size": 200,
+      "period": 1000,
+      "latency": 200,
+      "jitter": 10,
+      "route": [
+        "IED-1A",
+        "SW-B1",
+        "CB-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S13",
+      "talker": "IED-1B",
+      "listener": "CB-1",
+      "size": 200,
+      "period": 1000,
+      "latency": 200,
+      "jitter": 10,
+      "route": [
+        "IED-1B",
+        "SW-B1",
+        "CB-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S14",
+      "talker": "IED-BB",
+      "listener": "CB-1",
+      "size": 200,
+      "period": 1000,
+      "latency": 250,
+      "jitter": 10,
+      "route": [
+        "IED-BB",
+        "SW-ST",
+        "SW-B1",
+        "CB-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S15",
+      "talker": "CB-1",
+      "listener": "IED-1A",
+      "size": 200,
+      "period": 1000,
+      "latency": 500,
+      "jitter": 50,
+      "route": [
+        "CB-1",
+        "SW-B1",
+        "IED-1A"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S16",
+      "talker": "CB-1",
+      "listener": "BAY-1",
+      "size": 200,
+      "period": 2000,
+      "latency": 1000,
+      "jitter": 100,
+      "route": [
+        "CB-1",
+        "SW-B1",
+        "BAY-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S17",
+      "talker": "BAY-1",
+      "listener": "CB-1",
+      "size": 200,
+      "period": 2000,
+      "latency": 1000,
+      "jitter": 100,
+      "route": [
+        "BAY-1",
+        "SW-B1",
+        "CB-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S18",
+      "talker": "IED-1A",
+      "listener": "IED-BB",
+      "size": 200,
+      "period": 1000,
+      "latency": 500,
+      "jitter": 50,
+      "route": [
+        "IED-1A",
+        "SW-B1",
+        "SW-ST",
+        "IED-BB"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S19",
+      "talker": "CC-1",
+      "listener": "BAY-1",
+      "size": 256,
+      "period": 2000,
+      "latency": 2000,
+      "jitter": 200,
+      "route": [
+        "CC-1",
+        "SW-ST",
+        "SW-B1",
+        "BAY-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S20",
+      "talker": "BAY-1",
+      "listener": "CC-1",
+      "size": 512,
+      "period": 2000,
+      "latency": 2000,
+      "jitter": 200,
+      "route": [
+        "BAY-1",
+        "SW-B1",
+        "SW-ST",
+        "CC-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S21",
+      "talker": "IED-1A",
+      "listener": "SRV-1",
+      "size": 1500,
+      "period": 2000,
+      "latency": 2000,
+      "jitter": 200,
+      "route": [
+        "IED-1A",
+        "SW-B1",
+        "SW-ST",
+        "SRV-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S22",
+      "talker": "IED-2A",
+      "listener": "CB-2",
+      "size": 200,
+      "period": 1000,
+      "latency": 200,
+      "jitter": 10,
+      "route": [
+        "IED-2A",
+        "SW-B2",
+        "CB-2"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S23",
+      "talker": "IED-2B",
+      "listener": "CB-2",
+      "size": 200,
+      "period": 1000,
+      "latency": 200,
+      "jitter": 10,
+      "route": [
+        "IED-2B",
+        "SW-B2",
+        "CB-2"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S24",
+      "talker": "IED-BB",
+      "listener": "CB-2",
+      "size": 200,
+      "period": 1000,
+      "latency": 250,
+      "jitter": 10,
+      "route": [
+        "IED-BB",
+        "SW-ST",
+        "SW-B1",
+        "SW-B2",
+        "CB-2"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S25",
+      "talker": "CB-2",
+      "listener": "IED-2A",
+      "size": 200,
+      "period": 1000,
+      "latency": 500,
+      "jitter": 50,
+      "route": [
+        "CB-2",
+        "SW-B2",
+        "IED-2A"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S26",
+      "talker": "CB-2",
+      "listener": "BAY-2",
+      "size": 200,
+      "period": 2000,
+      "latency": 1000,
+      "jitter": 100,
+      "route": [
+        "CB-2",
+        "SW-B2",
+        "BAY-2"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S27",
+      "talker": "BAY-2",
+      "listener": "CB-2",
+      "size": 200,
+      "period": 2000,
+      "latency": 1000,
+      "jitter": 100,
+      "route": [
+        "BAY-2",
+        "SW-B2",
+        "CB-2"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S28",
+      "talker": "IED-2A",
+      "listener": "IED-BB",
+      "size": 200,
+      "period": 1000,
+      "latency": 500,
+      "jitter": 50,
+      "route": [
+        "IED-2A",
+        "SW-B2",
+        "SW-B1",
+        "SW-ST",
+        "IED-BB"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S29",
+      "talker": "CC-1",
+      "listener": "BAY-2",
+      "size": 256,
+      "period": 2000,
+      "latency": 2000,
+      "jitter": 200,
+      "route": [
+        "CC-1",
+        "SW-ST",
+        "SW-B1",
+        "SW-B2",
+        "BAY-2"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S30",
+      "talker": "BAY-2",
+      "listener": "CC-1",
+      "size": 512,
+      "period": 2000,
+      "latency": 2000,
+      "jitter": 200,
+      "route": [
+        "BAY-2",
+        "SW-B2",
+        "SW-B1",
+        "SW-ST",
+        "CC-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S31",
+      "talker": "IED-2A",
+      "listener": "SRV-1",
+      "size": 1500,
+      "period": 2000,
+      "latency": 2000,
+      "jitter": 200,
+      "route": [
+        "IED-2A",
+        "SW-B2",
+        "SW-B1",
+        "SW-ST",
+        "SRV-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S32",
+      "talker": "IED-3A",
+      "listener": "CB-3",
+      "size": 200,
+      "period": 1000,
+      "latency": 200,
+      "jitter": 10,
+      "route": [
+        "IED-3A",
+        "SW-B3",
+        "CB-3"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S33",
+      "talker": "IED-3B",
+      "listener": "CB-3",
+      "size": 200,
+      "period": 1000,
+      "latency": 200,
+      "jitter": 10,
+      "route": [
+        "IED-3B",
+        "SW-B3",
+        "CB-3"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S34",
+      "talker": "IED-BB",
+      "listener": "CB-3",
+      "size": 200,
+      "period": 1000,
+      "latency": 250,
+      "jitter": 10,
+      "route": [
+        "IED-BB",
+        "SW-ST",
+        "SW-B3",
+        "CB-3"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S35",
+      "talker": "CB-3",
+      "listener": "IED-3A",
+      "size": 200,
+      "period": 1000,
+      "latency": 500,
+      "jitter": 50,
+      "route": [
+        "CB-3",
+        "SW-B3",
+        "IED-3A"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S36",
+      "talker": "CB-3",
+      "listener": "BAY-3",
+      "size": 200,
+      "period": 2000,
+      "latency": 1000,
+      "jitter": 100,
+      "route": [
+        "CB-3",
+        "SW-B3",
+        "BAY-3"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S37",
+      "talker": "BAY-3",
+      "listener": "CB-3",
+      "size": 200,
+      "period": 2000,
+      "latency": 1000,
+      "jitter": 100,
+      "route": [
+        "BAY-3",
+        "SW-B3",
+        "CB-3"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S38",
+      "talker": "IED-3A",
+      "listener": "IED-BB",
+      "size": 200,
+      "period": 1000,
+      "latency": 500,
+      "jitter": 50,
+      "route": [
+        "IED-3A",
+        "SW-B3",
+        "SW-ST",
+        "IED-BB"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S39",
+      "talker": "CC-1",
+      "listener": "BAY-3",
+      "size": 256,
+      "period": 2000,
+      "latency": 2000,
+      "jitter": 200,
+      "route": [
+        "CC-1",
+        "SW-ST",
+        "SW-B3",
+        "BAY-3"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S40",
+      "talker": "BAY-3",
+      "listener": "CC-1",
+      "size": 512,
+      "period": 2000,
+      "latency": 2000,
+      "jitter": 200,
+      "route": [
+        "BAY-3",
+        "SW-B3",
+        "SW-ST",
+        "CC-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S41",
+      "talker": "IED-3A",
+      "listener": "SRV-1",
+      "size": 1500,
+      "period": 2000,
+      "latency": 2000,
+      "jitter": 200,
+      "route": [
+        "IED-3A",
+        "SW-B3",
+        "SW-ST",
+        "SRV-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S42",
+      "talker": "MTR-1",
+      "listener": "SRV-1",
+      "size": 512,
+      "period": 2000,
+      "latency": 2000,
+      "jitter": 200,
+      "route": [
+        "MTR-1",
+        "SW-B1",
+        "SW-ST",
+        "SRV-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S43",
+      "talker": "MTR-2",
+      "listener": "SRV-1",
+      "size": 512,
+      "period": 2000,
+      "latency": 2000,
+      "jitter": 200,
+      "route": [
+        "MTR-2",
+        "SW-B2",
+        "SW-B1",
+        "SW-ST",
+        "SRV-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S44",
+      "talker": "CC-1",
+      "listener": "INV-3",
+      "size": 128,
+      "period": 1000,
+      "latency": 500,
+      "jitter": 50,
+      "route": [
+        "CC-1",
+        "SW-ST",
+        "SW-B3",
+        "INV-3"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S45",
+      "talker": "INV-3",
+      "listener": "CC-1",
+      "size": 256,
+      "period": 1000,
+      "latency": 500,
+      "jitter": 50,
+      "route": [
+        "INV-3",
+        "SW-B3",
+        "SW-ST",
+        "CC-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S46",
+      "talker": "CC-1",
+      "listener": "RTU-1",
+      "size": 1000,
+      "period": 2000,
+      "latency": 2000,
+      "jitter": 200,
+      "route": [
+        "CC-1",
+        "SW-ST",
+        "RTU-1"
+      ],
+      "withinPeriod": true
+    },
+    {
+      "id": "S47",
+      "talker": "RTU-1",
+      "listener": "CC-1",
+      "size": 512,
+      "period": 2000,
+      "latency": 2000,
+      "jitter": 200,
+      "route": [
+        "RTU-1",
+        "SW-ST",
+        "CC-1"
+      ],
+      "withinPeriod": true
+    }
+  ],
+  "gcl": null
+}

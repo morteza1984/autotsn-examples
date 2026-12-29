@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://realtime-it.de/schemas/autotsn-scheduler-response.schema.json",
+  "title": "AutoTSN scheduler response",
+  "description": "What a scheduling service answers to AutoTSN Studio. All times in ns from the start of the cycle. Documentation: https://realtime-it.de/autotsn/model#response",
+  "type": "object",
+  "required": ["status"],
+  "oneOf": [
+    {
+      "properties": { "status": { "const": "feasible" } },
+      "required": ["timeline"]
+    },
+    {
+      "properties": { "status": { "const": "infeasible" } }
+    }
+  ],
+  "properties": {
+    "status": { "enum": ["feasible", "infeasible"] },
+    "message": { "type": "string", "description": "Shown to the user when no schedule was found." },
+    "timeline": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["group", "data"],
+        "properties": {
+          "group": { "type": "string", "pattern": "^\\([^,()]+,[^,()]+\\)$", "description": "Link direction (u,v): frames leaving u towards v." },
+          "data": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["label", "data"],
+              "properties": {
+                "label": { "type": "string", "description": "Stream id." },
+                "data": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": ["timeRange"],
+                    "properties": {
+                      "timeRange": { "type": "array", "prefixItems": [{ "type": "number", "minimum": 0 }, { "type": "number", "minimum": 0 }], "minItems": 2, "maxItems": 2, "description": "[start, end] in ns." },
+                      "edge": { "type": "string", "description": "Optional; overrides the group." }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

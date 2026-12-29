@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://realtime-it.de/schemas/autotsn-scheduler-request.schema.json",
+  "title": "AutoTSN scheduler request",
+  "description": "The JSON body AutoTSN Studio POSTs to a scheduling service. Documentation: https://realtime-it.de/autotsn/model#request",
+  "type": "object",
+  "required": ["graph", "streams"],
+  "properties": {
+    "graph": {
+      "type": "object",
+      "required": ["nodes", "edges"],
+      "properties": {
+        "nodes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["label"],
+            "properties": {
+              "label": { "type": "string", "description": "Device id." },
+              "type": { "const": "PC" },
+              "precision": { "type": "number", "minimum": 0, "description": "Clock-synchronisation precision of the device in µs." },
+              "maxGclEntries": { "type": "integer", "minimum": 1, "description": "Optional. Gate control list entries per port the device holds." },
+              "processingDelay": { "type": "number", "minimum": 0, "description": "Optional. Bridge delay of the device in µs: time between receiving a frame completely and sending it on. Default 0." },
+              "kind": { "enum": ["switch", "station", "hpc", "zcu", "camera", "radio", "drive", "sensor", "infotainment", "cockpit", "server", "plc", "safetyplc", "hmi", "servo", "robot", "remoteio", "machine", "agv", "flightcomputer", "concentrator", "flightdisplay", "flightactuator", "engine", "airdata", "datalink", "payload", "traincontrol", "trainprotection", "driverdisplay", "traction", "brake", "door", "passengerinfo", "hvac", "controlcenter", "gateway", "protection", "mergingunit", "baycontroller", "breaker", "meter", "inverter"], "description": "Optional, the drawing: device kind in the studio. Not used for scheduling." },
+              "ports": { "type": "integer", "minimum": 1, "description": "Optional, the drawing: number of ports. Not used for scheduling." },
+              "x": { "type": "number", "description": "Optional, the drawing: position on the studio's canvas. Not used for scheduling." },
+              "y": { "type": "number", "description": "Optional, the drawing: position on the studio's canvas. Not used for scheduling." }
+            }
+          }
+        },
+        "edges": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["from", "to", "bandwidth"],
+            "properties": {
+              "from": { "type": "string" },
+              "to": { "type": "string" },
+              "fromPort": { "type": "string", "description": "<device>-<port>, e.g. sw0-p1" },
+              "toPort": { "type": "string" },
+              "bandwidth": { "type": "number", "description": "Line rate in Mbit/s, both directions." },
+              "length": { "type": "number", "minimum": 0, "description": "Cable length in m; propagation delay is length / 200 m/µs." },
+              "listOfPeriods": { "type": "array", "maxItems": 0 }
+            }
+          }
+        }
+      }
+    },
+    "streams": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "talkerNode", "listenerNode", "messageSize", "period", "maxLatency", "maxJitter", "routes"],
+        "properties": {
+          "Topic": { "type": "string" },
+          "name": { "type": "string", "description": "Stream id." },
+          "talkerNode": { "type": "string" },
+          "listenerNode": { "type": "string" },
+          "messageSize": { "type": "integer", "minimum": 1, "description": "Frame size plus frame overhead, bytes." },
+          "period": { "type": "integer", "minimum": 1, "description": "µs" },
+          "maxLatency": { "type": "integer", "minimum": 1, "description": "µs" },
+          "maxJitter": { "type": "integer", "minimum": 0, "description": "µs" },
+          "priority": { "const": 0 },
+          "routes": { "type": "array", "minItems": 1, "maxItems": 1, "items": { "type": "array", "minItems": 2, "items": { "type": "string" } } },
+          "routesWithPorts": { "type": "array", "items": { "type": "array", "items": { "type": "string" } } },
+          "withinPeriod": { "type": "boolean", "description": "Optional, default false. Every frame is sent and delivered within one period of the stream, counted from the start of the cycle." }
+        }
+      }
+    },
+    "userpass": { "type": "string", "description": "Access code from the studio's Settings." },
+    "numofqueues": { "const": 0 },
+    "numofwindows": { "const": 0 },
+    "frameOverhead": { "type": "integer", "minimum": 0, "description": "Optional. Bytes of frame overhead included in every messageSize (Settings). Not used for scheduling." },
+    "objective": { "enum": ["latency", "robust"], "description": "Optional, default \"latency\". Optimisation goal among valid schedules: \"latency\" keeps end-to-end latencies short; \"robust\" spreads windows apart on shared ports to avoid early release and widen margins." },
+    "gclGuardBandAuto": { "type": "boolean", "description": "Optional, default true. Size each port's guard band from its line rate when enforcing maxGclEntries." },
+    "gclGuardBand": { "type": "integer", "minimum": 0, "description": "Optional. Fixed guard band in ns for all ports when gclGuardBandAuto is false and maxGclEntries is set." },
+    "bestEffortMtu": { "type": "integer", "minimum": 64, "maximum": 9216, "description": "Optional, default 1500. Maximum best-effort payload MTU in bytes (e.g. 9000 for jumbo frames) for per-line-rate guard bands." },
+    "preemption": { "type": "boolean", "description": "Optional, default false. IEEE 802.1Qbu / 802.3br frame preemption (147 B max non-preemptable best-effort fragment)." },
+    "frerPairs": {
+      "type": "array",
+      "description": "Optional. IEEE 802.1CB arrival-skew bounds between primary and backup legs at their merge device (only sent when a redundant stream sets maxFrerSkew).",
+      "items": {
+        "type": "object",
+        "required": ["primary", "backup", "mergeNode", "maxSkew"],
+        "properties": {
+          "primary": { "type": "string", "description": "Primary leg stream name." },
+          "backup": { "type": "string", "description": "Backup leg stream name." },
+          "mergeNode": { "type": "string", "description": "Device id where primary and backup legs reconverge for 802.1CB elimination." },
+          "maxSkew": { "type": "number", "exclusiveMinimum": 0, "description": "Maximum arrival skew at mergeNode in µs (including the clock margins of both senders entering mergeNode)." }
+        }
+      }
+    }
+  }
+}
