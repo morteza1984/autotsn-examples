@@ -81,4 +81,8 @@ Open an issue, or write to [RealtimeIT](https://realtime-it.de/contact). We deve
 
 ## License
 
-**To be decided before publishing.** Proposal: the content of this repository under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): free to use, also commercially, with the source named (*TSN example networks, RealtimeIT, realtime-it.de*). AutoTSN Studio itself is not part of this repository.
+[CC BY 4.0](LICENSE): you may use, change and share the content of this repository, also commercially, if you name the source, for example:
+
+> TSN example networks, RealtimeIT, https://realtime-it.de
+
+The license covers this repository only, not AutoTSN Studio, and not the names and logos of AutoTSN and RealtimeIT.
